@@ -7,6 +7,7 @@ Usage:
   python restore.py --out ./data 01_tsp_tsplib HeuriGym
   python restore.py --out ./data aad_datasets
   python restore.py --out ./data benchmark_datasets
+  python restore.py --out ./data benchmark_datasets_reduced
   python restore.py --out ./data 01_tsp_tsplib
 """
 import argparse, hashlib, io, json, os, re, shutil, sys, tarfile, time, urllib.request

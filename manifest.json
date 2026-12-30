@@ -5432,6 +5432,895 @@
     }
    ],
    "copies": 1636
+  },
+  {
+   "id": "reduced__01_tsp_dimacs",
+   "dataset": "benchmark_datasets_reduced/01_tsp_dimacs",
+   "files": 57,
+   "bytes": 757487261,
+   "parts": [
+    {
+     "name": "reduced__01_tsp_dimacs.tar.zst.001",
+     "size": 268435456,
+     "sha256": "ad3f4bf057128ef49641d44cd437a0aaf9a3876a77a4a0a24335297d98f271f4",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__01_tsp_dimacs.tar.zst.001",
+     "tag": "v2026.12.31-reduced"
+    },
+    {
+     "name": "reduced__01_tsp_dimacs.tar.zst.002",
+     "size": 94566729,
+     "sha256": "58323ed5fed5c433956ff0a5eb83a3baa064285eb8095e23f322a582a4aa2310",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__01_tsp_dimacs.tar.zst.002",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__01_tsp_tsplib",
+   "dataset": "benchmark_datasets_reduced/01_tsp_tsplib",
+   "files": 49,
+   "bytes": 2370349,
+   "parts": [
+    {
+     "name": "reduced__01_tsp_tsplib.tar.zst",
+     "size": 597984,
+     "sha256": "287cdec12d74fe1422e335faee945275ac280c1aaa9d73b5f502bcabc1e87db0",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__01_tsp_tsplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__02_cvrp_cvrplib",
+   "dataset": "benchmark_datasets_reduced/02_cvrp_cvrplib",
+   "files": 49,
+   "bytes": 402734,
+   "parts": [
+    {
+     "name": "reduced__02_cvrp_cvrplib.tar.zst",
+     "size": 141467,
+     "sha256": "db1b7a17a5c4f9afa41f6749c139805a530e8c09b1e39bac4001523cb73c4fd4",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__02_cvrp_cvrplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__02_cvrp_vrplib",
+   "dataset": "benchmark_datasets_reduced/02_cvrp_vrplib",
+   "files": 49,
+   "bytes": 264406,
+   "parts": [
+    {
+     "name": "reduced__02_cvrp_vrplib.tar.zst",
+     "size": 50124,
+     "sha256": "462ef92d83064bdf58eae6bca0af15bf2cd3e66aa261489d8c3a2442b50b697b",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__02_cvrp_vrplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__03_vrptw_homberger",
+   "dataset": "benchmark_datasets_reduced/03_vrptw_homberger",
+   "files": 49,
+   "bytes": 2005558,
+   "parts": [
+    {
+     "name": "reduced__03_vrptw_homberger.tar.zst",
+     "size": 346293,
+     "sha256": "eab2210ab4b27c635d53ed1996c46d6a0a7382b8d2170eeba34085e354126830",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__03_vrptw_homberger.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__03_vrptw_solomon",
+   "dataset": "benchmark_datasets_reduced/03_vrptw_solomon",
+   "files": 57,
+   "bytes": 445500,
+   "parts": [
+    {
+     "name": "reduced__03_vrptw_solomon.tar.zst",
+     "size": 49109,
+     "sha256": "453d67e36734080ce6d79e3a62092a5b763a7732c2105ede35c09c70e052b65b",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__03_vrptw_solomon.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__04_darp_cordeau",
+   "dataset": "benchmark_datasets_reduced/04_darp_cordeau",
+   "files": 49,
+   "bytes": 217203,
+   "parts": [
+    {
+     "name": "reduced__04_darp_cordeau.tar.zst",
+     "size": 55064,
+     "sha256": "159c0f3be4c3df537ed3d91474c1d7e5536b18ec2bbf8b9d7956ab65c8799dff",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__04_darp_cordeau.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__04_pdptw_lilim",
+   "dataset": "benchmark_datasets_reduced/04_pdptw_lilim",
+   "files": 49,
+   "bytes": 865754,
+   "parts": [
+    {
+     "name": "reduced__04_pdptw_lilim.tar.zst",
+     "size": 293730,
+     "sha256": "cf11de34e03f2f76f8cc293df5fcf85eefdb80e18524fcc22e6d8c8d5307dc93",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__04_pdptw_lilim.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__05_jsp_orlib",
+   "dataset": "benchmark_datasets_reduced/05_jsp_orlib",
+   "files": 49,
+   "bytes": 76930,
+   "parts": [
+    {
+     "name": "reduced__05_jsp_orlib.tar.zst",
+     "size": 22590,
+     "sha256": "7e7649855738f6d71df0f72937693a629841893cce94d12b5f7e7d87f7dc68b7",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__05_jsp_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__05_jsp_taillard",
+   "dataset": "benchmark_datasets_reduced/05_jsp_taillard",
+   "files": 49,
+   "bytes": 242325,
+   "parts": [
+    {
+     "name": "reduced__05_jsp_taillard.tar.zst",
+     "size": 80648,
+     "sha256": "3504f2802f0242476882db96ced6495a69f5153686e9cc7153a72f22f776b65c",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__05_jsp_taillard.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__06_fsp_demirkol",
+   "dataset": "benchmark_datasets_reduced/06_fsp_demirkol",
+   "files": 49,
+   "bytes": 175737,
+   "parts": [
+    {
+     "name": "reduced__06_fsp_demirkol.tar.zst",
+     "size": 57448,
+     "sha256": "3a6229e4b17371d9d1964fe80fbbf663b77f6b3ccbc66462208b72d8f8841971",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__06_fsp_demirkol.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__06_fsp_taillard",
+   "dataset": "benchmark_datasets_reduced/06_fsp_taillard",
+   "files": 49,
+   "bytes": 293645,
+   "parts": [
+    {
+     "name": "reduced__06_fsp_taillard.tar.zst",
+     "size": 93526,
+     "sha256": "f077f0c9535b145fe4d729faa3b4b9e3e5ce085c6f0302918c90bb36e364a1dd",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__06_fsp_taillard.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__07_fjsp_brandimarte",
+   "dataset": "benchmark_datasets_reduced/07_fjsp_brandimarte",
+   "files": 16,
+   "bytes": 49509,
+   "parts": [
+    {
+     "name": "reduced__07_fjsp_brandimarte.tar.zst",
+     "size": 8575,
+     "sha256": "489ae9edac52b3b9e7e73e16ce34dc716354abb2c432e78c5b3839269c326481",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__07_fjsp_brandimarte.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__07_fjsp_hurink",
+   "dataset": "benchmark_datasets_reduced/07_fjsp_hurink",
+   "files": 49,
+   "bytes": 162627,
+   "parts": [
+    {
+     "name": "reduced__07_fjsp_hurink.tar.zst",
+     "size": 34449,
+     "sha256": "61ffb2e15e073fb99458927711fe94e66a6ae98c72af4d0e5eff728ea6ffec2a",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__07_fjsp_hurink.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__08_rcpsp_mmlib",
+   "dataset": "benchmark_datasets_reduced/08_rcpsp_mmlib",
+   "files": 49,
+   "bytes": 305370,
+   "parts": [
+    {
+     "name": "reduced__08_rcpsp_mmlib.tar.zst",
+     "size": 66006,
+     "sha256": "34db539c7a1829f0394256639f4b7b12ff136504f4001e2b5976685880013a9d",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__08_rcpsp_mmlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__08_rcpsp_psplib",
+   "dataset": "benchmark_datasets_reduced/08_rcpsp_psplib",
+   "files": 49,
+   "bytes": 379240,
+   "parts": [
+    {
+     "name": "reduced__08_rcpsp_psplib.tar.zst",
+     "size": 36583,
+     "sha256": "208bc0aa1856db94e113bf804bdca44d0b8413d21d8e3095b9e86e33a88f2d7c",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__08_rcpsp_psplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__09_roster_inrc2",
+   "dataset": "benchmark_datasets_reduced/09_roster_inrc2",
+   "files": 1003,
+   "bytes": 12790022,
+   "parts": [
+    {
+     "name": "reduced__09_roster_inrc2.tar.zst",
+     "size": 391865,
+     "sha256": "a2e97daeb530318cee9a7892247f5e6094aace043a9aee5861ccca265b38af36",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__09_roster_inrc2.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__09_roster_itc2007",
+   "dataset": "benchmark_datasets_reduced/09_roster_itc2007",
+   "files": 58,
+   "bytes": 18278851,
+   "parts": [
+    {
+     "name": "reduced__09_roster_itc2007.tar.zst",
+     "size": 1018401,
+     "sha256": "8ccf9885f347d72cf6167d49720b9b7f642ba183db69af2bfd64d3e8d72c84fd",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__09_roster_itc2007.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__10_bpp_bpplib",
+   "dataset": "benchmark_datasets_reduced/10_bpp_bpplib",
+   "files": 49,
+   "bytes": 60247,
+   "parts": [
+    {
+     "name": "reduced__10_bpp_bpplib.tar.zst",
+     "size": 10938,
+     "sha256": "61fcddd262e4d20ea2289ebf1e56040939854cf07ad7b6dba58b4d6f52a10821",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__10_bpp_bpplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__11_pack_bpplib2d3d",
+   "dataset": "benchmark_datasets_reduced/11_pack_bpplib2d3d",
+   "files": 49,
+   "bytes": 51289,
+   "parts": [
+    {
+     "name": "reduced__11_pack_bpplib2d3d.tar.zst",
+     "size": 12694,
+     "sha256": "9e8210e18555e22b56dd813fe2d297eeb573971ec817b1d2b8a500b60e189f82",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__11_pack_bpplib2d3d.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__11_pack_orlib",
+   "dataset": "benchmark_datasets_reduced/11_pack_orlib",
+   "files": 53,
+   "bytes": 259906,
+   "parts": [
+    {
+     "name": "reduced__11_pack_orlib.tar.zst",
+     "size": 45452,
+     "sha256": "4d621daeb7874e62ca6a7466f1636cf00fedfb252760c655ee7317ea20c4b488",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__11_pack_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__12_cut_csplib",
+   "dataset": "benchmark_datasets_reduced/12_cut_csplib",
+   "files": 29,
+   "bytes": 41332,
+   "parts": [
+    {
+     "name": "reduced__12_cut_csplib.tar.zst",
+     "size": 5307,
+     "sha256": "b712f99b2d9890e38717e1ed846b00532d537422d050fd078c5eb316b0c30231",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__12_cut_csplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__12_cut_orlib",
+   "dataset": "benchmark_datasets_reduced/12_cut_orlib",
+   "files": 49,
+   "bytes": 40424,
+   "parts": [
+    {
+     "name": "reduced__12_cut_orlib.tar.zst",
+     "size": 8196,
+     "sha256": "11a11b48cf44f47825573b5f46f15885e25e6164336ed76908953965d954e6a1",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__12_cut_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__13_kp_orlib",
+   "dataset": "benchmark_datasets_reduced/13_kp_orlib",
+   "files": 49,
+   "bytes": 727052,
+   "parts": [
+    {
+     "name": "reduced__13_kp_orlib.tar.zst",
+     "size": 305964,
+     "sha256": "eb17cbcf5ffef46678f0c09551095d7c74a77942d947321ef712b408a804fb1f",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__13_kp_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__13_kp_pisinger",
+   "dataset": "benchmark_datasets_reduced/13_kp_pisinger",
+   "files": 49,
+   "bytes": 322674,
+   "parts": [
+    {
+     "name": "reduced__13_kp_pisinger.tar.zst",
+     "size": 105405,
+     "sha256": "3fc5d1b41dafc62b52c94418a4e7daddb6d786368993daf5701493f0819a6a65",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__13_kp_pisinger.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__14_nest_esicup",
+   "dataset": "benchmark_datasets_reduced/14_nest_esicup",
+   "files": 49,
+   "bytes": 1596379,
+   "parts": [
+    {
+     "name": "reduced__14_nest_esicup.tar.zst",
+     "size": 106420,
+     "sha256": "7ae1d04e58712657e043c9c118a33a4f29fc78bd2dd66fc3fc6eceb83a59a403",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__14_nest_esicup.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__15_fl_frontierco_cflp",
+   "dataset": "benchmark_datasets_reduced/15_fl_frontierco_cflp",
+   "files": 49,
+   "bytes": 1013984017,
+   "parts": [
+    {
+     "name": "reduced__15_fl_frontierco_cflp.tar.zst.001",
+     "size": 268435456,
+     "sha256": "ac9d45c54cfab6718e845b9d418f2d4dc97074e0512c91c1f0460e49045fc77a",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__15_fl_frontierco_cflp.tar.zst.001",
+     "tag": "v2026.12.31-reduced"
+    },
+    {
+     "name": "reduced__15_fl_frontierco_cflp.tar.zst.002",
+     "size": 121529458,
+     "sha256": "6df1a6a48c42431be347e90fc3e5b79a4dbcc53d3c3738d469fed1a46e2309a5",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__15_fl_frontierco_cflp.tar.zst.002",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__15_fl_orlib",
+   "dataset": "benchmark_datasets_reduced/15_fl_orlib",
+   "files": 50,
+   "bytes": 15268275,
+   "parts": [
+    {
+     "name": "reduced__15_fl_orlib.tar.zst",
+     "size": 2293483,
+     "sha256": "df24bf525e959e64b3e6dde45fba57ab0658a6385d5fc8a5c2b7f256b841d6fa",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__15_fl_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__16_pmed_frontierco_cpmp",
+   "dataset": "benchmark_datasets_reduced/16_pmed_frontierco_cpmp",
+   "files": 49,
+   "bytes": 41593863,
+   "parts": [
+    {
+     "name": "reduced__16_pmed_frontierco_cpmp.tar.zst",
+     "size": 9033907,
+     "sha256": "b813f9c256ebc616048241ffe1992e3669c19877946bd3a8e752733cc5ba58d7",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__16_pmed_frontierco_cpmp.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__16_pmed_orlib",
+   "dataset": "benchmark_datasets_reduced/16_pmed_orlib",
+   "files": 41,
+   "bytes": 2745009,
+   "parts": [
+    {
+     "name": "reduced__16_pmed_orlib.tar.zst",
+     "size": 881570,
+     "sha256": "65d5368b69ce6c926adb89a1c9b6756ca2c6a61ad5ad82d9cbf4f713b9b019a8",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__16_pmed_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__17_hub_cab",
+   "dataset": "benchmark_datasets_reduced/17_hub_cab",
+   "files": 2,
+   "bytes": 18212,
+   "parts": [
+    {
+     "name": "reduced__17_hub_cab.tar.zst",
+     "size": 5884,
+     "sha256": "da583d7d543f16068a5658e11576cff42cf7ca116bd7d5db2e7be4eba4601531",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__17_hub_cab.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__17_hub_orlib",
+   "dataset": "benchmark_datasets_reduced/17_hub_orlib",
+   "files": 3,
+   "bytes": 341041,
+   "parts": [
+    {
+     "name": "reduced__17_hub_orlib.tar.zst",
+     "size": 82703,
+     "sha256": "68a3c4666f47be4d8cae052442694684133c6bcc0d572988a3a12afd08f2f7cb",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__17_hub_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__19_lap_orlib",
+   "dataset": "benchmark_datasets_reduced/19_lap_orlib",
+   "files": 13,
+   "bytes": 11727405,
+   "parts": [
+    {
+     "name": "reduced__19_lap_orlib.tar.zst",
+     "size": 3821121,
+     "sha256": "63b9accf6b1e6ab38ee854d8ab481eebca818147b3daf153ca284948f6d14f01",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__19_lap_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__20_qap_qaplib",
+   "dataset": "benchmark_datasets_reduced/20_qap_qaplib",
+   "files": 49,
+   "bytes": 830715,
+   "parts": [
+    {
+     "name": "reduced__20_qap_qaplib.tar.zst",
+     "size": 147066,
+     "sha256": "eafc48e7e254d71721ae3d318743a0542e14bb5ddb8aa1d29cff005d887710fc",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__20_qap_qaplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__21_gap_orlib",
+   "dataset": "benchmark_datasets_reduced/21_gap_orlib",
+   "files": 49,
+   "bytes": 298652,
+   "parts": [
+    {
+     "name": "reduced__21_gap_orlib.tar.zst",
+     "size": 99978,
+     "sha256": "82aa58fcbace7be50ed4cf965997ef129dd878a8be61bebb4550fba03e0705b2",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__21_gap_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__22_mds_frontierco",
+   "dataset": "benchmark_datasets_reduced/22_mds_frontierco",
+   "files": 61,
+   "bytes": 2671360462,
+   "parts": [
+    {
+     "name": "reduced__22_mds_frontierco.tar.zst.001",
+     "size": 268435456,
+     "sha256": "a45e03b6eb3eda4f4084c723ac59e98c7f700e3699de907a6bcfcdb41e574208",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__22_mds_frontierco.tar.zst.001",
+     "tag": "v2026.12.31-reduced"
+    },
+    {
+     "name": "reduced__22_mds_frontierco.tar.zst.002",
+     "size": 268435456,
+     "sha256": "a3668103ec9bcadab07173378244beb3182005737e51a835e271a7effccca8a1",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__22_mds_frontierco.tar.zst.002",
+     "tag": "v2026.12.31-reduced"
+    },
+    {
+     "name": "reduced__22_mds_frontierco.tar.zst.003",
+     "size": 268435456,
+     "sha256": "51f5c6baeb8d899f8d084ff677ae9dadfde50b2db97c638066db79a931670539",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__22_mds_frontierco.tar.zst.003",
+     "tag": "v2026.12.31-reduced"
+    },
+    {
+     "name": "reduced__22_mds_frontierco.tar.zst.004",
+     "size": 231239516,
+     "sha256": "fc74f53686ccb85fb139937818c730163390233ee61f5ac3d23e3c59db5cb46b",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__22_mds_frontierco.tar.zst.004",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__22_mis_bhoslib",
+   "dataset": "benchmark_datasets_reduced/22_mis_bhoslib",
+   "files": 42,
+   "bytes": 38285585,
+   "parts": [
+    {
+     "name": "reduced__22_mis_bhoslib.tar.zst",
+     "size": 7658441,
+     "sha256": "d848a2bbe6e1273cebd1c16134aa58302002bd7027cde8023b20d18ea583ff8d",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__22_mis_bhoslib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__22_mis_dimacs",
+   "dataset": "benchmark_datasets_reduced/22_mis_dimacs",
+   "files": 49,
+   "bytes": 189091331,
+   "parts": [
+    {
+     "name": "reduced__22_mis_dimacs.tar.zst",
+     "size": 18026912,
+     "sha256": "51c3bded18960d356db72f7ecbbd03fe9d87a2a019cdd5bd6b0424e52d9d9ba3",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__22_mis_dimacs.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__23_cut_bigmaq",
+   "dataset": "benchmark_datasets_reduced/23_cut_bigmaq",
+   "files": 49,
+   "bytes": 2055132,
+   "parts": [
+    {
+     "name": "reduced__23_cut_bigmaq.tar.zst",
+     "size": 732871,
+     "sha256": "f6e6938870f33ad749b96e0f0ec3403c5ff998b9d84ac136bdc93c08f7595af6",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__23_cut_bigmaq.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__23_cut_gset",
+   "dataset": "benchmark_datasets_reduced/23_cut_gset",
+   "files": 49,
+   "bytes": 6224147,
+   "parts": [
+    {
+     "name": "reduced__23_cut_gset.tar.zst",
+     "size": 2016521,
+     "sha256": "21015d45f5f68231778edf31ae7c6307cec60e187187e4168aa6df36b91e1c1d",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__23_cut_gset.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__24_col_color02",
+   "dataset": "benchmark_datasets_reduced/24_col_color02",
+   "files": 49,
+   "bytes": 37719937,
+   "parts": [
+    {
+     "name": "reduced__24_col_color02.tar.zst",
+     "size": 5150015,
+     "sha256": "23f073217283b73fbcf76a404b04d26d96e59be5d2753ec9239c687fd27bab03",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__24_col_color02.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__24_col_dimacs",
+   "dataset": "benchmark_datasets_reduced/24_col_dimacs",
+   "files": 49,
+   "bytes": 84023468,
+   "parts": [
+    {
+     "name": "reduced__24_col_dimacs.tar.zst",
+     "size": 15082856,
+     "sha256": "c8c75cef4fc08258febdf28e2e59253255299684761e4e7ff114cf2d9684874d",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__24_col_dimacs.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__25_stp_frontierco",
+   "dataset": "benchmark_datasets_reduced/25_stp_frontierco",
+   "files": 49,
+   "bytes": 121923373,
+   "parts": [
+    {
+     "name": "reduced__25_stp_frontierco.tar.zst",
+     "size": 42752886,
+     "sha256": "859fd2c8ece55db0c9692f36722aa7885b296908c207e195bd017f119d8c6610",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__25_stp_frontierco.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__25_stp_steinlib",
+   "dataset": "benchmark_datasets_reduced/25_stp_steinlib",
+   "files": 49,
+   "bytes": 44850406,
+   "parts": [
+    {
+     "name": "reduced__25_stp_steinlib.tar.zst",
+     "size": 16725191,
+     "sha256": "678a15012ad02110d03f7d86736f7a63617516af07bed2f2d343014ea7f6eef2",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__25_stp_steinlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__26_net_dimacs",
+   "dataset": "benchmark_datasets_reduced/26_net_dimacs",
+   "files": 49,
+   "bytes": 81017911,
+   "parts": [
+    {
+     "name": "reduced__26_net_dimacs.tar.zst",
+     "size": 14645920,
+     "sha256": "092bed02fcae2a5ffd7ebdbdc552e600f1ac3db200b1f2629115a8d2b4aa5732",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__26_net_dimacs.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__26_net_sndlib",
+   "dataset": "benchmark_datasets_reduced/26_net_sndlib",
+   "files": 27,
+   "bytes": 20771009,
+   "parts": [
+    {
+     "name": "reduced__26_net_sndlib.tar.zst",
+     "size": 971980,
+     "sha256": "dc83050b71fd1b9f1ed7fcc247b29d2c805ec99b51bf3e269c57e67c603ede55",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__26_net_sndlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__27_scp_orlib",
+   "dataset": "benchmark_datasets_reduced/27_scp_orlib",
+   "files": 49,
+   "bytes": 127333362,
+   "parts": [
+    {
+     "name": "reduced__27_scp_orlib.tar.zst",
+     "size": 17261029,
+     "sha256": "95d51133f6a4602ac3c65fda92eadaa8e83f8b19029c124f45d479033a5f92ef",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__27_scp_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__28_spp_orlib",
+   "dataset": "benchmark_datasets_reduced/28_spp_orlib",
+   "files": 61,
+   "bytes": 124420850,
+   "parts": [
+    {
+     "name": "reduced__28_spp_orlib.tar.zst",
+     "size": 17294091,
+     "sha256": "36d4a0291af36ef75465086f7c37bc1aa7f315408602d9918d8155e28f4b224b",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__28_spp_orlib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__30_milp_miplib2017",
+   "dataset": "benchmark_datasets_reduced/30_milp_miplib2017",
+   "files": 49,
+   "bytes": 1312804236,
+   "parts": [
+    {
+     "name": "reduced__30_milp_miplib2017.tar.zst.001",
+     "size": 268435456,
+     "sha256": "8d883ae26ebd308717b662481779f9937c60f60d9c5c73ab7fea0f6fb51fb12d",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__30_milp_miplib2017.tar.zst.001",
+     "tag": "v2026.12.31-reduced"
+    },
+    {
+     "name": "reduced__30_milp_miplib2017.tar.zst.002",
+     "size": 249840657,
+     "sha256": "5a8d6804a340a8d532735ecb25bd6d3644e5ccb7c9db462a057a25be6383fe2f",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__30_milp_miplib2017.tar.zst.002",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__31_qp_miqp",
+   "dataset": "benchmark_datasets_reduced/31_qp_miqp",
+   "files": 26,
+   "bytes": 6259198,
+   "parts": [
+    {
+     "name": "reduced__31_qp_miqp.tar.zst",
+     "size": 5611766,
+     "sha256": "66e435f231422ce7fb51d2cf454ad4d40d9637b8dc0c0797dd80f32d2c0bbbb9",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__31_qp_miqp.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__31_qp_qplib",
+   "dataset": "benchmark_datasets_reduced/31_qp_qplib",
+   "files": 49,
+   "bytes": 193031000,
+   "parts": [
+    {
+     "name": "reduced__31_qp_qplib.tar.zst",
+     "size": 14107460,
+     "sha256": "8383b5c69b9781fae08873c552bc9fa5add2cf4083eec2e9c2b9053cd14f1fb9",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__31_qp_qplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__32_nlp_cutest",
+   "dataset": "benchmark_datasets_reduced/32_nlp_cutest",
+   "files": 49,
+   "bytes": 46056027,
+   "parts": [
+    {
+     "name": "reduced__32_nlp_cutest.tar.zst",
+     "size": 5059061,
+     "sha256": "0a6ae5f465b30e1908f647817c5f753c01b1ae8571e5bc2aac23b91bb034d4e5",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__32_nlp_cutest.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__32_nlp_minlplib",
+   "dataset": "benchmark_datasets_reduced/32_nlp_minlplib",
+   "files": 49,
+   "bytes": 254282616,
+   "parts": [
+    {
+     "name": "reduced__32_nlp_minlplib.tar.zst",
+     "size": 47534180,
+     "sha256": "0eb42aba3ccb19e50e23547cc9a3f010c8a9625b781345f37a836f5ca0ec74d7",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__32_nlp_minlplib.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__aad_agenteos",
+   "dataset": "benchmark_datasets_reduced/aad_agenteos",
+   "files": 31,
+   "bytes": 100414443,
+   "parts": [
+    {
+     "name": "reduced__aad_agenteos.tar.zst",
+     "size": 14703825,
+     "sha256": "32210c160ed70bd6d2fbf002cf4d30cd58b2656b62215c62b24ef9cd12d6fd2e",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__aad_agenteos.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__aad_agentic_aad",
+   "dataset": "benchmark_datasets_reduced/aad_agentic_aad",
+   "files": 64,
+   "bytes": 362231590,
+   "parts": [
+    {
+     "name": "reduced__aad_agentic_aad.tar.zst.001",
+     "size": 268435456,
+     "sha256": "5629ad860f2d335a46e4daa749403a558b1e2ec8ec2b9a3b528e9c4a356ae660",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__aad_agentic_aad.tar.zst.001",
+     "tag": "v2026.12.31-reduced"
+    },
+    {
+     "name": "reduced__aad_agentic_aad.tar.zst.002",
+     "size": 25915138,
+     "sha256": "6630575b5765cad191e4f5d2882e464486f04ed9f38205df2e7fe35e398c8c90",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__aad_agentic_aad.tar.zst.002",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
+  },
+  {
+   "id": "reduced__index",
+   "dataset": "benchmark_datasets_reduced",
+   "files": 8,
+   "bytes": 614758,
+   "parts": [
+    {
+     "name": "reduced__index.tar.zst",
+     "size": 59938,
+     "sha256": "a44912a181c49b83d72ba936588b5eec633831e857c343faf4c704cf625ca48c",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.31-reduced/reduced__index.tar.zst",
+     "tag": "v2026.12.31-reduced"
+    }
+   ]
   }
  ]
 }
