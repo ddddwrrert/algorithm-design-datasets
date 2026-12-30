@@ -2,7 +2,10 @@
 
 > 数据正在上传中，部分压缩包暂时不可用。
 
-算法自动设计与组合优化相关公开基准的快照归档，采集于 2026-12-30。共 96 项，367,443 个文件，原始大小 76.7 GiB，压缩后 27.2 GiB。
+组合优化、数学规划与算法自动设计相关公开基准的快照归档，采集于 2026-12-30。共收录 162 个数据集条目，548,012 个文件，还原后 156.9 GiB，下载量 49.0 GiB。
+
+- `benchmark_datasets`：66 个经典组合优化与数学规划实例库条目，其中 60 个已下载实例数据，并附开发集/测试集划分。
+- `datasets` 与 `aad_datasets`：原有 96 个算法自动设计、算法工程与运筹智能体基准。
 
 数据以压缩包形式存放在 [Release v2026.12.30](https://github.com/ddddwrrert/algorithm-design-datasets/releases/tag/v2026.12.30)。`git clone` 只会取回清单和还原脚本，运行 `restore.py` 才会下载数据。
 
@@ -12,18 +15,21 @@
 
 ```bash
 git clone https://github.com/ddddwrrert/algorithm-design-datasets.git
-cd ddddwrrert/algorithm-design-datasets
+cd algorithm-design-datasets
 pip install zstandard
 
-python restore.py --list                          # 查看可下载的内容
-python restore.py --out ./data CO-Bench HeuriGym  # 只下载指定数据集
-python restore.py --out ./data aad_datasets       # 下载整个目录
-python restore.py --out ./data                    # 下载全部
+python restore.py --list                               # 查看可下载的内容
+python restore.py --out ./data 01_tsp_tsplib HeuriGym  # 只下载指定数据集
+python restore.py --out ./data benchmark_datasets      # 下载整个目录
+python restore.py --out ./data aad_datasets
+python restore.py --out ./data                         # 下载全部
 ```
 
-脚本会校验每个分卷的 SHA-256，中断后重新运行即可续传。还原后的结构为 `data/datasets/...` 和 `data/aad_datasets/...`。
+脚本会校验每个分卷的 SHA-256，中断后重新运行即可续传。还原后的结构为 `data/benchmark_datasets/...`、`data/datasets/...` 和 `data/aad_datasets/...`。
 
-手动解压：
+`benchmark_datasets` 的压缩包（`bench__*`）里，内容相同的文件只存一份，其余副本记录在包内的 `_restore_copies.json`，由 `restore.py` 还原成独立文件。请用 `restore.py` 解压这部分，例如 `bench__01_tsp_dimacs`。只下载单个数据集时，如需总划分表，再加上 `bench__index`。
+
+`datasets` 与 `aad_datasets` 的压缩包也可以手动解压：
 
 ```bash
 cat aad__03__FDE-Bench.tar.zst.* | zstd -d | tar -x     # 多分卷
@@ -36,14 +42,137 @@ Windows 下，`CO-Bench/Vehicle routing: period routing` 中的冒号会按 WSL 
 
 - `manifest.json`：各压缩包、分卷大小与校验值
 - `SHA256SUMS`：分卷校验值
-- `sources.csv`：每个数据集的来源、上游提交号、许可和论文
-- `catalog/`：`aad_datasets` 的详细清单与文献调研
+- `sources.csv`：每个数据集的来源、上游提交号、许可和参考资料
+- `catalog/benchmark_catalog.json`、`catalog/benchmark_split_summary.json`：`benchmark_datasets` 的来源说明与划分统计
+- `catalog/README.md`、`catalog/数据集清单.xlsx`：`aad_datasets` 的详细清单与文献调研
+- `数据集下载来源.docx`：`aad_datasets` 以及 ALE-Bench、CO-Bench、FrontierCO、FrontierOR 的原始下载地址（后四项的数据不在本仓库中）
 
 ## 许可与署名
 
 本仓库是第三方公开资料的非官方镜像，与原作者无隶属关系。所有内容的权利归原作者所有，各项内容分别适用其上游许可，原始 LICENSE 文件保留在对应压缩包内。使用时请引用原论文，并以原始来源为准。
 
-下表中的许可来自 GitHub、Hugging Face、Zenodo 的元数据，仅供参考，同一项目内的代码和数据可能适用不同许可。部分内容仅限非商用或禁止演绎，另有部分内容上游未声明许可。若权利人希望移除相关内容，请提交 Issue。
+下表中的许可来自 GitHub、Hugging Face、Zenodo 的元数据或上游页面，仅供参考，同一项目内的代码和数据可能适用不同许可。部分内容仅限非商用或禁止演绎，另有部分内容上游未声明许可或许可尚未核实。若权利人希望移除相关内容，请提交 Issue。
+
+## benchmark_datasets
+
+```
+benchmark_datasets/
+  original/<数据集>/raw/              下载到的原始文件
+  original/<数据集>/instances/        整理后的实例
+  original/<数据集>/meta.json         来源、规模与说明
+  original/<数据集>/instances.jsonl   实例清单
+  split/<数据集>/dev/  test/          开发集与测试集
+  split/manifest.csv                  全部实例的划分表
+  _tools/                             下载整理与划分脚本
+```
+
+开发集 68,086 个实例，测试集 17,025 个实例。重复或同源的实例（包括跨数据集的）分在同一侧。未单独下载的条目在表中注明为别名或未找到数据，压缩包中只保留说明文件。
+
+### 1.路线规划（Routing）
+
+| 目录名 | 问题 | 数据集 | 实例数 | dev / test | 下载大小 | 来源 | 许可 |
+|---|---|---|---|---|---|---|---|
+| `01_tsp_tsplib` | 旅行商问题（TSP） | TSPLIB | 111 | 89 / 22 | 3.7 MiB | [官方](https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) | 未核实 / unverified |
+| `01_tsp_dimacs` | 旅行商问题（TSP） | DIMACS TSP | 90 | 72 / 18 | 331.9 MiB | [官方](https://archive.dimacs.rutgers.edu/Challenges/TSP/) | 未核实 / unverified |
+| `01_tsp_national` | 旅行商问题（TSP） | National TSP | 27 | 22 / 5 | 1.8 MiB | [官方](https://www.math.uwaterloo.ca/tsp/world/countries.html) | 未核实 / unverified |
+| `01_tsp_vlsi` | 旅行商问题（TSP） | VLSI TSP | 102 | 82 / 20 | 22.4 MiB | [官方](https://www.math.uwaterloo.ca/tsp/vlsi/index.html) | 未核实 / unverified |
+| `02_cvrp_cvrplib` | 带容量车辆路径（CVRP） | CVRPLIB | 10,376 | 8,301 / 2,075 | 25.9 MiB | [官方](https://galgos.inf.puc-rio.br/cvrplib/index.php/en/cvrp) | 未核实 / unverified |
+| `02_cvrp_vrplib` | 带容量车辆路径（CVRP） | VRPLIB | 101 | 81 / 20 | 0.2 MiB | [官方](https://site.unibo.it/operations-research/en/research/library-of-codes-and-instances-1) | 未核实 / unverified |
+| `03_vrptw_solomon` | 带时间窗车辆路径（VRPTW） | Solomon | 56 | 45 / 11 | 0.0 MiB | [第三方镜像](https://galgos.inf.puc-rio.br/cvrplib/index.php/en/vrptw) | 未核实 / unverified |
+| `03_vrptw_homberger` | 带时间窗车辆路径（VRPTW） | Gehring-Homberger | 300 | 240 / 60 | 1.7 MiB | [第三方镜像](https://galgos.inf.puc-rio.br/cvrplib/index.php/en/vrptw) | 未核实 / unverified |
+| `04_pdptw_lilim` | 取送货车辆路径（VRPPD） | Li & Lim PDPTW | 354 | 283 / 71 | 1.6 MiB | [第三方镜像](https://github.com/rogalski-wmii-uni-lodz-pl/vrp-benchmarks) | Unlicense（镜像仓库标注） |
+| `04_darp_cordeau` | 取送货车辆路径（VRPPD） | Cordeau DARP | 68 | 54 / 14 | 0.1 MiB | [官方](https://chairelogistique.hec.ca/data/darp/) | 未核实 / unverified |
+
+### 2.排程与调度（Scheduling）
+
+| 目录名 | 问题 | 数据集 | 实例数 | dev / test | 下载大小 | 来源 | 许可 |
+|---|---|---|---|---|---|---|---|
+| `05_jsp_orlib` | 作业车间调度（JSP） | OR-Library（FT/LA/ABZ/ORB/TA） | 82 | 66 / 16 | 0.0 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/jobshopinfo.html) | MIT |
+| `05_jsp_taillard` | 作业车间调度（JSP） | Taillard | 80 | 64 / 16 | 0.2 MiB | [官方](https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/ordonnancement.html) | 未核实 / unverified |
+| `05_jsp_jsplib` | 作业车间调度（JSP） | JSBLIB | 162 | 130 / 32 | 0.3 MiB | [官方](https://github.com/tamy0612/JSPLIB) | 未核实 / unverified |
+| `06_fsp_taillard` | 流水车间调度（FSP） | Taillard | 120 | 96 / 24 | 0.2 MiB | [官方](https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/ordonnancement.html) | 未核实 / unverified |
+| `06_fsp_demirkol` | 流水车间调度（FSP） | Demirkol | 200 | 160 / 40 | 0.3 MiB | [第三方镜像](https://github.com/yasuoman/ShopSchedulingBenchmarkProblems) | 未核实 / unverified |
+| `07_fjsp_brandimarte` | 柔性作业车间调度（FJSP） | Brandimarte | 15 | 12 / 3 | 0.0 MiB | [第三方镜像](https://github.com/ScheduleOpt/benchmarks/tree/main/flexible-jobshop/instances/fjsp/Brandimarte1993) | CC-BY-SA-4.0（镜像仓库标注） |
+| `07_fjsp_hurink` | 柔性作业车间调度（FJSP） | Hurk | 198 | 159 / 39 | 0.4 MiB | [第三方镜像](https://people.idsia.ch/~monaldo/fjsp.html) | 未核实 / unverified |
+| `07_fjsp_barnes` | 柔性作业车间调度（FJSP） | Barnes | 21 | 14 / 7 | 0.2 MiB | [第三方镜像](https://people.idsia.ch/~monaldo/fjsp.html) | 未核实 / unverified |
+| `08_rcpsp_psplib` | 资源受限项目调度（RCPSP） | PSPLIB（J30-J120） | 2,040 | 1,632 / 408 | 4.4 MiB | [官方](https://www.om-db.wi.tum.de/psplib/getdata.php?mode=sm) | 未核实 / unverified |
+| `08_rcpsp_mmlib` | 资源受限项目调度（RCPSP） | MMLIB | 4,320 | 3,456 / 864 | 26.7 MiB | [官方](https://github.com/MarioVanhoucke/MMLIB-Multi-Mode-Resource-Constrained-Project-Library) | 未核实 / unverified |
+| `08_rcpsp_rg300` | 资源受限项目调度（RCPSP） | RG300 | 480 | 384 / 96 | 6.6 MiB | [官方](https://github.com/MarioVanhoucke/RCPLIB-Resource-Constrained-Project-Library) | 未核实 / unverified |
+| `09_roster_itc2007` | 排班：护士排班 | ITC2007 | 57 | 46 / 11 | 1.1 MiB | [第三方镜像](http://www.cs.qub.ac.uk/itc2007/) | 未核实 / unverified |
+| `09_roster_xhstt` | 排班：护士排班 | XHSTT | 49 | 39 / 10 | 2.9 MiB | [官方](https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/) | 未核实 / unverified |
+| `09_roster_inrc2` | 排班：护士排班 | INRC-II | 43 | 34 / 9 | 2.6 MiB | [官方](https://mobiz.vives.be/inrc2/?page_id=20) | 未核实 / unverified |
+
+### 3.装箱与下料（Packing & Cutting）
+
+| 目录名 | 问题 | 数据集 | 实例数 | dev / test | 下载大小 | 来源 | 许可 |
+|---|---|---|---|---|---|---|---|
+| `10_bpp_bpplib` | 一维装箱（1D Bin Packing） | BPPLIB（Falkenauer、Scholl、Schwerin、Hard28） | 1,598 | 1,278 / 320 | 0.8 MiB | [官方](https://github.com/mdelorme2/BPPLIB) | CC-BY-NC-ND-4.0 |
+| `11_pack_bpplib2d3d` | 二维、三维装箱、条带装箱 | BPPLIB 2D/3D | 3,070 | 2,456 / 614 | 4.4 MiB | [2DPackLib 官方，GCUT、VU 为补齐来源](https://site.unibo.it/operations-research/en/research/2dpacklib) | GCUT: MIT；packingsolver 仓库: MIT；其余未核实 |
+| `11_pack_orlib` | 二维、三维装箱、条带装箱 | OR-Library | 1,892 | 1,514 / 378 | 0.7 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/info.html) | MIT |
+| `12_cut_orlib` | 下料问题（Cutting Stock） | OR-Library cutting stock | 688 | 550 / 138 | 1.7 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/info.html) | MIT |
+| `12_cut_csplib` | 下料问题（Cutting Stock） | CSPLIB | 28 | 22 / 6 | 0.0 MiB | [官方](https://www.csplib.org/Problems/) | CC-BY-4.0 |
+| `13_kp_orlib` | 背包问题（Knapsack） | OR-Library knapsack | 325 | 260 / 65 | 4.1 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/mknapinfo.html) | MIT |
+| `13_kp_pisinger` | 背包问题（Knapsack） | Pisinger | 31,800 | 25,440 / 6,360 | 939.7 MiB | [第三方镜像](https://hjemmesider.diku.dk/~pisinger/codes.html) | 未核实 / unverified |
+| `13_kp_sac94` | 背包问题（Knapsack） | SAC-94 | 55 | 44 / 11 | 0.0 MiB | [官方](https://www.cs.cmu.edu/Groups/AI/areas/genetic/ga/test/sac/0.html) | 未核实 / unverified |
+| `14_nest_esicup` | 二维不规则排样（Nesting） | ESICUP | 1,078 | 862 / 216 | 6.2 MiB | [官方](https://github.com/ESICUP/datasets/tree/main/2d_irregular) | CC0-1.0；sparrow: MIT |
+
+### 4.设施选址（Facility Location）
+
+| 目录名 | 问题 | 数据集 | 实例数 | dev / test | 下载大小 | 来源 | 许可 |
+|---|---|---|---|---|---|---|---|
+| `15_fl_orlib` | 无容量、有容量选址（UFL / CFLP） | OR-Library (cap41–cap134) | 49 | 37 / 12 | 3.7 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/capinfo.html) | MIT |
+| `15_fl_beasley` | 无容量、有容量选址（UFL / CFLP） | Beasley | — | 同 `15_fl_orlib` | — | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/capinfo.html) | — |
+| `16_pmed_orlib` | p-中值、p-中心 | OR-Library pmed1–pmed40 | 40 | 32 / 8 | 0.8 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/pmedinfo.html) | MIT |
+| `17_hub_orlib` | Hub 选址 | OR-Library hub | 2 | 1 / 1 | 0.1 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/phubinfo.html) | MIT |
+| `17_hub_cab` | Hub 选址 | CAB | 1 | 未划分 | 0.0 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/phubinfo.html) | MIT |
+| `17_hub_ap` | Hub 选址 | Australia Post | 1 | 未划分 | 0.2 MiB | [官方](https://github.com/andreas-ernst/Mathprog-ORlib/blob/HEAD/info/readmeAP.md) | 未核实 / unverified |
+| `18_mclp_orlib` | 最大覆盖选址 | OR-Library | — | 未找到数据 | — | [未知](https://people.brunel.ac.uk/~mastjjb/jeb/info.html) | — |
+
+### 5.分配问题（Assignment）
+
+| 目录名 | 问题 | 数据集 | 实例数 | dev / test | 下载大小 | 来源 | 许可 |
+|---|---|---|---|---|---|---|---|
+| `19_lap_orlib` | 线性分配（LAP） | OR-Library assignment | 12 | 10 / 2 | 3.8 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/assigninfo.html) | MIT |
+| `20_qap_qaplib` | 二次分配（QAP） | QAPLIB | 136 | 109 / 27 | 0.8 MiB | [QAPLIB 现托管主页](https://coral.ise.lehigh.edu/data-sets/qaplib/) | 未核实 / unverified |
+| `21_gap_orlib` | 广义分配（GAP） | OR-Library gap | 84 | 67 / 17 | 0.1 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/gapinfo.html) | MIT |
+
+### 6.图与网络（Graph & Network）
+
+| 目录名 | 问题 | 数据集 | 实例数 | dev / test | 下载大小 | 来源 | 许可 |
+|---|---|---|---|---|---|---|---|
+| `22_mis_dimacs` | 最大独立集、最大团、顶点覆盖（MIS, Max Clique, Vertex Cover） | DIMACS | 80 | 64 / 16 | 30.8 MiB | [官方](https://archive.dimacs.rutgers.edu/Challenges/) | 未核实 / unverified |
+| `22_mis_bhoslib` | 最大独立集、最大团、顶点覆盖（MIS, Max Clique, Vertex Cover） | BHOSLIB | 41 | 33 / 8 | 19.0 MiB | [第三方镜像](https://rb-bench.github.io/benchmarks/hidden-opt-graph.html) | 未核实 / unverified |
+| `22_mis_frontierco` | 最大独立集、最大团、顶点覆盖（MIS, Max Clique, Vertex Cover） | FrontierCO | 73 | 58 / 15 | 20.6 MiB | [官方](https://huggingface.co/datasets/CO-Bench/FrontierCO) | MIT |
+| `23_cut_gset` | 最大割（MaxCut）、二次无约束 0/1 优化 | Gset | 71 | 57 / 14 | 3.2 MiB | [官方](https://web.stanford.edu/~yyye/yyye/Gset/) | 未核实 / unverified |
+| `23_cut_bigmaq` | 最大割（MaxCut）、二次无约束 0/1 优化 | Big Mac | 343 | 274 / 69 | 12.2 MiB | [官方](https://biqmac.aau.at/biqmaclib.html) | 未核实 / unverified |
+| `23_cut_mqlib` | 最大割（MaxCut）、二次无约束 0/1 优化 | MQLib | 3,396 | 2,717 / 679 | 10,183.3 MiB | [官方](https://github.com/MQLib/MQLib) | MIT（MQLib 仓库标注） |
+| `24_col_dimacs` | 图着色（Graph Coloring） | DIMACS | 91 | 73 / 18 | 15.3 MiB | [官方](https://mat.tepper.cmu.edu/COLOR/instances.html) | 未核实 / unverified |
+| `24_col_color02` | 图着色（Graph Coloring） | COLOR02/04 | 119 | 95 / 24 | 5.6 MiB | [官方](https://mat.tepper.cmu.edu/COLOR02/) | 未核实 / unverified |
+| `24_col_itc` | 图着色（Graph Coloring） | ITC | — | 未找到数据 | — | — | — |
+| `25_stp_steinlib` | 斯坦纳树（Steiner Tree） | SteinLib | 1,377 | 1,103 / 274 | 670.7 MiB | [官方](https://steinlib.zib.de/steinlib.php) | 未核实 / unverified |
+| `26_net_dimacs` | 网络设计与流（Network Design & Flow） | DIMACS | 14,240 | 11,392 / 2,848 | 1,768.7 MiB | [官方](https://dimacs11.zib.de/downloads.html) | 未核实 / unverified |
+| `26_net_miplib` | 网络设计与流（Network Design & Flow） | MIPLIB | 55 | 44 / 11 | 39.8 MiB | [官方](https://miplib.zib.de/tag_collection.html) | 未核实 / unverified |
+| `26_net_sndlib` | 网络设计与流（Network Design & Flow） | SNDlib | 26 | 21 / 5 | 2.0 MiB | [官方](https://sndlib.put.poznan.pl/networks.overview.action) | 未核实 / unverified |
+| `26_net_steinlib` | 网络设计与流（Network Design & Flow） | SteinLib | — | 同 `25_stp_steinlib` | — | [官方](https://steinlib.zib.de/steinlib.php) | — |
+
+### 7.集合问题（Set Problems）
+
+| 目录名 | 问题 | 数据集 | 实例数 | dev / test | 下载大小 | 来源 | 许可 |
+|---|---|---|---|---|---|---|---|
+| `27_scp_orlib` | 集合覆盖（Set Cover） | OR-Library | 87 | 70 / 17 | 60.9 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html) | MIT |
+| `27_scp_beasley` | 集合覆盖（Set Cover） | Beasley | — | 同 `27_scp_orlib` | — | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html) | — |
+| `28_spp_orlib` | 集合打包（Set Packing） | OR-Library | 60 | 48 / 12 | 27.1 MiB | [官方](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/sppinfo.html) | MIT |
+| `29_mc_orlib` | 最大覆盖（Max Coverage） | OR-Library | — | 未找到数据 | — | [未知](https://people.brunel.ac.uk/~mastjjb/jeb/info.html) | — |
+
+### 8.通用数学规划（MIP / MINLP）
+
+| 目录名 | 问题 | 数据集 | 实例数 | dev / test | 下载大小 | 来源 | 许可 |
+|---|---|---|---|---|---|---|---|
+| `30_milp_miplib2017` | 混合整数线性规划（MILP） | MIPLIB 2017 | 1,065 | 852 / 213 | 7,114.2 MiB | [官方](https://miplib.zib.de/) | 未核实 / unverified |
+| `31_qp_qplib` | 二次规划、混合整数二次规划（QP, MIQP） | QPLIB | 453 | 362 / 91 | 108.5 MiB | [官方](https://qplib.zib.de/) | CC-BY-4.0 |
+| `31_qp_miqp` | 二次规划、混合整数二次规划（QP, MIQP） | MIQP 实例 | 25 | 20 / 5 | 5.3 MiB | [官方](https://plato.asu.edu/sub/testcases.html) | 未核实 / unverified |
+| `32_nlp_minlplib` | 非线性、混合整数非线性规划（NLP, MINLP） | MINLPLIB | 1,633 | 1,306 / 327 | 264.7 MiB | [官方](https://www.minlplib.org/) | CC-BY-4.0 |
+| `32_nlp_cutest` | 非线性、混合整数非线性规划（NLP, MINLP） | CUTEst | 1,567 | 1,254 / 313 | 572.3 MiB | [官方](https://github.com/ralna/SIF) | BSD-3-Clause |
 
 ## datasets
 

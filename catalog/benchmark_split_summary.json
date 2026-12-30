@@ -1,0 +1,480 @@
+{
+ "17_hub_ap": {
+  "n": 1,
+  "clusters": 1,
+  "dev": 0,
+  "test": 0,
+  "split": false
+ },
+ "17_hub_cab": {
+  "n": 1,
+  "clusters": 1,
+  "dev": 0,
+  "test": 0,
+  "split": false
+ },
+ "17_hub_orlib": {
+  "n": 2,
+  "clusters": 2,
+  "dev": 1,
+  "test": 1,
+  "split": true,
+  "shared": 2
+ },
+ "19_lap_orlib": {
+  "n": 12,
+  "clusters": 12,
+  "dev": 10,
+  "test": 2,
+  "split": true,
+  "shared": 0
+ },
+ "07_fjsp_brandimarte": {
+  "n": 15,
+  "clusters": 15,
+  "dev": 12,
+  "test": 3,
+  "split": true,
+  "shared": 0
+ },
+ "07_fjsp_barnes": {
+  "n": 21,
+  "clusters": 3,
+  "dev": 14,
+  "test": 7,
+  "split": true,
+  "shared": 7
+ },
+ "31_qp_miqp": {
+  "n": 25,
+  "clusters": 23,
+  "dev": 20,
+  "test": 5,
+  "split": true,
+  "shared": 5
+ },
+ "26_net_sndlib": {
+  "n": 26,
+  "clusters": 26,
+  "dev": 21,
+  "test": 5,
+  "split": true,
+  "shared": 0
+ },
+ "01_tsp_national": {
+  "n": 27,
+  "clusters": 27,
+  "dev": 22,
+  "test": 5,
+  "split": true,
+  "shared": 0
+ },
+ "12_cut_csplib": {
+  "n": 28,
+  "clusters": 14,
+  "dev": 22,
+  "test": 6,
+  "split": true,
+  "shared": 0
+ },
+ "16_pmed_orlib": {
+  "n": 40,
+  "clusters": 40,
+  "dev": 32,
+  "test": 8,
+  "split": true,
+  "shared": 0
+ },
+ "22_mis_bhoslib": {
+  "n": 41,
+  "clusters": 41,
+  "dev": 33,
+  "test": 8,
+  "split": true,
+  "shared": 16
+ },
+ "09_roster_inrc2": {
+  "n": 43,
+  "clusters": 23,
+  "dev": 34,
+  "test": 9,
+  "split": true,
+  "shared": 0
+ },
+ "09_roster_xhstt": {
+  "n": 49,
+  "clusters": 49,
+  "dev": 39,
+  "test": 10,
+  "split": true,
+  "shared": 0
+ },
+ "15_fl_orlib": {
+  "n": 49,
+  "clusters": 6,
+  "dev": 37,
+  "test": 12,
+  "split": true,
+  "shared": 0
+ },
+ "13_kp_sac94": {
+  "n": 55,
+  "clusters": 24,
+  "dev": 44,
+  "test": 11,
+  "split": true,
+  "shared": 55
+ },
+ "26_net_miplib": {
+  "n": 55,
+  "clusters": 55,
+  "dev": 44,
+  "test": 11,
+  "split": true,
+  "shared": 55
+ },
+ "03_vrptw_solomon": {
+  "n": 56,
+  "clusters": 56,
+  "dev": 45,
+  "test": 11,
+  "split": true,
+  "shared": 0
+ },
+ "09_roster_itc2007": {
+  "n": 57,
+  "clusters": 57,
+  "dev": 46,
+  "test": 11,
+  "split": true,
+  "shared": 0
+ },
+ "28_spp_orlib": {
+  "n": 60,
+  "clusters": 60,
+  "dev": 48,
+  "test": 12,
+  "split": true,
+  "shared": 0
+ },
+ "04_darp_cordeau": {
+  "n": 68,
+  "clusters": 58,
+  "dev": 54,
+  "test": 14,
+  "split": true,
+  "shared": 0
+ },
+ "23_cut_gset": {
+  "n": 71,
+  "clusters": 48,
+  "dev": 57,
+  "test": 14,
+  "split": true,
+  "shared": 71
+ },
+ "22_mis_frontierco": {
+  "n": 73,
+  "clusters": 73,
+  "dev": 58,
+  "test": 15,
+  "split": true,
+  "shared": 53
+ },
+ "05_jsp_taillard": {
+  "n": 80,
+  "clusters": 80,
+  "dev": 64,
+  "test": 16,
+  "split": true,
+  "shared": 80
+ },
+ "22_mis_dimacs": {
+  "n": 80,
+  "clusters": 80,
+  "dev": 64,
+  "test": 16,
+  "split": true,
+  "shared": 37
+ },
+ "05_jsp_orlib": {
+  "n": 82,
+  "clusters": 82,
+  "dev": 66,
+  "test": 16,
+  "split": true,
+  "shared": 82
+ },
+ "21_gap_orlib": {
+  "n": 84,
+  "clusters": 84,
+  "dev": 67,
+  "test": 17,
+  "split": true,
+  "shared": 0
+ },
+ "27_scp_orlib": {
+  "n": 87,
+  "clusters": 87,
+  "dev": 70,
+  "test": 17,
+  "split": true,
+  "shared": 0
+ },
+ "01_tsp_dimacs": {
+  "n": 90,
+  "clusters": 90,
+  "dev": 72,
+  "test": 18,
+  "split": true,
+  "shared": 34
+ },
+ "24_col_dimacs": {
+  "n": 91,
+  "clusters": 91,
+  "dev": 73,
+  "test": 18,
+  "split": true,
+  "shared": 81
+ },
+ "02_cvrp_vrplib": {
+  "n": 101,
+  "clusters": 70,
+  "dev": 81,
+  "test": 20,
+  "split": true,
+  "shared": 80
+ },
+ "01_tsp_vlsi": {
+  "n": 102,
+  "clusters": 102,
+  "dev": 82,
+  "test": 20,
+  "split": true,
+  "shared": 0
+ },
+ "01_tsp_tsplib": {
+  "n": 111,
+  "clusters": 109,
+  "dev": 89,
+  "test": 22,
+  "split": true,
+  "shared": 62
+ },
+ "24_col_color02": {
+  "n": 119,
+  "clusters": 119,
+  "dev": 95,
+  "test": 24,
+  "split": true,
+  "shared": 73
+ },
+ "06_fsp_taillard": {
+  "n": 120,
+  "clusters": 120,
+  "dev": 96,
+  "test": 24,
+  "split": true,
+  "shared": 0
+ },
+ "20_qap_qaplib": {
+  "n": 136,
+  "clusters": 136,
+  "dev": 109,
+  "test": 27,
+  "split": true,
+  "shared": 0
+ },
+ "05_jsp_jsplib": {
+  "n": 162,
+  "clusters": 162,
+  "dev": 130,
+  "test": 32,
+  "split": true,
+  "shared": 162
+ },
+ "07_fjsp_hurink": {
+  "n": 198,
+  "clusters": 66,
+  "dev": 159,
+  "test": 39,
+  "split": true,
+  "shared": 174
+ },
+ "06_fsp_demirkol": {
+  "n": 200,
+  "clusters": 200,
+  "dev": 160,
+  "test": 40,
+  "split": true,
+  "shared": 0
+ },
+ "03_vrptw_homberger": {
+  "n": 300,
+  "clusters": 300,
+  "dev": 240,
+  "test": 60,
+  "split": true,
+  "shared": 0
+ },
+ "13_kp_orlib": {
+  "n": 325,
+  "clusters": 295,
+  "dev": 260,
+  "test": 65,
+  "split": true,
+  "shared": 54
+ },
+ "23_cut_bigmaq": {
+  "n": 343,
+  "clusters": 303,
+  "dev": 274,
+  "test": 69,
+  "split": true,
+  "shared": 343
+ },
+ "04_pdptw_lilim": {
+  "n": 354,
+  "clusters": 354,
+  "dev": 283,
+  "test": 71,
+  "split": true,
+  "shared": 0
+ },
+ "31_qp_qplib": {
+  "n": 453,
+  "clusters": 453,
+  "dev": 362,
+  "test": 91,
+  "split": true,
+  "shared": 89
+ },
+ "08_rcpsp_rg300": {
+  "n": 480,
+  "clusters": 480,
+  "dev": 384,
+  "test": 96,
+  "split": true,
+  "shared": 0
+ },
+ "12_cut_orlib": {
+  "n": 688,
+  "clusters": 667,
+  "dev": 550,
+  "test": 138,
+  "split": true,
+  "shared": 670
+ },
+ "30_milp_miplib2017": {
+  "n": 1065,
+  "clusters": 1065,
+  "dev": 852,
+  "test": 213,
+  "split": true,
+  "shared": 55
+ },
+ "14_nest_esicup": {
+  "n": 1078,
+  "clusters": 808,
+  "dev": 862,
+  "test": 216,
+  "split": true,
+  "shared": 0
+ },
+ "25_stp_steinlib": {
+  "n": 1377,
+  "clusters": 1170,
+  "dev": 1103,
+  "test": 274,
+  "split": true,
+  "shared": 1361
+ },
+ "32_nlp_cutest": {
+  "n": 1567,
+  "clusters": 1567,
+  "dev": 1254,
+  "test": 313,
+  "split": true,
+  "shared": 21
+ },
+ "10_bpp_bpplib": {
+  "n": 1598,
+  "clusters": 1598,
+  "dev": 1278,
+  "test": 320,
+  "split": true,
+  "shared": 0
+ },
+ "32_nlp_minlplib": {
+  "n": 1633,
+  "clusters": 1630,
+  "dev": 1306,
+  "test": 327,
+  "split": true,
+  "shared": 96
+ },
+ "11_pack_orlib": {
+  "n": 1892,
+  "clusters": 1145,
+  "dev": 1514,
+  "test": 378,
+  "split": true,
+  "shared": 91
+ },
+ "08_rcpsp_psplib": {
+  "n": 2040,
+  "clusters": 2040,
+  "dev": 1632,
+  "test": 408,
+  "split": true,
+  "shared": 0
+ },
+ "11_pack_bpplib2d3d": {
+  "n": 3070,
+  "clusters": 2833,
+  "dev": 2456,
+  "test": 614,
+  "split": true,
+  "shared": 752
+ },
+ "23_cut_mqlib": {
+  "n": 3396,
+  "clusters": 3002,
+  "dev": 2717,
+  "test": 679,
+  "split": true,
+  "shared": 1951
+ },
+ "08_rcpsp_mmlib": {
+  "n": 4320,
+  "clusters": 4320,
+  "dev": 3456,
+  "test": 864,
+  "split": true,
+  "shared": 0
+ },
+ "02_cvrp_cvrplib": {
+  "n": 10376,
+  "clusters": 10349,
+  "dev": 8301,
+  "test": 2075,
+  "split": true,
+  "shared": 73
+ },
+ "26_net_dimacs": {
+  "n": 14240,
+  "clusters": 11806,
+  "dev": 11392,
+  "test": 2848,
+  "split": true,
+  "shared": 2201
+ },
+ "13_kp_pisinger": {
+  "n": 31800,
+  "clusters": 31800,
+  "dev": 25440,
+  "test": 6360,
+  "split": true,
+  "shared": 0
+ }
+}

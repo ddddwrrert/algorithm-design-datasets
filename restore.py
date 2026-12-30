@@ -4,8 +4,10 @@
 Usage:
   python restore.py --list
   python restore.py --out ./data                 # everything
-  python restore.py --out ./data CO-Bench HeuriGym
+  python restore.py --out ./data 01_tsp_tsplib HeuriGym
   python restore.py --out ./data aad_datasets
+  python restore.py --out ./data benchmark_datasets
+  python restore.py --out ./data 01_tsp_tsplib
 """
 import argparse, hashlib, io, json, os, re, shutil, sys, tarfile, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -108,17 +110,28 @@ def target(out, name):
 
 def extract(arc, paths, out):
     n = total = 0
+    copies = []
     raw = io.BufferedReader(Concat(paths), 1 << 20)
     with raw, tarfile.open(fileobj=zstd_reader(raw), mode='r|', bufsize=1 << 20) as tf:
         for m in tf:
             if not m.isfile():
                 raise ValueError('unexpected entry: ' + m.name)
+            if m.name == '_restore_copies.json':
+                copies = json.loads(tf.extractfile(m).read().decode('utf-8'))
+                continue
             dst = target(out, m.name)
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             with tf.extractfile(m) as src, open(dst, 'wb') as f:
                 shutil.copyfileobj(src, f, 1 << 20)
             n += 1
             total += m.size
+    # Identical files (e.g. original/ and split/) are stored once per archive.
+    for src, dst in copies:
+        src, dst = target(out, src), target(out, dst)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copyfile(src, dst)
+        n += 1
+        total += os.path.getsize(dst)
     if (n, total) != (arc['files'], arc['bytes']):
         raise RuntimeError(f'{arc["id"]}: content mismatch')
 

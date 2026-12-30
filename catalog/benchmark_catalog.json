@@ -1,0 +1,2502 @@
+[
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "旅行商问题（TSP）",
+  "id": "01_tsp_tsplib",
+  "name": "TSPLIB",
+  "status": "downloaded",
+  "scope": "仅对称 TSP 实例（官方 ALL_tsp.tar.gz 中的全部 .tsp 文件）",
+  "reported_count": "111 个对称 TSP（官方最优解页列出）；另有 HCP 9、ATSP 19、SOP 41、CVRP 16（按各类索引页链接计数，未收录）",
+  "reported_scale": "14–85,900 个城市（Waterloo 页面概述）",
+  "measured_note": "111 个，14–85,900 节点；按距离类型：EUC_2D 78、EXPLICIT 17、GEO 10、CEIL_2D 4、ATT 2",
+  "page_url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/",
+  "download_urls": [
+   "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/ALL_tsp.tar.gz"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "TSPLIB 官网",
+    "url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/",
+    "evidence": "TSPLIB 收录对称 TSP、HCP、ATSP、SOP、CVRP 五类实例"
+   },
+   {
+    "title": "Optimal solutions for symmetric TSPs",
+    "url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html",
+    "evidence": "列出 111 个不同的对称 TSP 实例名，与下载内容一致"
+   },
+   {
+    "title": "TSPLIB 95 (G. Reinelt)",
+    "url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/tsp95.pdf",
+    "evidence": "格式说明；xray.problems 为生成 12 个晶体学问题的程序与数据"
+   },
+   {
+    "title": "TSP Test Data (Waterloo)",
+    "url": "https://www.math.uwaterloo.ca/tsp/data/index.html",
+    "evidence": "TSPLIB 含 100 多个实例，规模 14–85,900 城市"
+   }
+  ],
+  "notes": "官方站点可经 HTTPS 访问。索引页有个别失效链接（如 rbg323、linhp138），故使用总压缩包。.tsp.gz 已解压，内容未改；32 个最优路径文件及 xray 生成程序仅留在 raw。family 取 EDGE_WEIGHT_TYPE，全部设置 tsp: 别名。dsj1000 文件为 CEIL_2D，最优解页另列 EUC_2D 版本。lin318/linhp318（坐标相同，后者含固定边）、bayg29/bays29（同 29 城，距离不同）分别设为同一 group。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "旅行商问题（TSP）",
+  "id": "01_tsp_dimacs",
+  "name": "DIMACS TSP",
+  "status": "downloaded",
+  "scope": "第 8 届 DIMACS 挑战赛对称 TSP 全部 90 个实例：34 个 TSPLIB 实例 + 56 个随机实例（E 26、C 23、M 7）",
+  "reported_count": "89 个（说明页：TSPLIB 34、均匀 E 26、聚类 C 22、矩阵 M 7）；生成器 README 与下界文件列 90 个（C 类 23 个）",
+  "reported_scale": "TSPLIB 1,000–85,900；E 1,000–10,000,000；C 1,000–100,000（README 至 316,228）；M 1,000–10,000",
+  "measured_note": "90 个：TSPLIB 34 个（1,000–85,900 节点）、E 类 26 个（1,000–10,000,000）、C 类 23 个（1,000–316,228）、M 类 7 个（1,000–10,000）。",
+  "page_url": "https://archive.dimacs.rutgers.edu/Challenges/TSP/",
+  "download_urls": [
+   "https://archive.dimacs.rutgers.edu/Challenges/TSP/big.zip",
+   "https://archive.dimacs.rutgers.edu/Challenges/TSP/sample.zip",
+   "https://archive.dimacs.rutgers.edu/Challenges/TSP/codes.zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "About the Challenge",
+    "url": "https://archive.dimacs.rutgers.edu/Challenges/TSP/about.html",
+    "evidence": "四类测试实例：34 个 TSPLIB、26 个均匀分布、22 个聚类、7 个随机矩阵"
+   },
+   {
+    "title": "DIMACS TSP Download Page",
+    "url": "https://archive.dimacs.rutgers.edu/Challenges/TSP/download.html",
+    "evidence": "随机实例由 C 生成器产生，仅提供 E1k.1、C1k.1、M1k.1 三个样例"
+   },
+   {
+    "title": "Held-Karp bounds",
+    "url": "https://archive.dimacs.rutgers.edu/Challenges/TSP/bounds",
+    "evidence": "列出 90 个实例（TSPLIB 34、E 26、C 23、M 7）"
+   },
+   {
+    "title": "codes.zip 内 README",
+    "url": "https://archive.dimacs.rutgers.edu/Challenges/TSP/codes.zip",
+    "evidence": "给出 56 个随机实例的生成命令、种子和文件字节数。"
+   }
+  ],
+  "notes": "官方只直接提供 34 个 TSPLIB 实例和 3 个随机样例。56 个随机实例按官方 codes.zip 中 README 给出的命令和种子，用官方生成器 portgen、portcgen、portmgen 生成。E1k.1、C1k.1、M1k.1 与官方样例内容完全一致，全部 56 个文件的字节数与 README 所列一致。34 个 TSPLIB 副本与 TSPLIB 内容一致，已解压并设置 tsp: 别名。未收录非对称 TSP 页面的实例。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "旅行商问题（TSP）",
+  "id": "01_tsp_national",
+  "name": "National TSP",
+  "status": "downloaded",
+  "scope": "Waterloo National TSP 集合的全部实例",
+  "reported_count": "27 个（总览页）；详情页正文写 25 个，实际列出 27 个",
+  "reported_scale": "29–71,009 个城市（详情页；总览页下限写作 28）",
+  "measured_note": "27 个，29–71,009 节点，均为 EUC_2D",
+  "page_url": "https://www.math.uwaterloo.ca/tsp/world/countries.html",
+  "download_urls": [
+   "https://www.math.uwaterloo.ca/tsp/world/<实例名>.tsp（逐个下载，共 27 个）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "National Traveling Salesman Problems",
+    "url": "https://www.math.uwaterloo.ca/tsp/world/countries.html",
+    "evidence": "实例取自 World TSP，采用 EUC_2D 距离，用于补充 TSPLIB"
+   },
+   {
+    "title": "TSP Test Data (Waterloo)",
+    "url": "https://www.math.uwaterloo.ca/tsp/data/index.html",
+    "evidence": "National TSP 集合共 27 个问题"
+   }
+  ],
+  "notes": "详情页末尾追加了加拿大、意大利两个实例，与正文“25 个”不符。页面注明 6 个实例含重复城市坐标。与 TSPLIB 无同名实例。文件原样保存。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "旅行商问题（TSP）",
+  "id": "01_tsp_vlsi",
+  "name": "VLSI TSP",
+  "status": "downloaded",
+  "scope": "Waterloo VLSI TSP 集合的全部实例",
+  "reported_count": "102 个",
+  "reported_scale": "131–744,710 个城市",
+  "measured_note": "102 个，131–744,710 节点，均为 EUC_2D",
+  "page_url": "https://www.math.uwaterloo.ca/tsp/vlsi/index.html",
+  "download_urls": [
+   "https://www.math.uwaterloo.ca/tsp/vlsi/vlsi_tsp.tgz"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "VLSI Data Sets",
+    "url": "https://www.math.uwaterloo.ca/tsp/vlsi/index.html",
+    "evidence": "102 个实例，131–744,710 城市，由 Andre Rohe 提供，源自波恩大学 VLSI 数据"
+   },
+   {
+    "title": "TSP Test Data (Waterloo)",
+    "url": "https://www.math.uwaterloo.ca/tsp/data/index.html",
+    "evidence": "VLSI TSP 集合共 102 个问题"
+   }
+  ],
+  "notes": "sra104815 文件实际 DIMENSION 为 104814，按文件记录。从压缩包中原样取出。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "带容量车辆路径（CVRP）",
+  "id": "02_cvrp_cvrplib",
+  "name": "CVRPLIB",
+  "status": "downloaded",
+  "scope": "CVRPLib 主表中的全部 CVRP 实例（14 个非空集合）及单独发布的 XML100 集，不含解文件",
+  "reported_count": "主表 376 个，15 个集合（其中 XML 集合在主表中计 0）；XML100 页面另有 10,000 个",
+  "reported_scale": "12–30,000 个客户（官方实例表）",
+  "measured_note": "客户数 = DIMENSION − 1。XML100 的 10,000 个实例均为 100 个客户。",
+  "page_url": "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/cvrp",
+  "download_urls": [
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/4",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/5",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/9",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/10",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/11",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/12",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/13",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/14",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/15",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/16",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/17",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/18",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/19",
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/21",
+   "https://galgos.inf.puc-rio.br/cvrplib/uploads/files/xml100/instances.7z"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "CVRPLib – CVRP",
+    "url": "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/cvrp",
+    "evidence": "15 个实例集、376 个实例，并给出各集合的距离与路径数约定"
+   },
+   {
+    "title": "CVRPLib – About",
+    "url": "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/about",
+    "evidence": "站点由 Ivan Lima 与 Uchoa 等 (2017) 的作者创建"
+   },
+   {
+    "title": "New benchmark instances for the Capacitated Vehicle Routing Problem",
+    "url": "https://doi.org/10.1016/j.ejor.2016.08.012",
+    "evidence": "官网标注为 X 集合（100 个实例）的出处"
+   },
+   {
+    "title": "XML100 Instances",
+    "url": "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/cvrp/xml100",
+    "evidence": "单独页面提供 10,000 个 XML100 实例"
+   }
+  ],
+  "notes": "未收录 VRPTW 集合（456 个）。车辆数取自官网表格 |K|，AGS 与 XML100 集合无此值。XML100 占本条目绝大多数，官网建议将其用于最终测试；此处仍按统一规则划分。family 为官方集合名。坐标与需求相同的 38 个实例设 group。68 个实例与 VRPLIB 数据相同，设 cvrp:<CVRPLIB 名> 别名（62 个不同值）：坐标（误差<0.01）或距离矩阵、需求、容量、路径长度上限和服务时间一致即视为同一实例，不计车辆数和距离取整约定的差异；S031-07w 与 E-n31-k7 仅 1/465 个距离值不同，也视为同一实例。文件原样取出。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "带容量车辆路径（CVRP）",
+  "id": "02_cvrp_vrplib",
+  "name": "VRPLIB",
+  "status": "downloaded",
+  "scope": "解释为博洛尼亚大学运筹组的“VRPLIB: A Vehicle Routing Problem LIBrary”，收录其对称、非对称和带距离约束的全部 CVRP 实例",
+  "reported_count": "官网未给出；VRP-REP 列表合计 101 个（CVRP 80、DCVRP 21）",
+  "reported_scale": "未知",
+  "measured_note": "101 个（对称 72、非对称 8、距离约束 21），6–483 客户",
+  "page_url": "https://site.unibo.it/operations-research/en/research/library-of-codes-and-instances-1",
+  "download_urls": [
+   "https://site.unibo.it/operations-research/en/research/library-of-codes-and-instances-1/2l_cvrp_0.zip/@@download/file/2l_cvrp_0.zip",
+   "https://site.unibo.it/operations-research/en/research/library-of-codes-and-instances-1/asymmetric_cvrp.zip/@@download/file/Asymmetric_CVRP.zip",
+   "https://site.unibo.it/operations-research/en/research/library-of-codes-and-instances-1/dcvrp.zip/@@download/file/DCVRP.zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Library of Codes and Instances (Univ. of Bologna)",
+    "url": "https://site.unibo.it/operations-research/en/research/library-of-codes-and-instances-1",
+    "evidence": "“VRPLIB: A Vehicle Routing Problem LIBrary”下提供三类 CVRP 实例包"
+   },
+   {
+    "title": "VRP-REP/translator README",
+    "url": "https://github.com/VRP-REP/translator",
+    "evidence": "将博洛尼亚 VRPLIB 与 CVRPLIB（ATD-LAB）分列，所列数量合计 101"
+   },
+   {
+    "title": "Multi-period dynamic technician routing and scheduling problems with experience-based service times and stochastic customers",
+    "url": "https://iro.uiowa.edu/view/delivery/01IOWA_INST/12730538490002771/13730816610002771",
+    "evidence": "称 VRPLIB 由博洛尼亚大学运筹组提供，所用实例名 E072-04f 等与下载内容一致"
+   },
+   {
+    "title": "Common Restrictions Checking for Heterogeneous Transportation Problem",
+    "url": "https://iopscience.iop.org/article/10.1088/1755-1315/459/6/062019/pdf",
+    "evidence": "引用 Daniele Vigo 的 VRPLIB 作为实验数据"
+   },
+   {
+    "title": "PyVRP/VRPLIB",
+    "url": "https://github.com/PyVRP/VRPLIB",
+    "evidence": "vrplib 是读写 VRP 实例文件的 Python 包，也指一种文件格式"
+   },
+   {
+    "title": "A Capacitated Vehicle Routing Model for Distribution and Repair with a Service Center",
+    "url": "https://www.mdpi.com/2305-6290/9/1/28/pdf",
+    "evidence": "以“VRPLIB”称呼 CVRPLIB 的旧网址"
+   }
+  ],
+  "notes": "名称有歧义：原始清单将 VRPLIB 与 PyVRP 配对，而 PyVRP 的 vrplib 只是解析包和格式名；也有文献用它指 CVRPLIB。此处采用同名的独立实例库。对称实例包的官方文件名为 2l_cvrp_0.zip，内容确为对称 CVRP。72 个实例与 CVRPLIB 相同并设 cvrp: 别名：坐标（误差<0.01）或距离矩阵、需求、容量、路径长度上限和服务时间一致即视为同一实例，不计车辆数和距离取整约定的差异；S031-07w 与 E-n31-k7 仅 1/465 个距离值不同，也视为同一实例。数据相同、仅参数不同的 47 个实例设 group。车辆数取自文件头。文件原样取出。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "带时间窗车辆路径（VRPTW）",
+  "id": "03_vrptw_solomon",
+  "name": "Solomon",
+  "status": "downloaded",
+  "scope": "仅标准 100 客户的 Solomon VRPTW 实例，不含 25/50 客户子集",
+  "reported_count": "56 个",
+  "reported_scale": "100 个客户",
+  "measured_note": "56 个，均为 100 客户、25 辆车；C1 9、C2 8、R1 12、R2 11、RC1 8、RC2 8",
+  "page_url": "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/vrptw",
+  "download_urls": [
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/22"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "CVRPLib – VRPTW",
+    "url": "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/vrptw",
+    "evidence": "Solomon (1987) 集合共 56 个实例"
+   },
+   {
+    "title": "Algorithms for the Vehicle Routing and Scheduling Problems with Time Window Constraints",
+    "url": "https://doi.org/10.1287/opre.35.2.254",
+    "evidence": "问题集在数据生成方式、时间窗比例与松紧、调度期长度上有所不同"
+   },
+   {
+    "title": "VRP-REP/translator README",
+    "url": "https://github.com/VRP-REP/translator",
+    "evidence": "Solomon 的 100、50、25 客户版本各 56 个"
+   },
+   {
+    "title": "VROOM VRPTW benchmarks",
+    "url": "https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW",
+    "evidence": "收录全部 100 客户 Solomon 实例"
+   }
+  ],
+  "notes": "SINTEF 返回 403，Solomon 原主页无法连接，改用 CVRPLib 提供的原始 Solomon 格式文件；与 VROOM 镜像逐项比对一致。全部实例只有 4 种坐标与需求布局，同类实例共享布局，为保留各类内部划分未设 group。文件原样取出。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "带时间窗车辆路径（VRPTW）",
+  "id": "03_vrptw_homberger",
+  "name": "Gehring-Homberger",
+  "status": "downloaded",
+  "scope": "Gehring-Homberger 扩展 VRPTW 全部实例",
+  "reported_count": "300 个",
+  "reported_scale": "200–1,000 个客户",
+  "measured_note": "300 个；200、400、600、800、1,000 客户各 60 个",
+  "page_url": "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/vrptw",
+  "download_urls": [
+   "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/download/instance-set/23"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "CVRPLib – VRPTW",
+    "url": "https://galgos.inf.puc-rio.br/cvrplib/index.php/en/vrptw",
+    "evidence": "Homberger 等 (2005) 集合共 300 个实例"
+   },
+   {
+    "title": "A two-phase hybrid metaheuristic for the vehicle routing problem with time windows",
+    "url": "https://doi.org/10.1016/j.ejor.2004.01.027",
+    "evidence": "CVRPLib 标注的该集合出处"
+   },
+   {
+    "title": "VROOM VRPTW benchmarks",
+    "url": "https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW",
+    "evidence": "Gehring & Homberger 实例规模为 200–1000"
+   }
+  ],
+  "notes": "SINTEF 返回 403，改用 CVRPLib 提供的原始格式文件；与 rogalski-wmii-uni-lodz-pl/vrp-benchmarks、zhu-he/vrptw-data 两个镜像逐项比对一致。family 为客户数。全部实例共 25 种坐标与需求布局（每类 10 个实例共享），未设 group。文件原样取出。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "取送货车辆路径（VRPPD）",
+  "id": "04_pdptw_lilim",
+  "name": "Li & Lim PDPTW",
+  "status": "downloaded",
+  "scope": "Li & Lim PDPTW 全部六档规模的实例",
+  "reported_count": "354 个",
+  "reported_scale": "名义规模约 100–1,000 个任务（取货或送货）",
+  "measured_note": "354 个（100 档 56、200–800 档各 60、1000 档 58）；实际客户数 100–1,058，请求数为其一半",
+  "page_url": "https://github.com/rogalski-wmii-uni-lodz-pl/vrp-benchmarks",
+  "download_urls": [
+   "https://github.com/rogalski-wmii-uni-lodz-pl/vrp-benchmarks/tree/604d5e2a4989c64b66e8e441ac3acf1b0dbe7985/instances/LiLim"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "SINTEF TOP – Li & Lim benchmark",
+    "url": "https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/",
+    "evidence": "官方发布页：约 100 任务 56 个，200/400/600/800 各 60 个，1000 任务 58 个（缺 LRC2_10_8、LRC2_10_9）。"
+   },
+   {
+    "title": "Adaptive guided ejection search for pickup and delivery with time windows",
+    "url": "https://doi.org/10.3233/jifs-169149",
+    "evidence": "完整的 Li & Lim 基准含 354 个实例、6 类"
+   },
+   {
+    "title": "PyVRP/Instances – PDPTW",
+    "url": "https://github.com/PyVRP/Instances/tree/main/PDPTW",
+    "evidence": "收录 100–1000 客户的全部 Li & Lim 实例，原始文件来自 SINTEF"
+   },
+   {
+    "title": "VROOM PDPTW benchmarks",
+    "url": "https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/PDPTW",
+    "evidence": "收录全部 Li & Lim 实例并指向原文与 SINTEF"
+   },
+   {
+    "title": "A Metaheuristic for the Pickup and Delivery Problem with Time Windows",
+    "url": "https://doi.org/10.1142/S0218213003001186",
+    "evidence": "原文在六个新生成的数据集上实验"
+   }
+  ],
+  "notes": "本机无法从 SINTEF 下载（返回 403），采用保留原始格式的 GitHub 镜像。全部 354 个实例的数值与 PyVRP/Instances 转换版一致，实例名与 VROOM 镜像一致。family 为名义规模。少数实例坐标集合相同，未设 group。文件原样保存。"
+ },
+ {
+  "category": "1.路线规划（Routing）",
+  "problem": "取送货车辆路径（VRPPD）",
+  "id": "04_darp_cordeau",
+  "name": "Cordeau DARP",
+  "status": "downloaded",
+  "scope": "Cordeau 所在讲席网站 darp 目录下的全部实例：a、b 两组（branch-and-cut）和 pr 组（tabu，文献中亦称 R1a–R10b）",
+  "reported_count": "68 个（a 24 + b 24 + pr 20，据文献）",
+  "reported_scale": "a/b：16–96 个请求、2–8 辆车；pr：24–144 个请求、3–13 辆车",
+  "measured_note": "68 个，16–144 个请求；取送点数 = 2 × 请求数",
+  "page_url": "https://chairelogistique.hec.ca/data/darp/",
+  "download_urls": [
+   "https://chairelogistique.hec.ca/data/darp/branch-and-cut/<实例名>（48 个）",
+   "https://chairelogistique.hec.ca/data/darp/tabu/pr01 … pr20（20 个）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Données scientifiques – Chaire en logistique et en transport",
+    "url": "https://chairelogistique.hec.ca/donnees-scientifiques/",
+    "evidence": "J.-F. Cordeau 主持的讲席发布的数据目录含 darp"
+   },
+   {
+    "title": "Ride-time inequalities for the event-based formulation of the dial-a-ride problem",
+    "url": "https://arxiv.org/pdf/2611.12134",
+    "evidence": "a、b 组由 Cordeau (2006) 和 Ropke 等 (2007) 提出，各 24 个，2–8 辆车，16–96 个请求"
+   },
+   {
+    "title": "A linearly decreasing deterministic annealing algorithm for the multi-vehicle dial-a-ride problem",
+    "url": "https://doi.org/10.1371/journal.pone.0292683",
+    "evidence": "Cordeau & Laporte 基准 20 个实例（R1a–R10a、R1b–R10b），24–144 名乘客，3–13 辆车"
+   },
+   {
+    "title": "Adaptive Large Neighborhood Search with a Constant-Time Feasibility Test for the Dial-a-Ride Problem",
+    "url": "https://download.uni-mainz.de/RePEc/pdf/Discussion_Paper_1624.pdf",
+    "evidence": "称 Cordeau & Laporte (2003) 的 20 个实例为 pr 组；该文所述 a/b 组为 42 个"
+   }
+  ],
+  "notes": "目录本身无说明，归属依据实例命名和规模与文献吻合。pr 组文件首行第二项为取送点数，a/b 组为请求数，故请求数按正需求行计数。pr01–pr10 与 pr11–pr20 两两仅时间窗不同，设为同一 group。未下载 .res 解文件。文件原样保存。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "作业车间调度（JSP）",
+  "id": "05_jsp_orlib",
+  "name": "OR-Library（FT/LA/ABZ/ORB/TA）",
+  "status": "downloaded",
+  "scope": "jobshop1.txt 全部实例：abz5–9、ft06/10/20、la01–40、orb01–10、swv01–20、yn1–4（不含 TA）",
+  "reported_count": "82",
+  "reported_scale": "未知",
+  "measured_note": "工件数 6–50，机器数 5–20，工序数 36–500。共 82 个：abz 5、ft 3、la 40、orb 10、swv 20、yn 4。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/jobshopinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/jobshop1.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Job shop scheduling",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/jobshopinfo.html",
+    "evidence": "jobshop1 含 82 个常用实例；jobshop2 是 Taillard 实例的生成代码。"
+   },
+   {
+    "title": "jobshop1.txt 文件头",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/jobshop1.txt",
+    "evidence": "列出 abz、ft、la、orb、swv、yn 六族及其出处。"
+   }
+  ],
+  "notes": "jobshop1.txt 不含 TA 实例，另含 swv、yn 两族；Taillard 实例在 OR-Library 中仅以生成代码 jobshop2 提供，未收录。来源未给出总体规模。逐实例切分时原样保留规模行与数据行，去掉分隔线和描述行（描述保留在 raw）。机器编号从 0 起。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "作业车间调度（JSP）",
+  "id": "05_jsp_taillard",
+  "name": "Taillard",
+  "status": "downloaded",
+  "scope": "Taillard 作业车间实例 ta01–ta80",
+  "reported_count": "80",
+  "reported_scale": "8 种规模，15×15 至 100×20（工件×机器）",
+  "measured_note": "工件数 15–100，机器数 15–20，工序数 225–2000。8 个规模组，每组 10 个。",
+  "page_url": "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/ordonnancement.html",
+  "download_urls": [
+   "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/jobshop.dir/tai{工件数}_{机器数}.txt（8 个文件，如 tai15_15.txt）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Éric Taillard's page: Scheduling instances",
+    "url": "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/ordonnancement.html",
+    "evidence": "官网列出 8 组作业车间实例文件。"
+   },
+   {
+    "title": "Taillard job shop best bounds",
+    "url": "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/jobshop.dir/best_lb_up.txt",
+    "evidence": "实例编号为 ta01–ta80，按规模分组。"
+   },
+   {
+    "title": "ScheduleOpt JSPLib",
+    "url": "https://github.com/ScheduleOpt/benchmarks/blob/main/jobshop/README.md",
+    "evidence": "Taillard 1993 提出 80 个作业车间实例，8 种规模，15×15 至 100×20。"
+   }
+  ],
+  "notes": "旧域名 mistic.heig-vd.ch 无法访问，改用新域名 mistic.iict-heig-vd.ch。将每个多实例文件按实例原样切分，保留官方格式（Times 与 Machines 两段，机器编号从 1 起，头部含旧的上下界）。编号与内容已逐一核对，与 JSPLIB 一致。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "作业车间调度（JSP）",
+  "id": "05_jsp_jsplib",
+  "name": "JSBLIB",
+  "status": "downloaded",
+  "scope": "未找到名为 JSBLIB 的库，按拼写错误理解为 JSPLIB（tamy0612/JSPLIB），收录其全部实例",
+  "reported_count": "162（README 各族数量之和）",
+  "reported_scale": "工件 6–100，机器 5–20（据 instances.json）",
+  "measured_note": "工件数 6–100，机器数 5–20，工序数 36–2000。abz 5、ft 3、la 40、orb 10、swv 20、yn 4、ta 80。",
+  "page_url": "https://github.com/tamy0612/JSPLIB",
+  "download_urls": [
+   "https://github.com/tamy0612/JSPLIB"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "JSPLIB README",
+    "url": "https://github.com/tamy0612/JSPLIB",
+    "evidence": "收录 ABZ5–9、FT06/10/20、LA01–40、ORB01–10、SWV01–20、yn1–4、ta01–80。"
+   },
+   {
+    "title": "kennyvinente/optimization2026 TRABALHO02",
+    "url": "https://github.com/kennyvinente/optimization2026/blob/HEAD/atividades/TRABALHO02/README.md",
+    "evidence": "GitHub 上唯一与调度相关的 “jsblib” 用法，实际目录名为 jsplib_subset。"
+   },
+   {
+    "title": "ScheduleOpt JSPLib",
+    "url": "https://scheduleopt.github.io/benchmarks/jsplib",
+    "evidence": "另一个同名 JSPLib，除经典实例和 Taillard 外还收录 dmu 等更多实例。"
+   }
+  ],
+  "notes": "网页搜索和 GitHub 检索 “JSBLIB” 均未发现同名调度基准库，故解释为 JSPLIB 的笔误。ScheduleOpt 另发布了更新、规模更大的同名库 JSPLib（https://scheduleopt.github.io/benchmarks/jsplib），此处未采用，使用的是 tamy0612/JSPLIB。82 个经典实例与 OR-Library、80 个 ta 实例与 Taillard 官网内容完全一致。文件内容未改（部分文件含 # 注释行），仅加 .txt 后缀；机器编号从 0 起。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "流水车间调度（FSP）",
+  "id": "06_fsp_taillard",
+  "name": "Taillard",
+  "status": "downloaded",
+  "scope": "Taillard 置换流水车间实例 ta001–ta120",
+  "reported_count": "120",
+  "reported_scale": "12 种规模，20×5 至 500×20（工件×机器）",
+  "measured_note": "工件数 20–500，机器数 5–20，工序数 100–10000。12 个规模组，每组 10 个。",
+  "page_url": "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/ordonnancement.html",
+  "download_urls": [
+   "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/flowshop.dir/tai{工件数}_{机器数}.txt（12 个文件，如 tai20_5.txt）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Éric Taillard's page: Scheduling instances",
+    "url": "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/ordonnancement.html",
+    "evidence": "官网列出 12 组流水车间实例文件。"
+   },
+   {
+    "title": "Taillard flow shop best bounds",
+    "url": "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/flowshop.dir/best_lb_up.txt",
+    "evidence": "编号 ta001–ta120，注明仅允许置换调度。"
+   }
+  ],
+  "notes": "旧域名 mistic.heig-vd.ch 无法访问，改用新域名 mistic.iict-heig-vd.ch。将每个多实例文件按实例原样切分，保留官方格式（每行对应一台机器，头部含旧的上下界）。抽样 7 个实例与 ScheduleOpt 镜像核对一致。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "流水车间调度（FSP）",
+  "id": "06_fsp_demirkol",
+  "name": "Demirkol",
+  "status": "downloaded",
+  "scope": "Demirkol、Mehta、Uzsoy（1998）基准中的全部流水车间实例：F//Cmax 与 F//Lmax（不含作业车间实例）",
+  "reported_count": "200（Cmax 40、Lmax 160，据镜像参数表）；原基准含作业车间共 600 个",
+  "reported_scale": "工件 20–50，机器 15 或 20，共 8 种规模（据镜像参数表）",
+  "measured_note": "工件数 20–50，机器数 15–20，工序数 300–1000。每种规模 Cmax 5 个、Lmax 20 个（4 种 T/R 交期参数组合各 5 个）；加工时间 1–200，交期 -878–7912。",
+  "page_url": "https://github.com/yasuoman/ShopSchedulingBenchmarkProblems",
+  "download_urls": [
+   "https://github.com/yasuoman/ShopSchedulingBenchmarkProblems/blob/master/FCmaxProblems/FCmax.txt",
+   "https://github.com/yasuoman/ShopSchedulingBenchmarkProblems/blob/master/FLmaxProblems/FLmax.txt"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "ShopSchedulingBenchmarkProblems",
+    "url": "https://github.com/yasuoman/ShopSchedulingBenchmarkProblems",
+    "evidence": "镜像该论文的基准数据、说明、生成参数和代码；六类实例合计 600 个，其中流水车间 Cmax 40 个、Lmax 160 个。"
+   },
+   {
+    "title": "Demirkol, Mehta & Uzsoy (1998), Benchmarks for shop scheduling problems",
+    "url": "https://doi.org/10.1016/s0377-2217(97)00019-2",
+    "evidence": "该基准的原始论文（EJOR 109(1):137–141），镜像 README 注明数据出自此文。"
+   },
+   {
+    "title": "ScheduleOpt JSPLib",
+    "url": "https://github.com/ScheduleOpt/benchmarks/blob/main/jobshop/README.md",
+    "evidence": "Demirkol 等共提出 600 个实例，覆盖流水车间与作业车间及多种目标。"
+   },
+   {
+    "title": "hard-instances-on-demand-artifact: demirkol-fcmax.txt",
+    "url": "https://github.com/martinkoutecky/hard-instances-on-demand-artifact/blob/HEAD/comparisons/npfs/demirkol-fcmax.txt",
+    "evidence": "另一份取自作者原站存档的 Cmax 数据，与本镜像内容一致。"
+   },
+   {
+    "title": "Ritt & Costa (2016) 补充数据，Rossi & Lanzetta (2013) 表 4",
+    "url": "https://github.com/mrpritt/npfs2",
+    "evidence": "40 个 Cmax 实例的规模、下界和 Demirkol 1998 结果与数据文件吻合。"
+   }
+  ],
+  "notes": "作者原站无法访问，采用 GitHub 镜像。FCmax.txt 与另一 GitHub 镜像（martinkoutecky/hard-instances-on-demand-artifact）仅差文件末尾一个换行。Lmax 数据用镜像所附参数和生成算法复核一致。逐实例切分时原样保留数据行，去掉含名称、上下界和 CPU 时间的头部（保留在 raw）。每行一个工件，为（机器，加工时间）对，机器编号从 1 起；Lmax 实例每行末尾多一个整数，为该工件的交期（可为负），数据中没有释放时间。family 按目标分为 Cmax、Lmax。各实例加工时间互不相同，未设 group。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "柔性作业车间调度（FJSP）",
+  "id": "07_fjsp_brandimarte",
+  "name": "Brandimarte",
+  "status": "downloaded",
+  "scope": "Brandimarte 全部 15 个实例 Mk01–Mk15（含常见的 Mk01–Mk10）",
+  "reported_count": "15",
+  "reported_scale": "工件 10–30，机器 4–15",
+  "measured_note": "工件数 10–30，机器数 4–15，工序数 55–284。Mk01–Mk10 工件 10–20，Mk11–Mk15 均为 30 个工件。",
+  "page_url": "https://github.com/ScheduleOpt/benchmarks/tree/main/flexible-jobshop/instances/fjsp/Brandimarte1993",
+  "download_urls": [
+   "https://github.com/ScheduleOpt/benchmarks/tree/main/flexible-jobshop/instances/fjsp/Brandimarte1993"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "Behnke & Geiger (2012), Test Instances for the FJSSP with Work Centers",
+    "url": "https://d-nb.info/1023241773/34",
+    "evidence": "Brandimarte 提供 15 个实例；表 4 列出各实例规模，并注明 mk11–mk15 不在 Mastrolilli 的集合中。"
+   },
+   {
+    "title": "ScheduleOpt FJSPLib",
+    "url": "https://github.com/ScheduleOpt/benchmarks/blob/main/flexible-jobshop/README.md",
+    "evidence": "收录 Brandimarte 1993 的 15 个 mk 实例。"
+   },
+   {
+    "title": "Mastrolilli FJSPLIB",
+    "url": "https://people.idsia.ch/~monaldo/fjsp.html",
+    "evidence": "其 TextData.zip 仅含 Mk01–Mk10。"
+   }
+  ],
+  "notes": "为覆盖全部 15 个实例，采用 ScheduleOpt 镜像。Mk01–Mk10 与 Mastrolilli 集合一致，Mk11–Mk15 与 SchedulingLab、Lei-Kun 两个镜像一致。Mk06 标称 15 台机器，实际只用到 10 台（部分镜像记为 10）。文件原样复制，机器编号从 1 起。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "柔性作业车间调度（FJSP）",
+  "id": "07_fjsp_hurink",
+  "name": "Hurk",
+  "status": "downloaded",
+  "scope": "将 “Hurk” 理解为 Hurink、Jurisch、Thole 的 FJSP 实例；收录 edata、rdata、vdata 三组，不含无柔性的 sdata",
+  "reported_count": "3×66=198（不含 sdata）",
+  "reported_scale": "工件 6–30，机器 4–15",
+  "measured_note": "工件数 6–30，机器数 4–15，工序数 36–300。每组 66 个：mt 3、la 40、abz 5、car 8、orb 10。",
+  "page_url": "https://people.idsia.ch/~monaldo/fjsp.html",
+  "download_urls": [
+   "https://people.idsia.ch/~monaldo/fjspresults/TextData.zip"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "Mastrolilli FJSPLIB",
+    "url": "https://people.idsia.ch/~monaldo/fjsp.html",
+    "evidence": "提供 Hurink 数据的 sdata、edata、rdata、vdata 四组；说明 sdata 每道工序仅一台机器，即普通作业车间。"
+   },
+   {
+    "title": "Behnke & Geiger (2012), Test Instances for the FJSSP with Work Centers",
+    "url": "https://d-nb.info/1023241773/34",
+    "evidence": "Hurink 等以 mt、la 共 43 个及 abz、car、orb 共 23 个经典实例为基础，生成 edata、rdata、vdata。"
+   },
+   {
+    "title": "SchedulingLab/fjsp-instances",
+    "url": "https://github.com/SchedulingLab/fjsp-instances",
+    "evidence": "hurink 目录收录 3×66 个实例。"
+   }
+  ],
+  "notes": "GitHub 未检索到名为 “Hurk” 的 FJSP 基准，按 Hurink 处理。sdata（66 个）是原始作业车间实例，其中 58 个与 OR-Library 相同，仅保留在 raw。198 个实例与 ScheduleOpt、SchedulingLab 镜像逐一核对一致。同一基础实例的三个变体加工时间相同，用 group 归为一组。采用 1 起始机器编号的 .fjs 文本格式（首行第三个数为可选的平均可选机器数），格式说明见 raw/TextData.zip 内 DataSetExplanation.txt。划分时，由 OR-Library 作业车间实例派生的变体与原实例放在同一侧。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "柔性作业车间调度（FJSP）",
+  "id": "07_fjsp_barnes",
+  "name": "Barnes",
+  "status": "downloaded",
+  "scope": "Chambers & Barnes（1996）的全部 FJSP 实例",
+  "reported_count": "21",
+  "reported_scale": "mt10 组 10×11–13，setb4 组 15×11–13，seti5 组 15×16–18（工件×机器）",
+  "measured_note": "工件数 10–15，机器数 11–18，工序数 100–225。mt10、setb4、seti5 三组，每组 7 个。",
+  "page_url": "https://people.idsia.ch/~monaldo/fjsp.html",
+  "download_urls": [
+   "https://people.idsia.ch/~monaldo/fjspresults/TextData.zip"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "Mastrolilli FJSPLIB",
+    "url": "https://people.idsia.ch/~monaldo/fjsp.html",
+    "evidence": "Barnes 目录含 21 个实例，引用 Barnes & Chambers 1996 技术报告 ORP96-09。"
+   },
+   {
+    "title": "Behnke & Geiger (2012), Test Instances for the FJSSP with Work Centers",
+    "url": "https://d-nb.info/1023241773/34",
+    "evidence": "Chambers 与 Barnes 构造 21 个实例，由 mt10、la24、la40 通过复制机器各派生 7 个。"
+   }
+  ],
+  "notes": "21 个实例与 ScheduleOpt、SchedulingLab 镜像逐一核对一致。同组 7 个实例加工时间完全相同，仅复制的机器不同，用 group 归为一组（全集仅 3 组）。采用 1 起始机器编号的 .fjs 文本格式（首行第三个数为可选的平均可选机器数），格式说明见 raw/TextData.zip 内 DataSetExplanation.txt。划分时，mt10 组与 OR-Library 的 ft10 放在同一侧。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "资源受限项目调度（RCPSP）",
+  "id": "08_rcpsp_psplib",
+  "name": "PSPLIB（J30-J120）",
+  "status": "downloaded",
+  "scope": "PSPLIB 单模式（single-mode）RCPSP 全部四个实例集：j30、j60、j90、j120",
+  "reported_count": "2040（j30/j60/j90 各 480，j120 600）",
+  "reported_scale": "30、60、90、120 个活动（不含虚活动）",
+  "measured_note": "主维度“活动数”不含首尾 2 个虚活动（supersource/sink），与集合名 J30–J120 一致；文件头 jobs (incl. supersource/sink) 为 32/62/92/122，含虚活动。每个实例 4 种可更新资源；优先关系数含与虚活动相连的边。",
+  "page_url": "https://www.om-db.wi.tum.de/psplib/getdata.php?mode=sm",
+  "download_urls": [
+   "https://www.om-db.wi.tum.de/psplib/download_dataset.php?set=j30&mode=sm&format=zip",
+   "https://www.om-db.wi.tum.de/psplib/download_dataset.php?set=j60&mode=sm&format=zip",
+   "https://www.om-db.wi.tum.de/psplib/download_dataset.php?set=j90&mode=sm&format=zip",
+   "https://www.om-db.wi.tum.de/psplib/download_dataset.php?set=j120&mode=sm&format=zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "PSPLIB Single Mode Data Sets",
+    "url": "https://www.om-db.wi.tum.de/psplib/getdata.php?mode=sm",
+    "evidence": "j30 480 个、j60 和 j90 各 480 个、j120 600 个实例；TGZ 与 ZIP 内容相同"
+   },
+   {
+    "title": "PSPLIB Downloading and Unpacking Instance Sets",
+    "url": "https://www.om-db.wi.tum.de/psplib/download.php",
+    "evidence": "30 个活动的单模式实例共 480 个，每个实例一个文件"
+   },
+   {
+    "title": "The Library PSPLIB",
+    "url": "https://www.om-db.wi.tum.de/psplib/library.php",
+    "evidence": "实例由 ProGen 生成，文献为 Kolisch & Sprecher (1996) EJOR 96:205-216"
+   },
+   {
+    "title": "Kolisch & Hartmann: Experimental Investigation of Heuristics for RCPSP: An Update",
+    "url": "https://www.om-db.wi.tum.de/psplib/files/unsorted%20files/KH-18-2-05.pdf",
+    "evidence": "J30、J60、J120 分别含 30、60、120 个活动，实例数 480、480、600"
+   }
+  ],
+  "notes": "仅收录单模式实例，未收录多模式、RCPSP/max 等其他类别。文件原样保留 .sm 格式；未下载解与下界文件。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "资源受限项目调度（RCPSP）",
+  "id": "08_rcpsp_mmlib",
+  "name": "MMLIB",
+  "status": "downloaded",
+  "scope": "多模式 RCPSP 基准 MMLIB 全部三个子集：MMLIB50、MMLIB100、MMLIB+（v2.1）",
+  "reported_count": "4320（MMLIB50 540，MMLIB100 540，MMLIB+ 3240）",
+  "reported_scale": "MMLIB50/MMLIB100 为 50/100 个活动、3 种模式；MMLIB+ 为 50 或 100 个活动、3/6/9 种模式",
+  "measured_note": "活动数不含首尾 2 个虚活动。MMLIB50/100 各有 2 种可更新和 2 种不可更新资源；MMLIB+ 两类资源各 2 或 4 种。规模取自 .mm 文件；66 个 MMLIB+ 实例在官方 Excel 中的模式数或可更新资源数略低，此处按文件记录。",
+  "page_url": "https://github.com/MarioVanhoucke/MMLIB-Multi-Mode-Resource-Constrained-Project-Library",
+  "download_urls": [
+   "https://github.com/MarioVanhoucke/MMLIB-Multi-Mode-Resource-Constrained-Project-Library/releases/download/v2.1/MMLIB_v2_1.zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "MMLIB GitHub 仓库（Mario Vanhoucke）",
+    "url": "https://github.com/MarioVanhoucke/MMLIB-Multi-Mode-Resource-Constrained-Project-Library",
+    "evidence": "MMLIB 含 MMLIB50、MMLIB100、MMLIB+ 三个数据集，出自 Van Peteghem & Vanhoucke (2014) EJOR 235(1):62-72；后续更新改在 GitHub 发布"
+   },
+   {
+    "title": "OR&S Project data",
+    "url": "https://www.or-as.be/research/data/",
+    "evidence": "根特大学 OR&S 课题组数据页将 RCPLIB、MMLIB 链接到 MarioVanhoucke 的 GitHub 仓库"
+   },
+   {
+    "title": "MMLIB (Parameters and BKS).xlsx（随 v2.1 发布）",
+    "url": "https://github.com/MarioVanhoucke/MMLIB-Multi-Mode-Resource-Constrained-Project-Library/releases/download/v2.1/MMLIB_v2_1.zip",
+    "evidence": "参数表逐实例列出 540、540、3240 个实例及其活动数、模式数"
+   },
+   {
+    "title": "AbSolute scheduling data",
+    "url": "https://github.com/ptal/AbSolute/blob/HEAD/doc/src/scheduling-data.md",
+    "evidence": "第三方说明：MMLIB50 540 个、MMLIB100 540 个、MMLIB+ 3240 个实例"
+   }
+  ],
+  "notes": "projectmanagement.ugent.be 经 https 和 http 均连接超时，改用作者在 GitHub 上的官方发布版。发布包中的 Boctor 数据仅有 Excel 结果表，不属于 MMLIB，未收录。文件原样保留，剔除 macOS 隐藏文件。仓库发布新版本时会删除旧版本，下载链接可能失效。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "资源受限项目调度（RCPSP）",
+  "id": "08_rcpsp_rg300",
+  "name": "RG300",
+  "status": "downloaded",
+  "scope": "RCPLIB v2.4 中的原始版 RG300 实例（RG/RG300.zip）",
+  "reported_count": "480（第三方说明；所读官方说明未给出数量）",
+  "reported_scale": "300 个活动",
+  "measured_note": "实测 480 个实例，每个 300 个活动（不含首尾 2 个虚活动，Patterson 文件首行为 302）、4 种可更新资源；优先关系数含与虚活动相连的边。",
+  "page_url": "https://github.com/MarioVanhoucke/RCPLIB-Resource-Constrained-Project-Library",
+  "download_urls": [
+   "https://github.com/MarioVanhoucke/RCPLIB-Resource-Constrained-Project-Library/releases/download/v2.4/RCPLIBv2.4.zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "RCPLIB GitHub 仓库（Mario Vanhoucke）",
+    "url": "https://github.com/MarioVanhoucke/RCPLIB-Resource-Constrained-Project-Library",
+    "evidence": "RG300 属 RCPLIB，出自 Debels & Vanhoucke (2007) Operations Research 55(3):457-469；采用 Patterson 格式，另有三种变换版本"
+   },
+   {
+    "title": "OR&S Project data",
+    "url": "https://www.or-as.be/research/data/",
+    "evidence": "根特大学 OR&S 课题组数据页将 RCPLIB、MMLIB 链接到 MarioVanhoucke 的 GitHub 仓库"
+   },
+   {
+    "title": "info_RG.rtf 与 RCPSP_DataFormat.pdf（随 RCPLIB v2.4 发布）",
+    "url": "https://github.com/MarioVanhoucke/RCPLIB-Resource-Constrained-Project-Library/releases/download/v2.4/RCPLIBv2.4.zip",
+    "evidence": "RG300 实例含 300 个活动；Patterson 格式首行活动数含 2 个虚节点"
+   },
+   {
+    "title": "AbSolute scheduling data",
+    "url": "https://github.com/ptal/AbSolute/blob/HEAD/doc/src/scheduling-data.md",
+    "evidence": "RG300 共 480 个实例、300 个活动、4 种资源"
+   }
+  ],
+  "notes": "projectmanagement.ugent.be 经 https 和 http 均连接超时，改用作者在 GitHub 上的官方 RCPLIB 发布版。raw/ 只保留发布包中的 RG300.zip、说明和格式文档。未收录 LowRU、HighRD、KeepOPT 变换版本。仓库发布新版本时会删除旧版本。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "排班：护士排班",
+  "id": "09_roster_itc2007",
+  "name": "ITC2007",
+  "status": "downloaded",
+  "scope": "第二届国际排课竞赛 ITC2007 全部三个赛道（考试排考、基于选课的排课、基于培养方案的排课）的竞赛实例；该竞赛没有护士排班赛道",
+  "reported_count": "57（赛道1 12 个，赛道2 24 个，赛道3 21 个）",
+  "reported_scale": "赛道2 固定为 45 个时段；其余规模在所读官方技术报告中未给出",
+  "measured_note": "“待排事项数”在三个赛道分别指考试数（78–1096）、事件数（100–600）、课程数（30–131）。赛道1 学生数按文件中出现的不同学生编号统计。",
+  "page_url": "http://www.cs.qub.ac.uk/itc2007/",
+  "download_urls": [
+   "https://github.com/tomas-muller/cpsolver-itc2007/tree/HEAD/data",
+   "https://github.com/wayne1512/ITC2019/tree/HEAD/Datasets/post",
+   "https://github.com/alsuwaylimi/Initialisation-Method-Project/tree/HEAD/ITC2007"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "The Second International Timetabling Competition: Examination Timetabling Track（官方技术报告）",
+    "url": "https://github.com/tomas-muller/cpsolver-itc2007/blob/HEAD/doc/description/exam.pdf",
+    "evidence": "ITC2007 由三个赛道组成：考试排考和两种课程排课；赛后公开全部 12 个考试数据集"
+   },
+   {
+    "title": "Post Enrolment based Course Timetabling: Track Two（官方技术报告）",
+    "url": "https://github.com/tomas-muller/cpsolver-itc2007/blob/HEAD/doc/description/tim.pdf",
+    "evidence": "竞赛分为三个大学排课赛道；事件排入 45 个时段"
+   },
+   {
+    "title": "ITC-2007: Curriculum-based Course Timetabling (Track 3)（官方技术报告）",
+    "url": "https://github.com/tomas-muller/cpsolver-itc2007/blob/HEAD/doc/description/ctt.pdf",
+    "evidence": "共 21 个实例 comp01–comp21，early/late/hidden 各 7 个"
+   },
+   {
+    "title": "Müller: ITC2007 Solver Description: A Hybrid Approach",
+    "url": "https://www.unitime.org/papers/itc2007.pdf",
+    "evidence": "决赛结果表覆盖赛道1 的 1–12、赛道2 的 1–24、赛道3 的 1–21 号实例"
+   },
+   {
+    "title": "UniTime ITC 2007",
+    "url": "https://www.unitime.org/itc2007/",
+    "evidence": "列出三个赛道并链接 CPSolver-ITC2007 源码仓库"
+   },
+   {
+    "title": "fetch-itc2007.sh",
+    "url": "https://github.com/SatvikPraveen/SmartCampus/blob/HEAD/scripts/fetch-itc2007.sh",
+    "evidence": "提供赛道2 全部 24 个实例的 SHA-256 校验值"
+   }
+  ],
+  "notes": "类别不符：本条目列在护士排班下，但 ITC2007 只有三个教育排课赛道，没有护士排班赛道；此处按原名收录 ITC2007，未用 INRC-2010 替代。官网 cs.qub.ac.uk 与 eeecs.qub.ac.uk 均无法连接。45 个实例取自冠军求解器 CPSolver 仓库；赛道2 的 17–24 号取自 wayne1512/ITC2019（24 个文件统一为 CRLF 后校验值全部吻合）；赛道1 的 9–12 号取自 alsuwaylimi 仓库并改名为 exam_comp_setN.exam，内容与其他独立镜像一致（11 号在个别镜像中删去了冗余的同时考试约束）。未收录 ITC2002 实例。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "排班：护士排班",
+  "id": "09_roster_xhstt",
+  "name": "XHSTT",
+  "status": "downloaded",
+  "scope": "XHSTT-2014（25）、XHSTT-2014A（9）及 ALL_INSTANCES 中其余 15 个实例，已去重",
+  "reported_count": "XHSTT-2014 25 个；XHSTT-2014A 9 个；ALL_INSTANCES 48 个（包含前两者）",
+  "reported_scale": "XHSTT-2014：事件 63–1235、时段 25–148；XHSTT-2014A：事件 16–3375、时段 4–225",
+  "measured_note": "去重后共 49 个。ALL_INSTANCES.zip 实含 49 个文件，比官网标注多 1 个（其中 CzechVillageSchool 日期为 2018 年）。资源数为教师、教室、班级、学生等全部资源之和。",
+  "page_url": "https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/",
+  "download_urls": [
+   "https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/XHSTT-2014/XHSTT-2014.zip",
+   "https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/XHSTT-2014A/XHSTT-2014A.zip",
+   "https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/ALL_INSTANCES.zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "HSTT Archives",
+    "url": "https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/",
+    "evidence": "XHSTT-2014 含 25 个实例并被推荐使用，XHSTT-2014A 含 9 个人工实例，ALL_INSTANCES 标注 48 个，旧归档已弃用"
+   },
+   {
+    "title": "XHSTT-2014",
+    "url": "https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/XHSTT-2014/",
+    "evidence": "XHSTT-2014.zip 为不含解的完整归档；ALL_INSTANCES 附带历史最优解"
+   },
+   {
+    "title": "XHSTT-2014 overview",
+    "url": "https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/XHSTT-2014/overview.html",
+    "evidence": "逐实例列出时段数、事件数和总时长"
+   },
+   {
+    "title": "XHSTT-2014A",
+    "url": "https://www.utwente.nl/en/eemcs/dmmp/hstt/archives/XHSTT-2014A/",
+    "evidence": "9 个人工实例的规模表"
+   }
+  ],
+  "notes": "这是中学排课数据。XHSTT-2014 与 XHSTT-2014A 各为一个多实例 XML，已按 <Instance> 原样切分，并保留原归档的根元素和 <Instances> 外壳。ALL_INSTANCES 中的实例删除了 <SolutionGroups> 解部分。Sudoku4x4 在 XHSTT-2014A 中仍是 2011A 旧版，改用 ALL_INSTANCES 中的 2014A 版。未收录已弃用的旧归档。"
+ },
+ {
+  "category": "2.排程与调度（Scheduling）",
+  "problem": "排班：护士排班",
+  "id": "09_roster_inrc2",
+  "name": "INRC-II",
+  "status": "downloaded",
+  "scope": "官网全部 INRC-II 数据集（JSON 格式）：测试 3、竞赛 14、隐藏 6、扩展（16/32 周）20；每个数据集计为一个实例",
+  "reported_count": "说明文档：14 个竞赛数据集和 3 个测试数据集；官网另列 28 个 late、60 个 hidden 组合实例",
+  "reported_scale": "竞赛数据集 30–120 名护士、4 或 8 周",
+  "measured_note": "共 43 个数据集。隐藏集为 35/70/110 名护士；扩展集为 16 或 32 周。测试集实际为 n005w4、n012w8、n021w4（文档写作 n012w4）。",
+  "page_url": "https://mobiz.vives.be/inrc2/?page_id=20",
+  "download_urls": [
+   "https://mobiz.vives.be/inrc2/wp-content/uploads/2014/08/testdatasets_json.zip",
+   "https://mobiz.vives.be/inrc2/wp-content/uploads/2014/08/datasets_json.zip",
+   "https://mobiz.vives.be/inrc2/wp-content/uploads/2014/08/hidden-JSON.zip",
+   "https://mobiz.vives.be/inrc2/wp-content/uploads/2014/08/late-extended-dataset.zip",
+   "https://mobiz.vives.be/inrc2/wp-content/uploads/2014/08/hidden-extended-dataset.zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "INRC-II Data",
+    "url": "https://mobiz.vives.be/inrc2/?page_id=20",
+    "evidence": "提供测试、竞赛、隐藏和扩展数据集，有 JSON/XML/TXT 三种格式"
+   },
+   {
+    "title": "Second International Nurse Rostering Competition (INRC-II) — Problem Description and Rules",
+    "url": "https://mobiz.vives.be/inrc2/wp-content/uploads/2014/10/INRC2.pdf",
+    "evidence": "每个数据集含 1 个场景、3 个初始历史、10 个周数据文件；官方“实例”是从同一数据集中选取的组合；共 14 个竞赛数据集"
+   }
+  ],
+  "notes": "此处一个实例 = 一个数据集，即该数据集的场景（Sc）、全部初始历史（H0）和全部周数据（WD）文件，按数据集分目录存放。官方定义的实例是“场景+1个历史+周序列”的组合，同一数据集的组合共享文件，故合并为一条记录；官方组合列表保留在 raw/。扩展包中与原数据相同的 4/8 周数据集不重复收录。16 周、32 周扩展集分别沿用 4 周、8 周数据集的护士名单和初始历史，因此用 group 将二者绑定。已排除示例解。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "一维装箱（1D Bin Packing）",
+  "id": "10_bpp_bpplib",
+  "name": "BPPLIB（Falkenauer、Scholl、Schwerin、Hard28）",
+  "status": "downloaded",
+  "scope": "BPPLIB 中 Falkenauer、Scholl、Schwerin、Hard28 四个一维装箱实例族（BPP 格式）",
+  "reported_count": "共1598个：Falkenauer 160（U、T各80）、Scholl 1210（720/480/10）、Schwerin 200（两组各100）、Hard28 28。BPPLIB 另有未收录的 Wäscher（17个）、Randomly Generated、ANI/AI、GI、SSTriples 族",
+  "reported_scale": "物品数 n=50–1000，容量 c=100–100000。Falkenauer U：n=120–1000，c=150；T：n=60–501，c=1000；Scholl：n=50–500，c=100–150/1000/100000；Schwerin：n=100/120，c=1000；Hard28：n=160–200，c=1000",
+  "measured_note": "实测数量与来源一致。物品种类数为实例中不同物品重量的个数。",
+  "page_url": "https://github.com/mdelorme2/BPPLIB",
+  "download_urls": [
+   "https://github.com/mdelorme2/BPPLIB/tree/main/Instances/Benchmarks"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "BPPLIB GitHub README",
+    "url": "https://github.com/mdelorme2/BPPLIB",
+    "evidence": "作者维护的 BPPLIB 仓库，给出各族实例数、规模及 BPP/CSP 两种格式说明，并列出其余五个实例族"
+   },
+   {
+    "title": "BPPLIB – University of Bologna",
+    "url": "https://site.unibo.it/operations-research/en/research/bpplib-a-bin-packing-problem-library",
+    "evidence": "旧版官方页面已停止维护，指向 GitHub 仓库；各族描述一致"
+   }
+  ],
+  "notes": "每个实例有等价的 BPP 与 CSP 两种格式，instances/ 只保留 BPP 格式原文件，CSP 格式压缩包保留在 raw/。按官方子族划分 family。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "二维、三维装箱、条带装箱",
+  "id": "11_pack_bpplib2d3d",
+  "name": "BPPLIB 2D/3D",
+  "status": "downloaded",
+  "scope": "【替代解释】BPPLIB 仅含一维实例；此处改收同一研究组的二维切割与装箱库 2DPackLib 官网列出的全部 21 个标准格式实例集，不含三维实例。其中 19 个取自官网附件，GCUT 与 VU 两集的官网链接已失效，由其他公开来源补齐",
+  "reported_count": "2DPackLib 论文称 25 个基准集、超过 3000 个实例；官网现列 21 个标准格式实例集，未给总数",
+  "reported_scale": "未知（来源未给出全库统一的规模范围）",
+  "measured_note": "物品种类数即文件中的 m；需求总数为各行需求 d_i 之和，仅在大于0时给出。",
+  "page_url": "https://site.unibo.it/operations-research/en/research/2dpacklib",
+  "download_urls": [
+   "https://site.unibo.it/operations-research/en/research/2dpacklib/<name>.zip/@@download/file/<NAME>.zip（官网附件中的19个 zip）",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/gcut{1..13}.txt（GCUT，OR-Library 原始文件）",
+   "https://github.com/fontanf/packingsolver/tree/4eccc2444fe9bc3f9a6a69ce76485814e4de6dea/data/rectangle_raw/velasco2019（VU，第三方镜像）"
+  ],
+  "source_type": "2DPackLib 官方，GCUT、VU 为补齐来源",
+  "references": [
+   {
+    "title": "Iori et al., 2DPackLib: a two-dimensional cutting and packing library (Optimization Letters 2022)",
+    "url": "https://link.springer.com/article/10.1007/s11590-021-01808-y",
+    "evidence": "以统一格式提供 25 个文献基准集，合计超过 3000 个实例。"
+   },
+   {
+    "title": "BPPLIB GitHub README",
+    "url": "https://github.com/mdelorme2/BPPLIB",
+    "evidence": "BPPLIB 自述为一维装箱与下料问题库，仓库内9个实例族均为一维"
+   },
+   {
+    "title": "2DPackLib",
+    "url": "https://site.unibo.it/operations-research/en/research/2dpacklib",
+    "evidence": "由 Iori、de Lima、Martello、Monaci 维护的二维正交切割与装箱库，覆盖 2D-SPP/BPP/CSP/KP/OPP"
+   },
+   {
+    "title": "Library of Codes and Instances",
+    "url": "https://site.unibo.it/operations-research/en/research/library-of-codes-and-instances-1",
+    "evidence": "博洛尼亚运筹组将 BPPLIB 与 2DPackLib 并列为两个独立的库"
+   },
+   {
+    "title": "OR-Library: Unconstrained guillotine cutting",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/gcutinfo.html",
+    "evidence": "13 个 Beasley (1985) 无约束一刀切实例（gcut1–gcut13）。"
+   },
+   {
+    "title": "PackingSolver data/rectangle_raw/velasco2019",
+    "url": "https://github.com/fontanf/packingsolver/tree/4eccc2444fe9bc3f9a6a69ce76485814e4de6dea/data/rectangle_raw/velasco2019",
+    "evidence": "收录 Velasco & Uchoa (2019) 的 80 个原始格式实例，转换脚本按 w h profit copies 解析。"
+   },
+   {
+    "title": "henriquebecker91/phd instances",
+    "url": "https://github.com/henriquebecker91/phd/tree/master/instances",
+    "evidence": "另一份独立收录的 80 个同名实例，用于交叉核对。"
+   },
+   {
+    "title": "The state of the art in MILP formulations for the guillotine 2D knapsack and related problems (UFRGS)",
+    "url": "https://lume.ufrgs.br/bitstream/handle/10183/249802/001151028.pdf?sequence=1",
+    "evidence": "Velasco & Uchoa 实例共 80 个，命名为 P类_L_W_n_i，n 取 25 或 50；n=25 的物品是对应 n=50 实例物品的子集；件数上限取 1–9。"
+   }
+  ],
+  "notes": "这是替代解释，数据来自 2DPackLib 而非 BPPLIB，且只有二维。仅以外链给出的变体问题未收录。GCUT 与 VU 在官网上只有失效的旧站链接，VU 作者原站也无法访问，因此这两集不是 2DPackLib 官方转换文件，而是由公开原始数据按 2DPackLib 格式（m / W H / i w h d b p）转换，原始文件存于 raw/。GCUT 取自 OR-Library gcut1–13，与 PackingSolver 收录的副本逐项一致，数量、规模及“收益等于面积”均与 2DPackLib 论文描述相符；原问题不限件数，转换时参照官方 20 个无约束 APT 实例（如 APT10、APT20）的做法把 b 设为 ⌊W/w⌋×⌊H/h⌋，官方 GCUT 文件中 b 的取值未知。VU 取自 PackingSolver 镜像，与另一独立仓库的副本逐项一致；d 按官方 2D-KP 文件的惯例记 0，b 为原件数上限；n=25 的原始文件头声明 25 种物品但附有全部 50 行，转换时与 PackingSolver 一样只取前 25 行。2DPackLib 论文称 VU 物品数为 50，实际 80 个实例中 40 个为 25 种、40 个为 50 种，与上述学位论文的描述一致；含有完全相同物品的 VU 实例（含不同板材尺寸复用同一批物品的情况）设相同 group，共 20 组。CGCUT、GCUT、NGCUT、NGCUTFS、C、N_T 与 OR-Library 实例重合，已按名称对应、用物品尺寸核对并填写 orlib 别名。物品几何完全相同的实例（如 LU/LW、部分 N/T、WANG 与 CGCUT3）设相同 group。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "二维、三维装箱、条带装箱",
+  "id": "11_pack_orlib",
+  "name": "OR-Library",
+  "status": "downloaded",
+  "scope": "OR-Library 自行维护的二维/三维装箱类：Container loading（含 br.zip 扩展集）、Container loading with weight restrictions、Boxes on shelves、二维 Bin packing、strip packing、assortment、unequal circles、unequal rectangles",
+  "reported_count": "官方未给总数。部分类别给出：wtpack 700、assortment 12、boxes on shelves 2、circle 4、square/rect 6；数据文件内说明 strip1 21、strip3 70、binpacktwo 15",
+  "reported_scale": "官方未给总体范围。wtpack 箱子种类数 3–20；strip1 物品数 16–197；strip3 物品数 17–199；binpacktwo 物品数 100–150",
+  "measured_note": "主维度“物品数”为总件数；assortment 取各类最大件数之和。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/ （thpack1–9、br.zip、wtpack1–7、assort1–12、baytp1–2、products、shelves、circle1–4、square1–3、rect1–3、strip1.txt、strip3.xls、strip4.pdf、binpacktwo.xls/.pdf）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+    "evidence": "列出二维装箱、三维切割/装箱、二维切割/装箱各类别"
+   },
+   {
+    "title": "Container loading",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/thpackinfo.html",
+    "evidence": "thpack1–9 及含扩展集的 br.zip，br1–7 与 thpack1–7 相同"
+   },
+   {
+    "title": "Container loading with weight restrictions",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/conloadinfo.html",
+    "evidence": "wtpack1–7 各100个，几何尺寸与 thpack 相同"
+   },
+   {
+    "title": "Boxes on shelves",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/boxinfo.html",
+    "evidence": "2个实例，共用 products 与 shelves 文件"
+   },
+   {
+    "title": "Bin packing - two dimensional",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/binpacktwoinfo.html",
+    "evidence": "Hopper & Turton 二维装箱实例"
+   },
+   {
+    "title": "Two-dimensional strip packing",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/stripinfo.html",
+    "evidence": "strip1 与 strip3.xls 为数据，strip2 为解的图示"
+   },
+   {
+    "title": "Assortment problem",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/assortinfo.html",
+    "evidence": "12个 Beasley (1985) 实例"
+   },
+   {
+    "title": "Packing unequal circles",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/circleinfo.html",
+    "evidence": "4个文件，每个给出3个容器半径"
+   },
+   {
+    "title": "Packing unequal rectangles and squares",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/rspackinfo.html",
+    "evidence": "6个文件，每个给出3个容器半径"
+   }
+  ],
+  "notes": "thpack/br/wtpack 按实例原样切分（去掉首行总数）；thpack9 第18–20题原文件有一行缺一个字段，保持原样。br1–7 与 thpack1–7 相同已去重，仅收 br8–10。strip1 每个实例前附其类别说明行；strip3 与 binpacktwo 由 Excel 转为文本，数值不变。binpacktwo 中由 cgcut/gcut/ngcut 派生的附表未收录，以免与 12_cut_orlib 重叠；M2 可用箱子数按 objects 表取18（info 表写16）；原表 item area 字段未转录（M3 该值与物品面积和不符）。circle/square/rect 每个文件（含3个半径）计1个实例。wtpack 与对应 thpack、thpack9 中货物相同者、两个 boxes on shelves 实例、strip3 中物品完全相同的 N/T 实例分别设 group。三类 guillotine/non-guillotine 切割归入 12_cut_orlib；未收录一维装箱、背包及外部链接。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "下料问题（Cutting Stock）",
+  "id": "12_cut_orlib",
+  "name": "OR-Library cutting stock",
+  "status": "downloaded",
+  "scope": "OR-Library 自行维护的三类二维切割问题：constrained guillotine（cgcut）、unconstrained guillotine（gcut）、constrained non-guillotine（ngcutap、ngcutcon、ngcutfs1–3）",
+  "reported_count": "共688个：cgcut 3、gcut 13、非一刀切 672（ngcutfs1–3 各210，ngcutap 21，ngcutcon 21）",
+  "reported_scale": "未知（官方说明页未给出规模范围）",
+  "measured_note": "实测数量与来源一致。物品种类数即文件中的 m；最大件数为各类最大可切件数之和（gcut 无此字段）。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cgcut{1..3}.txt",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/gcut{1..13}.txt",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/ngcut{ap,con,fs1,fs2,fs3}.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Constrained guillotine cutting",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/cgcutinfo.html",
+    "evidence": "3个 Christofides & Whitlock (1977) 实例"
+   },
+   {
+    "title": "Unconstrained guillotine cutting",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/gcutinfo.html",
+    "evidence": "13个 Beasley (1985) 实例"
+   },
+   {
+    "title": "Non-guillotine cutting",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/ngcutinfo.html",
+    "evidence": "5个文件，ngcutfs1–3 各210个、ngcutap 与 ngcutcon 各21个实例"
+   }
+  ],
+  "notes": "多实例文件按原顺序逐个切出，去掉首行的实例总数，其余内容原样保留，id 为“文件名_三位序号”。ngcutcon 与 ngcutap 同序号实例的板材和物品尺寸相同，仅最小件数约束不同，已设相同 group。assortment 问题归入 11_pack_orlib。未收录一维装箱及外部链接。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "下料问题（Cutting Stock）",
+  "id": "12_cut_csplib",
+  "name": "CSPLIB",
+  "status": "downloaded",
+  "scope": "【宽泛解释】CSPLib 没有标准 cutting stock 条目；收录三个与下料相关的问题：prob002 Template Design、prob038 Steel Mill Slab Design、prob085 Bookshelves",
+  "reported_count": "未知（来源未声明实例总数）",
+  "reported_scale": "未知（仅 prob038 提到基于一个111订单的实例及其子集）",
+  "measured_note": "“物品数”在 prob002 为产品款式数，prob038 为订单数，prob085 为木板数。",
+  "page_url": "https://www.csplib.org/Problems/",
+  "download_urls": [
+   "https://github.com/csplib/csplib/tree/main/Problems/prob002/data",
+   "https://github.com/csplib/csplib/tree/main/Problems/prob038/data",
+   "https://github.com/csplib/csplib/tree/main/Problems/prob085/data"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "CSPLib Problems",
+    "url": "https://www.csplib.org/Problems/",
+    "evidence": "全部98个问题中没有名为 cutting stock 的条目"
+   },
+   {
+    "title": "prob002 Template Design",
+    "url": "https://www.csplib.org/Problems/prob002/",
+    "evidence": "设计印刷模板组合以满足各款式需求并最小化废料"
+   },
+   {
+    "title": "prob038 Steel Mill Slab Design",
+    "url": "https://www.csplib.org/Problems/prob038/",
+    "evidence": "将订单分配到不同规格钢坯上并最小化用钢量，归类为 Bin packing"
+   },
+   {
+    "title": "prob085 Bookshelves",
+    "url": "https://www.csplib.org/Problems/prob085/",
+    "evidence": "决定如何切割一组木板以制作书架"
+   }
+  ],
+  "notes": "检索了全部98个问题说明及仓库全文，未出现“cutting stock/stock cutting”，以上三者只是相关问题。prob002 保留7个 MiniZinc 文件，另有1个 Essence 示例（catfood，1个模板）仅留在 raw/；同数据不同模板数设 group。prob038 的11个实例是同一111订单数据的前缀子集，全部设同一 group，原 txt 留在 raw/。prob085 为官方预生成的10个实例。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "背包问题（Knapsack）",
+  "id": "13_kp_orlib",
+  "name": "OR-Library knapsack",
+  "status": "downloaded",
+  "scope": "仅 OR-Library 多维背包（Multidimensional knapsack）类的全部 11 个 mknap* 文件：mknap1、mknap2、mknapcb1–9",
+  "reported_count": "325（7 + 48 + 9×30）",
+  "reported_scale": "未知",
+  "measured_note": "实测 325 个；物品数 6–500，约束数 2–30。mknapcb1–9 为物品数 100/250/500 与约束数 5/10/30 的组合。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/mknapinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/mknap1.txt",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/mknap2.txt",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/mknapcb{1..9}.txt（模板）",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/mkcbres.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Multidimensional knapsack problem",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/mknapinfo.html",
+    "evidence": "共 11 个数据文件：mknap1 含 7 个 Petersen 实例，mknap2 含 48 个文献实例，mknapcb1–9 各含 30 个 Chu & Beasley 实例。"
+   },
+   {
+    "title": "OR-Library 首页",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+    "evidence": "自维护的 Knapsack 类只有 Multi-demand multidimensional 和 Multidimensional 两项，无经典一维背包。"
+   },
+   {
+    "title": "OR-Library: Multi-Demand Multidimensional Knapsack",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/mdmkpinfo.html",
+    "evidence": "9 个文件各 90 个实例，由 Chu & Beasley 实例改造，增加 >= 约束。"
+   }
+  ],
+  "notes": "未收录变体问题 MDMKP（mdmkp_ct1–9，810 个）及外链的第三方背包数据。每个多实例文件切分为单实例文件，数据原样保留：mknap1/mknapcb* 去掉文件首行的实例数 K，保留“n m 最优值 收益 约束矩阵 容量”；mknap2 去掉说明文字和分隔线，保留其自有格式“约束数 物品数 收益 容量 约束矩阵 最优值”。别名按 orlib:<文件名>_<序号或原名> 构造。收益与约束矩阵完全相同、仅容量不同的实例设同一 group。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "背包问题（Knapsack）",
+  "id": "13_kp_pisinger",
+  "name": "Pisinger",
+  "status": "downloaded",
+  "scope": "Pisinger (2005) 预生成的 0/1 背包实例集：smallcoeff、largecoeff、hardinstances（三组全部）",
+  "reported_count": "31800（smallcoeff 10400、largecoeff 16000、hardinstances 5400；据第三方审计）",
+  "reported_scale": "未知",
+  "measured_note": "实测 31800 个：smallcoeff 10400 个（物品数 50–10000，R 1000–10000）；largecoeff 16000 个（物品数 50–10000，R 100000–10000000）；hardinstances 5400 个（物品数 20–10000，R 1000）。",
+  "page_url": "https://hjemmesider.diku.dk/~pisinger/codes.html",
+  "download_urls": [
+   "https://github.com/adelinarf/proyecto-dise-o2/tree/HEAD/src/test/resources/pisinger"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "David Pisinger's optimization codes",
+    "url": "https://hjemmesider.diku.dk/~pisinger/codes.html",
+    "evidence": "官方页面提供 small coefficients、large coefficients、hard instances 三组实例及其解。"
+   },
+   {
+    "title": "Pisinger, Where are the hard knapsack problems? (C&OR 2005)",
+    "url": "https://doi.org/10.1016/j.cor.2004.03.002",
+    "evidence": "这些实例的出处论文。"
+   },
+   {
+    "title": "Pisinger 实例包 README.txt（镜像）",
+    "url": "https://github.com/adelinarf/proyecto-dise-o2/blob/HEAD/src/test/resources/pisinger/README.txt",
+    "evidence": "实例来自 Pisinger “Where are the hard knapsack problems” (C&OR 2005)；文件名 knapPI_t_n_R 表示类型、物品数、系数范围，每文件 100 个实例。"
+   },
+   {
+    "title": "Frozen Pisinger transfer sources (hugomrdz/gep-kp-iscmi-2026)",
+    "url": "https://github.com/hugomrdz/gep-kp-iscmi-2026/blob/HEAD/protocol/pisinger_sources.md",
+    "evidence": "记录从官方页面下载的三个压缩包及实例数 10400、16000、5400。"
+   },
+   {
+    "title": "athanor-experiments knapsack notes",
+    "url": "https://github.com/athanor/athanor-experiments/blob/HEAD/instances/knapsack/normal-size/notes.txt",
+    "evidence": "hardinstances 集含 54 种生成配置，每种 100 个实例。"
+   }
+  ],
+  "notes": "官方站点 hjemmesider.diku.dk 本机连接超时；经搜索读到的官方页面内容列出的预生成实例正是这三组。数据取自 GitHub 镜像，实例数与第三方审计一致；smallcoeff 全部文件与另外两个独立 GitHub 镜像逐字节一致；largecoeff 抽查 5 个文件与另一镜像一致；hardinstances 全部文件与另外两个独立 GitHub 镜像逐字节一致。每个 CSV 按分隔线切成单实例文件，内容原样保留（含最优值 z、求解时间和每行末列的最优解标记 x）。family 为“集合_类型编号”。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "背包问题（Knapsack）",
+  "id": "13_kp_sac94",
+  "name": "SAC-94",
+  "status": "downloaded",
+  "scope": "CMU AI Repository 中 SAC94 Suite 原始压缩包 sac94ste.tgz 的全部实例（原格式）",
+  "reported_count": "未知",
+  "reported_scale": "未知",
+  "measured_note": "实测 55 个；物品数 10–105，约束数 2–30。",
+  "page_url": "https://www.cs.cmu.edu/Groups/AI/areas/genetic/ga/test/sac/0.html",
+  "download_urls": [
+   "https://www.cs.cmu.edu/Groups/AI/areas/genetic/ga/test/sac/sac94ste.tgz",
+   "https://www.cs.cmu.edu/Groups/AI/areas/genetic/ga/test/sac/readme.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "CMU AI Repository: SAC94 Suite",
+    "url": "https://www.cs.cmu.edu/Groups/AI/areas/genetic/ga/test/sac/0.html",
+    "evidence": "名为 SAC94 Suite 的 0/1 多约束背包实例集，版本 13-JUL-93，关联 Khuri 等 SAC'94 论文；未给出实例总数和规模。"
+   },
+   {
+    "title": "SAC94 Suite README",
+    "url": "https://www.cs.cmu.edu/Groups/AI/areas/genetic/ga/test/sac/readme.txt",
+    "evidence": "给出文件格式：约束数、物品数、收益、容量、约束矩阵、已知最优值、名称。"
+   },
+   {
+    "title": "OR-Library mknap2",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/mknap2.txt",
+    "evidence": "mknap2 由 Joerg Heitkoetter 贡献，含 48 个同名实例。"
+   },
+   {
+    "title": "Drake 等整理的 MKP 实例说明（GitHub 转载）",
+    "url": "https://github.com/maxtess49/stage/tree/HEAD/instances",
+    "evidence": "转载的 Drake 等 (2016) 标准格式版本中 sac94 目录有 54 个实例，不含 FLEI。"
+   }
+  ],
+  "notes": "原始来源未声明实例数。54 个实例与 OR-Library 的 mknap1/mknap2 数据一致（PET2 的收益为 mknap1 第 2 题的 10 倍整数化），已设相同别名。FLEI 不在 OR-Library 中，与 PB5 仅约束矩阵 1% 的元素不同。收益与约束矩阵相同、仅容量不同的实例及 FLEI/PB5 设同一 group。"
+ },
+ {
+  "category": "3.装箱与下料（Packing & Cutting）",
+  "problem": "二维不规则排样（Nesting）",
+  "id": "14_nest_esicup",
+  "name": "ESICUP",
+  "status": "downloaded",
+  "scope": "ESICUP 官方数据集仓库 2d_irregular 目录下全部19组二维不规则排样/装箱实例，每个实例只保留一种格式",
+  "reported_count": "官方未给总数，共19组。其中 terashima1 540个、terashima2 480个、gardeyn 10个（各有两种旋转版本）、poly 9个、three 5个",
+  "reported_scale": "官方未给总体范围；poly 组为15–75个多边形",
+  "measured_note": "物品数为总件数；顶点数为各物品种类的顶点数之和。gardeyn 的两种旋转版本分别计数。",
+  "page_url": "https://github.com/ESICUP/datasets/tree/main/2d_irregular",
+  "download_urls": [
+   "https://github.com/ESICUP/datasets/tree/main/2d_irregular",
+   "https://github.com/JeroenGar/sparrow/tree/main/data/input（仅作备用格式存于 raw/）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "ESICUP Data sets",
+    "url": "https://www.euro-online.org/websites/esicup/data-sets/",
+    "evidence": "原有数据集已全部迁移到 GitHub ESICUP/datasets"
+   },
+   {
+    "title": "ESICUP 2D Irregular README",
+    "url": "https://github.com/ESICUP/datasets/blob/main/2d_irregular/README.md",
+    "evidence": "列出19组二维不规则实例及其来源"
+   },
+   {
+    "title": "sparrow",
+    "url": "https://github.com/JeroenGar/sparrow",
+    "evidence": "data/input 中的实例均为 ESICUP 已有实例的 JSON 转换版或派生变体"
+   },
+   {
+    "title": "jagua-rs",
+    "url": "https://github.com/JeroenGar/jagua-rs",
+    "evidence": "assets 含文献实例的 JSON 转换版"
+   }
+  ],
+  "notes": "经典实例保留 ESICUP XML，并删除其中的 solutions、nfps、ifps 段及对应的派生多边形，其余原样；txt/xls/pdf 及 sparrow 的 JSON 版留在 raw/。three 的5个实例仅见于 PDF，已按 PDF 内容转录为文本。blaz.pdf 中另提到 BLAZ2（4类共20件），但未写明每类件数，未收录。guillotine 保留 CSV，无容器尺寸；han150 实有149个多边形，jotika40 末尾多一个单点。poly2a–5a 的 XML 坐标放大了100倍。排除 terashima 的最优解文件。jagua-rs 独有的 baldacci 等实例不属 ESICUP，未收录。共用几何的实例设相同 group（gardeyn 两版本、shapes、poly、three、guillotine、terashima1/2 同编号实例）。"
+ },
+ {
+  "category": "4.设施选址（Facility Location）",
+  "problem": "无容量、有容量选址（UFL / CFLP）",
+  "id": "15_fl_orlib",
+  "name": "OR-Library (cap41–cap134)",
+  "status": "downloaded",
+  "scope": "OR-Library 有容量仓库选址全部 40 个文件：cap41–cap134（问题集 IV–XIII）及 capa/capb/capc（问题集 A–C，每个文件展开为 4 个实例）",
+  "reported_count": "40 个文件，共 49 个实例（capa/b/c 各代表 4 个）",
+  "reported_scale": "未知",
+  "measured_note": "实测 37 个；设施数 16–50，客户数均为 50。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/capinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap{41..134}.txt（模板，按官方列表取 37 个）",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap{a,b,c}.txt",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/capopt.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Capacitated warehouse location",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/capinfo.html",
+    "evidence": "共 40 个文件，来自 Beasley (1988) 的问题集 IV–XIII 与 A–C；capa/b/c 每个文件代表 4 个问题，容量为占位词。"
+   },
+   {
+    "title": "OR-Library: Uncapacitated warehouse location",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/uncapinfo.html",
+    "evidence": "无容量版本复用 cap71–74、cap101–104、cap131–134 及 capa/b/c。"
+   }
+  ],
+  "notes": "原表条目写作 cap41–cap134，此处补入同类的 capa/capb/capc，使对应的 Beasley 条目完整。按官方说明，将这三个文件中的占位词 capacity 依次替换为 capopt.txt 列出的 4 个容量值，编号为 capa1–capa4 等，其余内容不变，原文件在 raw/。family 为官方问题集编号。cap41–cap134 中相同设施数的实例需求与分配成本完全相同，仅容量和固定成本不同；capa/b/c 各自展开的 4 个实例也只差容量。这些分别设为 group，共 6 组，划分比例会较粗。"
+ },
+ {
+  "category": "4.设施选址（Facility Location）",
+  "problem": "无容量、有容量选址（UFL / CFLP）",
+  "id": "15_fl_beasley",
+  "name": "Beasley",
+  "status": "alias",
+  "alias_of": "15_fl_orlib",
+  "scope": "按 UFL/CFLP 语境，解释为 J.E. Beasley 维护的 OR-Library 仓库选址（cap*）实例",
+  "reported_count": "全类 40 个文件（含 capa/b/c 各代表 4 个问题）",
+  "reported_scale": "未知",
+  "measured_note": "",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/capinfo.html",
+  "download_urls": [],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Capacitated warehouse location",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/capinfo.html",
+    "evidence": "OR-Library 由 J.E. Beasley 维护，cap* 实例即 Beasley (1988) 论文中的测试问题集。"
+   },
+   {
+    "title": "Dynamic Mean Value Cross Decomposition Algorithm for Capacitated Facility Location Problems (Informatica, 2013)",
+    "url": "https://doi.org/10.15388/informatica.2013.02",
+    "evidence": "称实验使用来自 OR-Library 的“Beasley’s test problems”，并列出 cap41–44、cap81 等。"
+   },
+   {
+    "title": "Implementing Lagrangean Decomposition Technique ... Facility Location Problem (Applied Mathematics, 2013)",
+    "url": "https://doi.org/10.4236/am.2013.48156",
+    "evidence": "所称 Beasley 测试问题的解 13656379.578（容量 5000）与 capopt 中 capb 一致。"
+   },
+   {
+    "title": "vrosalesjaimes/CapacitatedFacilityLocationProblem",
+    "url": "https://github.com/vrosalesjaimes/CapacitatedFacilityLocationProblem",
+    "evidence": "instances/Beasley 目录存放全部 40 个 cap* 文件；抽查 cap41 数值与官方一致。"
+   },
+   {
+    "title": "Revisiting transportation problems under Monge costs ... (arXiv:2602.15151)",
+    "url": "https://arxiv.org/abs/2602.15151",
+    "evidence": "在有序中位问题文献中，“Beasley instances”指 OR-Library 的 pmed 实例。"
+   }
+  ],
+  "notes": "未发现独立于 OR-Library 的“Beasley”设施选址实例集。名称有歧义：文献中的 Beasley 实例通常还包括 capa/b/c（已补入 15_fl_orlib）；在 p-中位/有序中位语境下则指 pmed 实例（见 16_pmed_orlib）。"
+ },
+ {
+  "category": "4.设施选址（Facility Location）",
+  "problem": "p-中值、p-中心",
+  "id": "16_pmed_orlib",
+  "name": "OR-Library pmed1–pmed40",
+  "status": "downloaded",
+  "scope": "OR-Library 无容量 p-中位实例 pmed1–pmed40",
+  "reported_count": "40",
+  "reported_scale": "未知",
+  "measured_note": "实测 40 个；节点数 100–900，边数 200–16200，p 5–200。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/pmedinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/pmed{1..40}.txt（模板）",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/pmedopt.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: p-median - uncapacitated",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/pmedinfo.html",
+    "evidence": "40 个文件，对应 Beasley (1985) 表 2 的 40 个问题；需用 Floyd 算法求完整成本矩阵。"
+   }
+  ],
+  "notes": "不含有容量 p-中位类。文件给出边表，需按官方说明用 Floyd 算法得到成本矩阵（重复边取最后一条）。family 按节点数划分。"
+ },
+ {
+  "category": "4.设施选址（Facility Location）",
+  "problem": "Hub 选址",
+  "id": "17_hub_orlib",
+  "name": "OR-Library hub",
+  "status": "downloaded",
+  "scope": "OR-Library p-hub 类的两份基础数据：AP（200 节点）与 CAB（25 节点）",
+  "reported_count": "4 个数据文件（phub1–4）",
+  "reported_scale": "AP 200 节点；CAB 25 节点",
+  "measured_note": "按基础数据计 2 个实例。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/phubinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/phub{1..4}.txt（模板）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Hub location (p-hub)",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/phubinfo.html",
+    "evidence": "共 4 个文件：phub1–3 为 Ernst & Krishnamoorthy 的 AP 数据，phub4 为 O'Kelly 贡献的 CAB 数据。"
+   },
+   {
+    "title": "OR-Library phub1",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/phub1.txt",
+    "evidence": "内含 APdata200、生成器 generate.c、示例 20.3、固定成本与容量文件及解。"
+   },
+   {
+    "title": "Mathprog OR data library: AP & CAB",
+    "url": "https://github.com/andreas-ernst/Mathprog-ORlib/blob/HEAD/info/readmeAP.md",
+    "evidence": "AP 完整数据为 200 节点的 APdata200，小规模实例由 generate.c 生成；CAB 实为一个 25 节点实例，小实例取前 n 个节点。"
+   }
+  ],
+  "notes": "phub1–3 分别面向 CSAHLP、UMApHMP、USApHMP，内含完全相同的 APdata200，只提取一份。其余小规模实例需运行 generate.c 生成，仅附一个示例 20.3，故未展开；固定成本、容量文件和解保留在 raw/。官方说明 AP 距离需除以 1000。CAB 原样保留 phub4（含说明头，每行 i j 流量 距离）。"
+ },
+ {
+  "category": "4.设施选址（Facility Location）",
+  "problem": "Hub 选址",
+  "id": "17_hub_cab",
+  "name": "CAB",
+  "status": "downloaded",
+  "scope": "经典 CAB 25 节点基础数据（O'Kelly 提供的原始文件）",
+  "reported_count": "1 份基础数据",
+  "reported_scale": "25 节点",
+  "measured_note": "按基础数据计 1 个实例。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/phubinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/phub4.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Hub location (p-hub)",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/phubinfo.html",
+    "evidence": "共 4 个文件：phub1–3 为 Ernst & Krishnamoorthy 的 AP 数据，phub4 为 O'Kelly 贡献的 CAB 数据。"
+   },
+   {
+    "title": "OR-Library phub4",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/phub4.txt",
+    "evidence": "25×25 的流量与成本数据，10/15/20 节点子集取左上子矩阵。"
+   },
+   {
+    "title": "Mathprog OR data library: AP & CAB",
+    "url": "https://github.com/andreas-ernst/Mathprog-ORlib/blob/HEAD/info/readmeAP.md",
+    "evidence": "AP 完整数据为 200 节点的 APdata200，小规模实例由 generate.c 生成；CAB 实为一个 25 节点实例，小实例取前 n 个节点。"
+   },
+   {
+    "title": "HLP benchmark: Towards a Reference Experimental Benchmark for Solving Hub Location Problems",
+    "url": "http://m3nets.de/HLP/",
+    "evidence": "提供 AP、CAB、TR 各 10–80 节点的 CSV 派生数据。"
+   }
+  ],
+  "notes": "派生实例由取前 n 个节点并改变枢纽数和折扣系数得到。Mathprog 镜像包仅附 n=10/15/20/25、p=3、α=0.4 的 4 个示例文件，不构成完整派生集，故只记 1 个基础实例。m3nets.de/HLP 的派生集中 CAB 扩展到 80 节点且数值与经典 25 节点 CAB 不同，未采用。文件原样保留（含说明头，每行 i j 流量 距离）。"
+ },
+ {
+  "category": "4.设施选址（Facility Location）",
+  "problem": "Hub 选址",
+  "id": "17_hub_ap",
+  "name": "Australia Post",
+  "status": "downloaded",
+  "scope": "AP 200 节点完整基础数据 APdata200（作者维护的 Mathprog 库）",
+  "reported_count": "1 份基础数据（附 n∈{10,20,25,40,50} 的派生问题解）",
+  "reported_scale": "200 节点",
+  "measured_note": "按基础数据计 1 个实例。",
+  "page_url": "https://github.com/andreas-ernst/Mathprog-ORlib/blob/HEAD/info/readmeAP.md",
+  "download_urls": [
+   "https://github.com/andreas-ernst/Mathprog-ORlib/blob/HEAD/data/APdata.zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Mathprog OR data library: AP & CAB",
+    "url": "https://github.com/andreas-ernst/Mathprog-ORlib/blob/HEAD/info/readmeAP.md",
+    "evidence": "AP 完整数据为 200 节点的 APdata200，小规模实例由 generate.c 生成；CAB 实为一个 25 节点实例，小实例取前 n 个节点。"
+   },
+   {
+    "title": "OR-Library: Hub location (p-hub)",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/phubinfo.html",
+    "evidence": "共 4 个文件：phub1–3 为 Ernst & Krishnamoorthy 的 AP 数据，phub4 为 O'Kelly 贡献的 CAB 数据。"
+   },
+   {
+    "title": "HLP benchmark: Towards a Reference Experimental Benchmark for Solving Hub Location Problems",
+    "url": "http://m3nets.de/HLP/",
+    "evidence": "提供 AP、CAB、TR 各 10–80 节点的 CSV 派生数据。"
+   }
+  ],
+  "notes": "APdata200 与 OR-Library phub1–3 中的数据一致。标准派生实例（如 n=10–50、p=2–5）由 generate.c 生成；压缩包只附 11 个零散的预生成文件（仅 n=10 覆盖 p=2–5，其余只有 p=3），说明文档称其为示例，故不展开。生成器、固定成本、容量文件和解均在 raw/。官方说明成本按距离除以 1000 计算。m3nets.de/HLP 的派生集中 CAB 扩展到 80 节点且数值与经典 25 节点 CAB 不同，未采用。"
+ },
+ {
+  "category": "4.设施选址（Facility Location）",
+  "problem": "最大覆盖选址",
+  "id": "18_mclp_orlib",
+  "name": "OR-Library",
+  "status": "not_found",
+  "scope": "最大覆盖选址（MCLP）",
+  "reported_count": "未知",
+  "reported_scale": "未知",
+  "measured_note": "",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+  "download_urls": [],
+  "source_type": "未知",
+  "references": [
+   {
+    "title": "OR-Library 首页",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+    "evidence": "自维护的 Location 类只有有/无容量仓库选址、p-hub、有/无容量 p-中位，无最大覆盖选址类。"
+   },
+   {
+    "title": "Presolving and cutting planes for the generalized maximal covering location problem",
+    "url": "https://arxiv.org/abs/2409.09834",
+    "evidence": "其中 40 个广义 MCLP 实例由 Berman 等 (2009) 基于 OR-Library p-中位实例构造，覆盖半径按 1/(2p) 分位数确定。"
+   },
+   {
+    "title": "Upgrading edges in the maximal covering location problem",
+    "url": "https://arxiv.org/abs/2409.11883",
+    "evidence": "使用 OR-Library 的 pmed 数据测试带边升级的 MCLP。"
+   }
+  ],
+  "notes": "OR-Library 没有 MCLP 类别（Set covering 是另一类问题）。首页外链列表有一项指向 Lorena 个人页面的第三方“Maximum cover”，该链接无法访问，且不属于 OR-Library 自有数据。有文献从 pmed1–40（见 16_pmed_orlib）自行设定覆盖半径来派生 MCLP 实例。"
+ },
+ {
+  "category": "5.分配问题（Assignment）",
+  "problem": "线性分配（LAP）",
+  "id": "19_lap_orlib",
+  "name": "OR-Library assignment",
+  "status": "downloaded",
+  "scope": "OR-Library Assignment problem 类全部 12 个线性分配实例（8 个稠密 assign*、4 个稀疏 assignp*）",
+  "reported_count": "12 个数据文件",
+  "reported_scale": "稠密实例 n=100–800，稀疏实例 n=800–5000",
+  "measured_note": "实测 12 个，n=100–5000；稀疏实例各约 10 万条可行分配（99629–100057）。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/assigninfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/assign{100..800}.txt",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/assignp{800,1500,3000,5000}.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Assignment problem",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/assigninfo.html",
+    "evidence": "共 12 个数据文件，取自 Beasley 1990 年 JORS 论文；8 个为 n×n 代价矩阵，4 个为 (i,j,代价) 列表。"
+   }
+  ],
+  "notes": "实例文件原样保留；最优值文件 assignopt.txt 仅存于 raw/。抽查 assign100 求解得 305，与官方最优值一致。未收录首页外链的第三方分配数据。OR-Library 数据采用 MIT 许可，说明页与 legal.html 存于 raw/。"
+ },
+ {
+  "category": "5.分配问题（Assignment）",
+  "problem": "二次分配（QAP）",
+  "id": "20_qap_qaplib",
+  "name": "QAPLIB",
+  "status": "downloaded",
+  "scope": "QAPLIB 数据包 qapdata.tar.gz 中的全部 136 个实例（15 个族）",
+  "reported_count": "136 个（数据包说明）；页面列表实列 134 个",
+  "reported_scale": "页面列表 n=12–256",
+  "measured_note": "实测 136 个，n=10–256。数据包比页面列表多 tai10a、tai10b（n=10），已一并收录。",
+  "page_url": "https://coral.ise.lehigh.edu/data-sets/qaplib/",
+  "download_urls": [
+   "https://coral.ise.lehigh.edu/wp-content/uploads/2014/07/qapdata.tar.gz",
+   "https://coral.ise.lehigh.edu/wp-content/uploads/2014/07/qapsoln.tar.gz"
+  ],
+  "source_type": "QAPLIB 现托管主页",
+  "references": [
+   {
+    "title": "QAPLIB – A Quadratic Assignment Problem Library (COR@L)",
+    "url": "https://coral.ise.lehigh.edu/data-sets/qaplib/",
+    "evidence": "Lehigh 大学 COR@L 托管的 QAPLIB 页面，署名 Burkard、Çela、Karisch、Rendl，称由 Hahn 维护、Anjos 在蒙特利尔设镜像。"
+   },
+   {
+    "title": "QAPLIB Problem Instances and Solutions",
+    "url": "https://coral.ise.lehigh.edu/data-sets/qaplib/qaplib-problem-instances-and-solutions/",
+    "evidence": "称 qapdata.tar.gz 解压得 136 个实例；格式为 n 加两个矩阵；页面落款 2012 年 4 月。"
+   },
+   {
+    "title": "QAPLIB 文档 qaplib.pdf",
+    "url": "https://coral.ise.lehigh.edu/wp-content/uploads/2014/07/qaplib.pdf",
+    "evidence": "称已移除所有 n<12 的实例。"
+   },
+   {
+    "title": "OR-Library 首页外链",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+    "evidence": "Quadratic assignment 外链指向 anjos.mgi.polymtl.ca/qaplib 与 opt.math.tu-graz.ac.at/qaplib。"
+   }
+  ],
+  "notes": "qaplib.mgi.polymtl.ca、anjos.mgi.polymtl.ca 及 Graz 旧址本机无法解析，采用 Lehigh 大学 COR@L 托管的 QAPLIB 主页（页面自称 QAPLIB Home Page；数据包内文件时间不晚于 2009 年）。QAPLIB 文档称已移除 n<12 的实例，但数据包中仍含 tai10a、tai10b。全部文件格式与规模校验通过；用所附解文件复算目标值，除 tai40a（解文件排列含 0）外均与页面值一致；抽查 sko100a 与 GitHub ACOTSPQAP 中副本一致。解文件包仅存于 raw/。"
+ },
+ {
+  "category": "5.分配问题（Assignment）",
+  "problem": "广义分配（GAP）",
+  "id": "21_gap_orlib",
+  "name": "OR-Library gap",
+  "status": "downloaded",
+  "scope": "仅 OR-Library 自有 16 个文件：gap1–gap12（60 个小型 c 型）及 gapa–gapd（A、B、C、D 类各 6 个）；不含 E 类及 Yagiura 扩展实例",
+  "reported_count": "16 个数据文件；gap1–gap12 列出 60 个实例，gapa–gapd 未注明实例数",
+  "reported_scale": "gap1–gap12：5–10 个代理、15–60 个任务；gapa–gapd：未知",
+  "measured_note": "实测 84 个实例，任务数 15–200，代理数 5–20（A–D 类为 100–200 个任务、5–20 个代理）。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/gapinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/gap{1..12}.txt",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/gap{a,b,c,d}.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Generalised assignment problem",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/gapinfo.html",
+    "evidence": "共 16 个文件；gap1–12 为最大化问题，gapa–gapd 为 A–D 类最小化问题；Yagiura 站点列为“其他来源”。"
+   },
+   {
+    "title": "Yagiura: GAP instances",
+    "url": "http://www.al.cm.is.nagoya-u.ac.jp/~yagiura/gap/",
+    "evidence": "n≤200 的 A–D 类与 OR-Library 完全相同；E 类及 n≥400 的实例由 Yagiura 等生成。"
+   }
+  ],
+  "notes": "每个原文件含多个实例，已去掉首行实例数 P，按原字节切成单实例文件（格式同 Yagiura 站点）。小实例沿用官方编号（如 c515-1），A–D 类借用 Yagiura 命名（如 a05100），经比对 24 个 A–D 实例与其完全一致。Yagiura 另有 33 个实例（E 类 15 个、n≥400 的 C/D 类各 9 个）属外部来源，未收录。OR-Library 数据采用 MIT 许可，说明页与 legal.html 存于 raw/。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "最大独立集、最大团、顶点覆盖（MIS, Max Clique, Vertex Cover）",
+  "id": "22_mis_dimacs",
+  "name": "DIMACS",
+  "status": "downloaded",
+  "scope": "第二届 DIMACS 实现挑战赛最大团基准的完整 80 个图：官方 clique 目录 66 个，加上 volume/Clique 目录中额外的 14 个（C*、DSJC*、gen*）",
+  "reported_count": "官方未给总数；官方 contents.tex 列出 66 个，论文集附录模板列出 37 个；第三方 CliMax 称 80 个",
+  "reported_scale": "contents.tex 所列 66 个：节点数 28–3,361，边数 210–5,506,380",
+  "measured_note": "80 个实例，节点数 28–4,000，边数 210–5,506,380。66 个实例与官方表完全一致。",
+  "page_url": "https://archive.dimacs.rutgers.edu/Challenges/",
+  "download_urls": [
+   "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/clique/<name>.clq.b（66 个）",
+   "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/volume/Clique/<name>.clq.b（37 个）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "DIMACS Implementation Challenges",
+    "url": "https://archive.dimacs.rutgers.edu/Challenges/",
+    "evidence": "第二届挑战赛（1992–1993）主题为最大团、图着色与可满足性，论文集为 DIMACS 第 26 卷"
+   },
+   {
+    "title": "DIMACS clique benchmarks contents",
+    "url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/clique/contents.tex",
+    "evidence": "列出 66 个团实例的节点数、边数与来源"
+   },
+   {
+    "title": "Clique Benchmark Results appendix",
+    "url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/volume/Clique/Appendix.tex",
+    "evidence": "论文集附录要求报告的 37 个团实例"
+   },
+   {
+    "title": "DIMACS binary format",
+    "url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/translators/binformat/README.binformat",
+    "evidence": "官方二进制格式说明及 bin2asc 转换工具"
+   },
+   {
+    "title": "CliMax",
+    "url": "https://github.com/fabiofurini/climax-maximum-clique",
+    "evidence": "第三方求解器站点称使用 80 个 DIMACS 图"
+   }
+  ],
+  "notes": "官方仅提供二进制 .clq.b（存于 raw/）。instances/ 中的 ASCII .clq 按官方 bin2asc 的规则无损转换，文件头原样保留：C* 的头为 \"p col\"，DSJC500.5 与 DSJC1000.5 头中边数为实际的两倍（size 中记实际无向边数）。两目录重叠的 23 个图内容一致；80 个实例集合与第三方仓库 marijnheule/clicolcom 一致。这些是原始团图，用于最大独立集或顶点覆盖时需取补图。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "最大独立集、最大团、顶点覆盖（MIS, Max Clique, Vertex Cover）",
+  "id": "22_mis_bhoslib",
+  "name": "BHOSLIB",
+  "status": "downloaded",
+  "scope": "BHOSLIB 图基准的全部 41 个实例，采用最大独立集/顶点覆盖形式（.mis）",
+  "reported_count": "41（8 组各 5 个，另加 frb100-40）",
+  "reported_scale": "节点数 450–4,000；frb100-40.mis 有 572,774 条边",
+  "measured_note": "41 个实例，节点数 450–4,000，边数 17,794–572,774（.mis 形式）。",
+  "page_url": "https://rb-bench.github.io/benchmarks/hidden-opt-graph.html",
+  "download_urls": [
+   "https://github.com/name-is-what/RB-bench.github.io/tree/main/docs/assets/bench（frb*-mis.tar.gz 8 个及 frb100-40.mis.gz）"
+  ],
+  "source_type": "第三方镜像",
+  "references": [
+   {
+    "title": "BHOSLIB: Benchmarks with Hidden Optimum Solutions for Graph Problems",
+    "url": "https://rb-bench.github.io/benchmarks/hidden-opt-graph.html",
+    "evidence": "8 组各 5 个实例（450–1534 节点）及 4000 节点的 frb100-40；.clq 是 .mis 的补图"
+   },
+   {
+    "title": "NPBench collections",
+    "url": "https://github.com/dynaroars/npbench",
+    "evidence": "独立收录 41 个 BHOSLIB MIS 实例，注明原址为 nlsde.buaa.edu.cn/~kexu"
+   }
+  ],
+  "notes": "原官网 nlsde.buaa.edu.cn/~kexu 无法访问。数据取自以 Ke Xu 主页名义、由北航用户维护的 RB-bench 站点源仓库（与 RB-bench/RB-bench.github.io 文件一致），因无法确认是否为作者本人发布，保守标为镜像。41 个文件与 NPBench 镜像逐字节一致，也与 FrontierCO 中的 16 个图一致。每个实例另有互补的 .clq 形式（用于最大团/着色），此处只收 .mis。不含同站点的 SAT、CSP、集合覆盖等其他基准。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "最大独立集、最大团、顶点覆盖（MIS, Max Clique, Vertex Cover）",
+  "id": "22_mis_frontierco",
+  "name": "FrontierCO",
+  "status": "downloaded",
+  "scope": "FrontierCO 中 MIS 任务的全部已发布实例（easy_test、hard_test、valid 三个划分）",
+  "reported_count": "论文：easy 36、hard 16、valid 20；仓库 config.py 列出 73 个（easy 37）",
+  "reported_scale": "论文：hard 集 1,150–4,000 节点，valid 集 800–1,200 节点；表 1 中 easy 集写作 1,404–7,995,464",
+  "measured_note": "73 个实例，约 142 MB。easy 37 个：节点数 125–4,000，边数 702–3,997,732；hard 16 个：节点数 1,150–4,000，边数 80,035–572,774；valid 20 个：节点数 882–1,166，边数 25,548–74,472。",
+  "page_url": "https://huggingface.co/datasets/CO-Bench/FrontierCO",
+  "download_urls": [
+   "https://huggingface.co/datasets/CO-Bench/FrontierCO/tree/main/MIS"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "FrontierCO: Real-World and Large-Scale Evaluation of Machine Learning Solvers for Combinatorial Optimization",
+    "url": "https://arxiv.org/abs/2505.16952",
+    "evidence": "easy 集为第二届 DIMACS 团图的补图，hard 集取自 BHOSLIB，valid 集为 20 个 RB 模型生成图"
+   },
+   {
+    "title": "FrontierCO dataset card",
+    "url": "https://huggingface.co/datasets/CO-Bench/FrontierCO",
+    "evidence": "每个任务含 easy_test、hard_test、valid 划分及 config.py，MIT 许可"
+   },
+   {
+    "title": "FrontierCO code",
+    "url": "https://github.com/sunnweiwei/FrontierCO",
+    "evidence": "训练数据由生成脚本产生"
+   }
+  ],
+  "notes": "easy 集实测 37 个，与论文表 1 的 36 个不符，且表中规模数值与实际节点数不符；37 个均已核实为对应 DIMACS 团图的精确补图，故沿用同一 alias。论文称 hard 集为 BHOSLIB 最大的 16 个，实际为 frb50、frb53、frb59 各 5 个加 frb100-40（不含 frb56）。训练集只有生成脚本，未收录。参考解在 raw/MIS/config.py 中。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "最大割（MaxCut）、二次无约束 0/1 优化",
+  "id": "23_cut_gset",
+  "name": "Gset",
+  "status": "downloaded",
+  "scope": "官方 Gset 目录中全部 G<编号> 图实例（G1–G67、G70、G72、G77、G81）",
+  "reported_count": "71（官方目录未声明，取自 MQLib 论文补充材料）",
+  "reported_scale": "800–20,000 节点（取自 MQLib 论文补充材料）",
+  "measured_note": "实测 71 个，节点数 800–20000，边数 1600–41459。family 按实测边权类型划分。",
+  "page_url": "https://web.stanford.edu/~yyye/yyye/Gset/",
+  "download_urls": [
+   "https://web.stanford.edu/~yyye/yyye/Gset/G<编号>（逐个文件下载）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Index of /~yyye/yyye/Gset",
+    "url": "https://web.stanford.edu/~yyye/yyye/Gset/",
+    "evidence": "目录列出 G1–G67、G70、G72、G77、G81 共 71 个图文件，另有生成器代码和转换后的数据文件。"
+   },
+   {
+    "title": "Supplementary Material for What Works Best When? (Dunning, Gupta, Silberholz)",
+    "url": "https://github.com/MQLib/MQLib/blob/master/paper/supplement_final.pdf",
+    "evidence": "表 1 给出 G-set 共 71 个实例、800–20,000 节点，引用 Helmberg and Rendl (2000)。"
+   }
+  ],
+  "notes": "实例文件原样复制。目录中由 g2sdp.c 转换得到的 maxG*/ecutG*/stableG* 文件及生成器代码仅保留在 raw/。实测有 23 对实例边集完全相同、仅权重不同，已用 group 字段归组。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "最大割（MaxCut）、二次无约束 0/1 优化",
+  "id": "23_cut_bigmaq",
+  "name": "Big Mac",
+  "status": "downloaded",
+  "scope": "按 Biq Mac Library 理解，收录全部 Biq（二次 0-1 规划）和 Mac（最大割）实例",
+  "reported_count": "官网未直接给出总数；按官网各类数量合计 343（Biq 165，Mac 178）",
+  "reported_scale": "维数 n 为 20–500",
+  "measured_note": "实测 343 个（Biq 165，Mac 178）。维数n 在 Biq 中为变量数、在 Mac 中为节点数；m 为文件头给出的矩阵项数或边数（111–124019）。",
+  "page_url": "https://biqmac.aau.at/biqmaclib.html",
+  "download_urls": [
+   "https://biqmac.aau.at/library/tar_files/beasley_all.tar.gz",
+   "https://biqmac.aau.at/library/tar_files/gka_sparse_all.tar.gz",
+   "https://biqmac.aau.at/library/tar_files/be_sparse_all.tar.gz",
+   "https://biqmac.aau.at/library/tar_files/rudy_all.tar.gz",
+   "https://biqmac.aau.at/library/tar_files/ising_all.tar.gz"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Biq Mac Library",
+    "url": "https://biqmac.aau.at/biqmaclib.html",
+    "evidence": "收录中等规模的最大割和二次 0-1 规划实例，维数 20–500，分为 beasley、gka、be、rudy、ising 五类。"
+   },
+   {
+    "title": "Wiegele: Biq Mac Library - A collection of Max-Cut and quadratic 0-1 programming instances of medium size (2007)",
+    "url": "https://biqmac.aau.at/biqmaclib.tex",
+    "evidence": "说明 n=20–500，多数为 100，并列出各实例的最优值或界。"
+   },
+   {
+    "title": "Biq Mac Solver",
+    "url": "https://biqmac.aau.at/",
+    "evidence": "Biq Mac 即 Binary quadratic and Max cut，提供两类问题的求解与实例库。"
+   }
+  ],
+  "notes": "“Big Mac”按拼写相近、且同属最大割/二次无约束 0-1 优化类别的 Biq Mac Library 处理；在 GitHub 检索未见另一个独立的同名最大割实例库。使用官网五个分类包下载。Biq 实例只取 .sparse 格式，未下载内容相同的 .mat 格式。文件原样解出；Mac 文件名无扩展名，别名保留完整文件名。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "最大割（MaxCut）、二次无约束 0/1 优化",
+  "id": "23_cut_mqlib",
+  "name": "MQLib",
+  "status": "downloaded",
+  "scope": "MQLib 官方 data/instances.txt 列出的全部 3396 个实例：标准库 231 个、扩展库其余 3065 个和图像分割实例 100 个",
+  "reported_count": "3396（data/instances.txt，含 3296 个扩展库实例和 100 个图像分割实例）；其中标准库 231 个",
+  "reported_scale": "标准库 21–20,000 节点（论文补充材料表 1）；全部 3396 个为 21–38418 节点（据官方 instance_header_info.csv）",
+  "measured_note": "实测 3396 个，节点数 21–38418，边数 12–24381626，逐个读取文件头并与官方 instance_header_info.csv 核对一致。标准库中的 QUBO 实例已转换为带附加节点的最大割图，节点数比原变量数多 1；扩展库中同源的 QUBO 实例节点数等于原变量数。",
+  "page_url": "https://github.com/MQLib/MQLib",
+  "download_urls": [
+   "https://mqlibinstances.s3.amazonaws.com/<文件名>.zip（按 data/instances.txt 逐个下载）",
+   "https://github.com/MQLib/MQLib/tree/master/data"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "MQLib data/README.md",
+    "url": "https://github.com/MQLib/MQLib/blob/master/data/README.md",
+    "evidence": "实例存放在公开 S3 桶 mqlibinstances；instances.txt 列出 3396 个实例，standard.csv 列出标准库。"
+   },
+   {
+    "title": "Dunning, Gupta, Silberholz: What Works Best When? A Systematic Evaluation of Heuristics for Max-Cut and QUBO (2018)",
+    "url": "https://github.com/MQLib/MQLib/blob/master/paper/SECM_final.pdf",
+    "evidence": "扩展实例库共 3296 个，标准库共 231 个。"
+   },
+   {
+    "title": "Supplementary Material for What Works Best When?",
+    "url": "https://github.com/MQLib/MQLib/blob/master/paper/supplement_final.pdf",
+    "evidence": "表 1 列出标准库 6 个来源的数量与节点范围，QUBO 实例均转换为最大割。"
+   },
+   {
+    "title": "MQLib scripts/README.md",
+    "url": "https://github.com/MQLib/MQLib/blob/master/scripts/README.md",
+    "evidence": "下载全部压缩实例约需 10 GB。"
+   },
+   {
+    "title": "QUBOLib benchmark corpus (v0.2.6-data+9)",
+    "url": "https://zenodo.org/records/23972765",
+    "evidence": "将 3002 个 MQLib 实例（含全部 231 个标准库实例）转换为 QUBO 格式重新打包，以 HDF5/SQLite 存储；其余 394 个超稠密实例未收录。"
+   }
+  ],
+  "notes": "全部 3396 个实例均从官方 S3 桶下载（压缩后共 10.3 GB），并通过 S3 ETag 校验。边数超过 30 万的 408 个大实例保留原始 zip（每个 zip 内含一个 .txt），其余为 zip 内文本原样解出。标准库沿用 standard.csv 的来源分类；其余实例按文件头注释中的来源归类，PCST-SSTP 指奖赏收集型与随机 Steiner 树实例。71 个 G-set 实例经逐边比对与 Gset 一致；标准库 85 个 Beasley/GKA 实例经非对角项比对对应 Biq Mac 的 bqp*/gka*。注意标准库的 be100.x、be250.x 是 Beasley 实例，与 Biq Mac 同名的 Billionnet–Elloumi 实例不同。扩展库实例按文件头记录的原名或相同的边集，关联到 Biq Mac、DIMACS 着色图、TSPLIB、SteinLib 和第 11 届 DIMACS 挑战赛中的同源实例（含由其派生的 PCST、随机 Steiner 树版本）。库内同源、边集相同或生成参数相同的 743 个实例归为 353 个 group。第三方 QUBOLib 以 QUBO 格式重新打包了其中 3002 个 MQLib 实例，本次未采用。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "图着色（Graph Coloring）",
+  "id": "24_col_dimacs",
+  "name": "DIMACS",
+  "status": "downloaded",
+  "scope": "Michael Trick 的 DIMACS 图着色实例页所列 79 个图、该目录中未列出的 myciel2，以及 DIMACS 官方 volume/Color 目录独有的 11 个图；不含 COLOR02 之后新增的图",
+  "reported_count": "主页称“70 多个”；实例页列出 79 个；官方 volume/Color 目录另有 11 个独有图",
+  "reported_scale": "节点数 11–1,000，边数 20–898,898（页面所列，部分把双向边计两次）",
+  "measured_note": "边数按去重、去自环后的无向边计。",
+  "page_url": "https://mat.tepper.cmu.edu/COLOR/instances.html",
+  "download_urls": [
+   "https://mat.tepper.cmu.edu/COLOR/instances/<name>.col 或 <name>.col.b（逐个下载）",
+   "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/volume/Color/<name>.col.b（11 个）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Graph Coloring Instances (Michael Trick)",
+    "url": "https://mat.tepper.cmu.edu/COLOR/instances.html",
+    "evidence": "列出 79 个实例及其节点数、边数和来源类别"
+   },
+   {
+    "title": "Network Resources for Coloring a Graph",
+    "url": "https://mat.tepper.cmu.edu/COLOR/color.html",
+    "evidence": "该收集始于第二届 DIMACS 挑战赛并有所扩充，称有 70 多个实例"
+   },
+   {
+    "title": "DIMACS archive color benchmarks",
+    "url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/color/",
+    "evidence": "官方归档 color 目录含其中 50 个实例"
+   },
+   {
+    "title": "DIMACS archive volume/Color",
+    "url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/volume/Color/",
+    "evidence": "论文集附录对应的着色基准目录，含 R* 系列 9 个图及 C2000.5、C4000.5。"
+   }
+  ],
+  "notes": "其中 50 个在 DIMACS 官方归档 color 目录中，其余 29 个为 Trick 补充的 SGB 与 Mycielski 图。另补入官方 volume/Color 目录独有的 11 个图（R* 系列及 C2000.5、C4000.5）和 Trick 目录中未列出的 myciel2；myciel2 原文件是简单边表，已转成 DIMACS 格式，原文件在 raw/extra/。32 个 .col.b 按官方 bin2asc 规则转为 ASCII，文件头原样保留（DSJ 系列头中边数为两倍）。SGB 文件含双向重复边，homer 含一个自环，均保持原样。73 个图与 24_col_color02 完全相同并使用相同 alias；6 个 flat* 图仅在本条目。DSJC500.5、DSJC1000.5、C2000.5、C4000.5 与 22_mis_dimacs 中同名图相同。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "图着色（Graph Coloring）",
+  "id": "24_col_color02",
+  "name": "COLOR02/04",
+  "status": "downloaded",
+  "scope": "COLOR02/03/04 官网 “Graph Coloring Instances” 一节的全部 119 个标准图着色实例",
+  "reported_count": "官网未给总数；该节列出 119 个（其中 68 个标 * 为必做）",
+  "reported_scale": "节点数 11–10,000，边数 20–990,000（页面所列）",
+  "measured_note": "119 个实例，节点数 11–10,000，边数 20–990,000。边数按去重、去自环后的无向边计。",
+  "page_url": "https://mat.tepper.cmu.edu/COLOR02/",
+  "download_urls": [
+   "https://mat.tepper.cmu.edu/COLOR02/INSTANCES/<name>.col（逐个下载）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "COLOR02/03/04: Graph Coloring and its Generalizations",
+    "url": "https://mat.tepper.cmu.edu/COLOR02/",
+    "evidence": "系列活动含 CP2002 研讨会、ISMP2003 分会及 2004 年截稿的 DAM 专刊；/COLOR03/ 与 /COLOR04/ 为同一页面"
+   }
+  ],
+  "notes": "未收录推广问题实例：固定颜色集着色 30 个、带宽/多重着色 73 个，以及 clq.html 中作为补充的 37 个团图和已被替换的旧 wap0?.col。73 个图与 24_col_dimacs 完全相同并使用相同 alias，新增 46 个（MIZ、HOS、CAR、KOS、GOM）。文件保持原样：部分文件含重复边，homer 含一个自环，DSJC500.9 头中边数为两倍，wap* 与 qg* 的头写作 \"p edges\"。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "图着色（Graph Coloring）",
+  "id": "24_col_itc",
+  "name": "ITC",
+  "status": "not_found",
+  "scope": "未找到名为 ITC 的公开图着色基准集",
+  "reported_count": "未知",
+  "reported_scale": "未知",
+  "measured_note": "",
+  "page_url": "未知",
+  "download_urls": [],
+  "source_type": "未知",
+  "references": [
+   {
+    "title": "The Second International Timetabling Competition (ITC2007) background report",
+    "url": "https://www.eeecs.qub.ac.uk/eventmap/winner/ITC2007_Background_Techreportv2.pdf",
+    "evidence": "ITC2007 各赛道的问题底层都包含一个图着色问题。"
+   },
+   {
+    "title": "UniTime | ITC 2007",
+    "url": "https://www.unitime.org/itc2007/",
+    "evidence": "国际排课竞赛 ITC 2007 含考试排课、选课后排课、基于课程体系排课三个赛道，均为排课问题"
+   },
+   {
+    "title": "NPBench benchmark scouting",
+    "url": "https://github.com/dynaroars/npbench/blob/master/reports/benchmark-scouting.md",
+    "evidence": "图着色等基准的收录与调研清单中没有 ITC 集合"
+   },
+   {
+    "title": "Complexity Benchmarks catalog",
+    "url": "https://github.com/isPANN/complexity-benchmarks",
+    "evidence": "图着色类只列 COLOR02/03/04、BHOSLIB 等；ITC 系列归在排课类，另有 ITC-99 电路基准"
+   },
+   {
+    "title": "TCSExam",
+    "url": "https://arxiv.org/abs/2611.07962",
+    "evidence": "图着色任务使用 DIMACS/COLOR02，ITC 2007 与 ITC 2021 作为独立的排课任务"
+   }
+  ],
+  "notes": "ITC 最可能指国际排课竞赛（International Timetabling Competition），其发布的是排课问题实例。在通用网页搜索、OpenAlex 全文检索、GitHub、Zenodo、HuggingFace 及若干图着色实例库中，未找到由 ITC 实例转换而来并公开发布的图着色基准集；所见相关文献是用图着色方法求解排课问题。本条目未用排课数据替代，也未自行转换。ITC2007 的排课实例见 09_roster_itc2007。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "斯坦纳树（Steiner Tree）",
+  "id": "25_stp_steinlib",
+  "name": "SteinLib",
+  "status": "downloaded",
+  "scope": "官网下载页全部 44 个 .tgz 测试集及 EFST 压缩包中的 .stp 实例（含 GENE 有向斯坦纳树和 WRP3/WRP4 组斯坦纳树）；不含 Relay",
+  "reported_count": "官网测试集列表中 44 个测试集的 Probs 合计 1213（不含未给出数量的 Relay）；EFST 未列入该列表",
+  "reported_scale": "6–38418 节点（据官网测试集列表各集合的节点范围，不含 EFST）",
+  "measured_note": "实测 1377 个（其中 EFST 170 个），节点数 6–344231，边数 9–721509，终端数 3–100000。边数按文件中实际 E/A 行计数。",
+  "page_url": "https://steinlib.zib.de/steinlib.php",
+  "download_urls": [
+   "https://steinlib.zib.de/download/<测试集>.tgz（P4E 为 download/P4E/P4E.tgz）",
+   "https://steinlib.zib.de/download/SteinLibEFST.zip"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "SteinLib Testdata Library",
+    "url": "https://steinlib.zib.de/steinlib.php",
+    "evidence": "SteinLib 收录图上的斯坦纳树问题及其变体实例。"
+   },
+   {
+    "title": "SteinLib Testsets",
+    "url": "https://steinlib.zib.de/testset.php",
+    "evidence": "列出 44 个带数量的测试集（合计 1213 个实例，节点 6–38418）及未给数量的 Relay 集。"
+   },
+   {
+    "title": "SteinLib Download Data",
+    "url": "https://steinlib.zib.de/download.php",
+    "evidence": "提供 44 个 .tgz 测试集，另有 Relay 和 EFST 压缩包。"
+   },
+   {
+    "title": "Koch, Martin, Voß: SteinLib: An Updated Library on Steiner Tree Problems in Graphs (2000)",
+    "url": "https://steinlib.zib.de/biblio.php?KMV00",
+    "evidence": "官网指定的 SteinLib 引用文献。"
+   },
+   {
+    "title": "SteinLib Testset EFST",
+    "url": "https://steinlib.zib.de/showset.php?EFST",
+    "evidence": "EFST 测试集页面，列出实例名与已知界。"
+   }
+  ],
+  "notes": "已获取范围内全部官方压缩包。差异来自官方文件本身：GENE.tgz 仅含 6 个实例（官网列 11 个，其中 gene41x 不在列表中），GitHub 未找到缺失文件；TSPFST 列表称 77 个，详情页与压缩包均为 76 个；列表中 I640、MC、X 的节点数标注（240、400、666）与实测（640、97–400、52–666）不符。1R/2R 文件头 Edges 值与实际边行数不符，按实际行数计（与官网 |E| 一致）。未收录 Relay（跳数受限有向变体，完整包约 19.7 GB，详情页返回 500）。.stp 文件原样解出，.crd/.grp 辅助文件仅留在 raw/。13 组共 71 个实例共用完全相同的带权图、仅终端不同，已用 group 归组。EFST 包内含 8 个子包，每个底层实例有浮点与整数（INT）两个版本，均收录并归为同一 group；85 个浮点版文件与 26_net_dimacs 中的同名文件逐字节相同；85 个整数版文件与 DIMACS 后来更新的版本在部分边权末位上有差异，保留各自原文件并关联为同源实例。TSPLIB 派生的 EFST 实例已关联 TSPLIB 和本库 TSPFST。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "网络设计与流（Network Design & Flow）",
+  "id": "26_net_dimacs",
+  "name": "DIMACS",
+  "status": "downloaded",
+  "scope": "第 11 届 DIMACS 实现挑战赛（2014，Steiner 树问题）官网下载页直接提供的全部 54 个实例压缩包，以及竞赛页的 6 个竞赛实例包；不含外部托管的 Relay（HCDST）和用于机器测速的校准实例",
+  "reported_count": "官网未给出总数；下载页直接提供 54 个实例压缩包；官方结果表中 6 个变体共列 200 个竞赛实例",
+  "reported_scale": "未知（官网未给出总体规模范围）",
+  "measured_note": "共 14240 个：SPG 817、PCSPG 384、RPCST 29、DCST 20、MWCS 119、STPRBH 414、CRTP 225、ESMT 892、GMWCS 63、MVDST 522、NWSPG 2、OARSMT 35、RSMT 10158、SSTP 560。IBM 系列的 18 个文件各含同一芯片设计的大量线网（合计 1570355 个，单个线网 2–134 个节点，很多只有 2–3 个），每个文件按 1 个实例计，规模记为线网数和最大线网节点数。几何实例（ESMT、RSMT、OARSMT）只有点坐标，节点数即点数。终端数取文件头 Terminals（RPCST 含根节点），MVDST 按实际终端行计数；MWCS、GMWCS 无终端概念，SSTP 记场景数。",
+  "page_url": "https://dimacs11.zib.de/downloads.html",
+  "download_urls": [
+   "https://dimacs11.zib.de/instances/<实例集>.zip 或 .tgz（共 54 个，完整列表见下载页）",
+   "https://dimacs11.zib.de/contest/instances/SPG.tgz",
+   "https://dimacs11.zib.de/contest/instances/PCSPG.tgz",
+   "https://dimacs11.zib.de/contest/instances/RPCST.tgz",
+   "https://dimacs11.zib.de/contest/instances/DCST.tgz",
+   "https://dimacs11.zib.de/contest/instances/MWCS.tgz",
+   "https://dimacs11.zib.de/contest/instances/STPRBH.tgz"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "11th DIMACS Implementation Challenge – Competition",
+    "url": "https://dimacs11.zib.de/competition.html",
+    "evidence": "提供 6 个变体的竞赛测试实例包，是下载页实例的子集。"
+   },
+   {
+    "title": "11th DIMACS Implementation Challenge – Downloads",
+    "url": "https://dimacs11.zib.de/downloads.html",
+    "evidence": "列出各变体定义及 54 个实例压缩包；HCDST 的 Relay 实例在外部托管；ESMT 与 RSMT 实例可互用。"
+   },
+   {
+    "title": "Results of the 11th DIMACS Competition",
+    "url": "https://dimacs11.zib.de/contest/results/results.html",
+    "evidence": "结果表实例数：SPG 30、RPCST 29、PCSPG 32、DCST 20、STPRBH 51、MWCS 38；另有 HCDST。"
+   },
+   {
+    "title": "DIMACS Implementation Challenges",
+    "url": "https://dimacs.rutgers.edu/programs/implementation-challenges",
+    "evidence": "列出历届挑战赛，含第 1 届网络流与匹配、第 9 届最短路、第 11 届 Steiner 树、第 13 届 Network Flows 2.0。"
+   },
+   {
+    "title": "First DIMACS Challenge: The Benchmark Experiments",
+    "url": "https://archive.dimacs.rutgers.edu/pub/netflow/general-info/newcore.tex",
+    "evidence": "核心基准几乎全由生成器产生，唯一现成的是同一 49 节点图上的 GTE 实例。"
+   },
+   {
+    "title": "13th DIMACS Challenge: Network Flows 2.0",
+    "url": "https://coral.ise.lehigh.edu/flow-challenge-2-0/",
+    "evidence": "2026–2027 年进行中的网络流挑战赛，实例分散在外部仓库和生成器中。"
+   }
+  ],
+  "notes": "“DIMACS”指一系列挑战赛。选第 11 届是因其有官方整理、现成可用的网络设计竞赛实例集。备选：第 1 届网络流以生成器为主，现成的核心实例仅有同一 49 节点图的 GTE 变体；第 9 届最短路官网返回 404；第 13 届网络流仍在进行，核心数据多在不可达的 Google Drive 或体量很大。family 与 id 前缀为问题变体；bonn-3d 的坐标文件归 RSMT，对应的 Hanan 网格图归 SPG。竞赛包的 220 个实例保留原文件；下载页中 175 个同变体同名实例不重复收录。ESTEIN-large 的 31 个实例与 ESTEIN 坐标完全相同，不重复收录。ESTEIN、ESTEIN-3D、DEG 的原文件由多个实例拼接而成，已逐个拆开。EFST 每个实例有浮点与整数（INT）两个版本，均收录。压缩包内的说明文件等非 .stp 文件只留在 raw/downloads/。已关联同源实例：由 SteinLib 派生的 CRR、i640、H、H2、PUCN、PUCNU、STPRBH、SSTP 等；由 TSPLIB 派生的 ESMT-TSPLib、TSPEFST、CRTP；由 ESTEIN 生成的 SteinLib ES*FST；MQLib 收录的同源图。838 组共 3272 个同源实例（同一底图的不同参数、预处理或变体版本，或相同图拓扑）用 group 归组。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "网络设计与流（Network Design & Flow）",
+  "id": "26_net_miplib",
+  "name": "MIPLIB",
+  "status": "downloaded",
+  "scope": "MIPLIB 2017 Collection 集中，官方分组名或官方实例描述明确属于网络设计、网络流或固定费用运输问题的实例（人工筛选子集）",
+  "reported_count": "未知（官网无网络流/网络设计标签或子集；Collection 全集 1065 个）",
+  "reported_scale": "未知（官网无此类子集的规模说明）",
+  "measured_note": "规模取自官网 Collection 表格：变量 338–1449074，约束 79–1526202。network_design 30 个、network_flow 17 个、fixed_charge_transportation 8 个。",
+  "page_url": "https://miplib.zib.de/tag_collection.html",
+  "download_urls": [
+   "https://miplib.zib.de/WebData/instances/<name>.mps.gz（各实例官方地址；实际从 https://miplib.zib.de/downloads/collection.zip 按字节范围提取，重叠实例取自 https://miplib.zib.de/downloads/benchmark.zip）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "MIPLIB 2017 – The Collection Set",
+    "url": "https://miplib.zib.de/tag_collection.html",
+    "evidence": "1065 个实例；官方标签仅涉及状态、约束类型、分解等，无网络流标签；存在 network_design、fixed-cost-network-flow 分组。"
+   },
+   {
+    "title": "MIPLIB 2017 Guide to the Instance Statistics",
+    "url": "https://miplib.zib.de/statistics.html",
+    "evidence": "约束类标签描述的是线性约束结构（集合划分、背包等），不涉及应用领域。"
+   },
+   {
+    "title": "MIPLIB 2017 实例详情页（示例 50v-10）",
+    "url": "https://miplib.zib.de/instance_details_50v-10.html",
+    "evidence": "详情页给出实例应用描述，如 50v-10 为 Network loading instance。"
+   },
+   {
+    "title": "MIPLIB 2017: Data-Driven Compilation of the 6th Mixed-Integer Programming Library (MPC, 2021)",
+    "url": "https://doi.org/10.1007/s12532-020-00194-3",
+    "evidence": "官网指定的 MIPLIB 2017 引用文献。"
+   }
+  ],
+  "notes": "MIPLIB 2017 没有网络流官方标签，故依据官方 Group 名（network_design、fixed-cost-network-flow）和实例描述中明确的 network design/dimensioning/loading/planning、fixed cost network flow、arborescence/multicommodity flow、network diversion、capacitated gas network、fixed charge transportation 筛选，逐条依据见 raw/selection.csv。全部 55 个与 30_milp_miplib2017 重叠。未收录：无应用描述的实例（含 NEOS 来源）、描述笼统的电信/供应网络实例、Steiner 树、车辆路径及谜题类实例。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "网络设计与流（Network Design & Flow）",
+  "id": "26_net_sndlib",
+  "name": "SNDlib",
+  "status": "downloaded",
+  "scope": "SNDlib 全部 26 个网络（含默认静态需求矩阵），实例保留 XML 格式；不含动态流量矩阵",
+  "reported_count": "26 个网络（官网网络列表编号 1–26）",
+  "reported_scale": "官网表格：节点 10–161，边 15–332，需求 22–14311",
+  "measured_note": "从 XML 文件统计的节点、边、需求数与官网表格逐一一致。",
+  "page_url": "https://sndlib.put.poznan.pl/networks.overview.action",
+  "download_urls": [
+   "https://sndlib.put.poznan.pl/download/sndlib-networks-xml.tgz",
+   "https://sndlib.put.poznan.pl/download/sndlib-networks-native.tgz"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "SNDlib Networks",
+    "url": "https://sndlib.put.poznan.pl/networks.overview.action",
+    "evidence": "列出 26 个网络的 |V|、|E|、|D|，提供 native ASCII 与 XML 两种打包下载。"
+   },
+   {
+    "title": "SNDlib 1.0",
+    "url": "https://sndlib.put.poznan.pl/top.action",
+    "evidence": "可生存固定电信网络设计数据库；2023 年由 ZIB 迁至波兹南工业大学，现行版本去掉了问题描述和解。"
+   },
+   {
+    "title": "SNDlib Networks with multiple demand matrices",
+    "url": "https://sndlib.put.poznan.pl/dynamicmatrices.overview.action",
+    "evidence": "5 个网络另有动态需求矩阵，共 10 组，单组 14–48096 个矩阵。"
+   },
+   {
+    "title": "SNDlib 1.0--Survivable Network Design Library (Networks, 2010)",
+    "url": "https://doi.org/10.1002/net.20371",
+    "evidence": "官网要求引用的 SNDlib 文献（据官网 bib 文件）。"
+   }
+  ],
+  "notes": "instances/ 仅保留 XML 格式，native ASCII 格式保留在 raw/。动态流量矩阵是同一拓扑上的时间序列需求，共约 7.9 万个，用于多期/鲁棒/随机网络设计，未纳入本范围。"
+ },
+ {
+  "category": "6.图与网络（Graph & Network）",
+  "problem": "网络设计与流（Network Design & Flow）",
+  "id": "26_net_steinlib",
+  "name": "SteinLib",
+  "status": "alias",
+  "alias_of": "25_stp_steinlib",
+  "scope": "与 25_stp_steinlib 相同",
+  "reported_count": "官网测试集列表中 44 个测试集的 Probs 合计 1213（不含未给出数量的 Relay）；EFST 未列入该列表",
+  "reported_scale": "6–38418 节点（据官网测试集列表各集合的节点范围，不含 EFST）",
+  "measured_note": "",
+  "page_url": "https://steinlib.zib.de/steinlib.php",
+  "download_urls": [],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "SteinLib Testdata Library",
+    "url": "https://steinlib.zib.de/steinlib.php",
+    "evidence": "SteinLib 收录图上的斯坦纳树问题及其变体实例。"
+   },
+   {
+    "title": "SteinLib Testsets",
+    "url": "https://steinlib.zib.de/testset.php",
+    "evidence": "列出 44 个带数量的测试集（合计 1213 个实例，节点 6–38418）及未给数量的 Relay 集。"
+   }
+  ],
+  "notes": "网络设计与流类别下的 SteinLib 与斯坦纳树类别指向同一官方库，官网没有单独的网络设计数据，直接引用 25_stp_steinlib。"
+ },
+ {
+  "category": "7.集合问题（Set Problems）",
+  "problem": "集合覆盖（Set Cover）",
+  "id": "27_scp_orlib",
+  "name": "OR-Library",
+  "status": "downloaded",
+  "scope": "OR-Library Set covering 全部 87 个：scp4/5/6（25）、scpa–scpe（25）、scpnre–scpnrh（20）、scpcyc（6）、scpclr（4）、rail（7）",
+  "reported_count": "87 个数据文件",
+  "reported_scale": "仅 rail 给出规模：507–4872 行、47311–1092610 列；其余未知",
+  "measured_note": "实测 87 个，列数 192–1092610，行数 50–28160；80 个 scp* 为 192–11264 列、50–28160 行；rail 规模与官方一致。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/scp*.{txt,gz}（80 个）",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/rail{507,516,582,2536,2586,4284,4872}.gz"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Set covering",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html",
+    "evidence": "共 87 个文件：50 个出自 Beasley 1987，20 个出自 Beasley 1990，10 个 CYC/CLR 单位代价实例，7 个意大利铁路实例。"
+   }
+  ],
+  "notes": "scp* 为按行格式，rail* 为按列格式。28 个文件以官方 .gz 下载存于 raw/，在 instances/ 中解压为 .txt。未收录外链的 Steiner 三元系实例。OR-Library 数据采用 MIT 许可，说明页与 legal.html 存于 raw/。"
+ },
+ {
+  "category": "7.集合问题（Set Problems）",
+  "problem": "集合覆盖（Set Cover）",
+  "id": "27_scp_beasley",
+  "name": "Beasley",
+  "status": "alias",
+  "alias_of": "27_scp_orlib",
+  "scope": "解释为 Beasley 维护并发布于 OR-Library 的集合覆盖实例，即 27_scp_orlib 所含数据",
+  "reported_count": "文献中“Beasley 实例”常指 65 个非单位代价实例，也有指 80 个的用法",
+  "reported_scale": "65 个非单位代价实例：200–1000 行、1000–10000 列（文献所述）",
+  "measured_note": "",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html",
+  "download_urls": [],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "J E Beasley 主页",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/jeb.html",
+    "evidence": "Beasley 自述维护 OR-Library；其 1987、1990 年集合覆盖论文列于主页，主页未见另一套独立数据集。"
+   },
+   {
+    "title": "OR-Library: Set covering",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html",
+    "evidence": "scp4–scpe 与 scpnre–scpnrh 共 70 个文件出自 Beasley 1987、1990 两篇论文。"
+   },
+   {
+    "title": "Filling the gap in weighted set covering problem test instances (2025)",
+    "url": "https://doi.org/10.12928/ijio.v6i1.10836",
+    "evidence": "将“Beasley’s 65 WSCP”与取自 Beasley’s OR-Library 的 65 个实例等同使用。"
+   },
+   {
+    "title": "The Dual-Path Fixing Strategy and Its Application to the Set-Covering Problem (SEA 2026)",
+    "url": "https://doi.org/10.4230/lipics.sea.2026.28",
+    "evidence": "称“Beasley instances”的 scp4x–scpd 取自 OR-Library 集合覆盖页。"
+   },
+   {
+    "title": "Optimization methods to solve the set covering problems (2023)",
+    "url": "https://doi.org/10.55905/revconv.16n.9-237",
+    "evidence": "称“Beasley library”有 80 个实例，所指即 OR-Library 集合覆盖文件。"
+   }
+  ],
+  "notes": "条目仅写“Beasley”，未找到独立于 OR-Library 的 Beasley 集合覆盖数据集，判定为别名。严格说文献多指其中 65 个非单位代价实例（scp4–6、scpa–d、scpnre–h），是 27_scp_orlib 的子集，可按其 family 字段筛出。"
+ },
+ {
+  "category": "7.集合问题（Set Problems）",
+  "problem": "集合打包（Set Packing）",
+  "id": "28_spp_orlib",
+  "name": "OR-Library",
+  "status": "downloaded",
+  "scope": "OR-Library Set partitioning（集合划分）类全部 60 个实例：sppnw 43、sppaa 6、sppus 4、sppkl 2、van Krieken 等 2004 年实例 5 个",
+  "reported_count": "60 个数据文件",
+  "reported_scale": "未知",
+  "measured_note": "实测 60 个，列数 197–1053137，行数 17–825。",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/sppinfo.html",
+  "download_urls": [
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/spp*.{txt,gz}（55 个）",
+   "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/{bills_snowflake,delta,exotic_fives,heart,meteor}.txt"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "OR-Library: Set partitioning",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/sppinfo.html",
+    "evidence": "类别为集合划分，共 60 个文件：55 个用于 Chu & Beasley 1998，5 个来自 van Krieken 等 2004。"
+   },
+   {
+    "title": "OR-Library 首页",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+    "evidence": "自维护类别中有 Set covering 与 Set partitioning，无 Set packing。"
+   }
+  ],
+  "notes": "注意：该类别是集合划分（set partitioning），OR-Library 没有专门的集合打包（set packing）类别。11 个文件以官方 .gz 下载存于 raw/，在 instances/ 中解压为 .txt；MPS 转换脚本 levine.txt 仅存于 raw/。OR-Library 数据采用 MIT 许可，说明页与 legal.html 存于 raw/。"
+ },
+ {
+  "category": "7.集合问题（Set Problems）",
+  "problem": "最大覆盖（Max Coverage）",
+  "id": "29_mc_orlib",
+  "name": "OR-Library",
+  "status": "not_found",
+  "scope": "无（OR-Library 自维护数据中没有最大覆盖类别）",
+  "reported_count": "未知",
+  "reported_scale": "未知",
+  "measured_note": "",
+  "page_url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+  "download_urls": [],
+  "source_type": "未知",
+  "references": [
+   {
+    "title": "OR-Library 首页",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+    "evidence": "Beasley 自维护类别中无 max coverage；仅在他人维护的外链中有一条“Maximum cover”，指向 Lorena 的个人页面。"
+   },
+   {
+    "title": "Gene-Similarity Normalization in a Genetic Algorithm for the Maximum k-Coverage Problem (Mathematics 2020)",
+    "url": "https://doi.org/10.3390/math8040513",
+    "evidence": "将 OR-Library 的 65 个集合覆盖实例当作最大 k 覆盖实例，并称 Lin & Guan 2018 也这样做。"
+   },
+   {
+    "title": "A Comparison of Binary and Integer Encodings in Genetic Algorithms for the Maximum k-Coverage Problem (Biomimetics 2025)",
+    "url": "https://doi.org/10.3390/biomimetics10050274",
+    "evidence": "同样使用 OR-Library 的 65 个集合覆盖实例，权重取 1，按紧度比设定 k。"
+   },
+   {
+    "title": "Effective Variable Depth Local Search for the Budgeted Maximum Coverage Problem",
+    "url": "https://arxiv.org/abs/2202.03093",
+    "evidence": "带预算最大覆盖的 30 个公开基准为 Li 等 2021 年随机生成，并非 OR-Library。"
+   }
+  ],
+  "notes": "检查了 OR-Library 首页及文件目录，未发现最大覆盖数据。外链 http://www.lac.inpe.br/~lorena/instancias.html 属第三方且本机连接超时，未替代收录。部分最大 k 覆盖文献直接复用 OR-Library 的 65 个集合覆盖实例（见 27_scp_orlib），由作者自行设定 k；但本次直接读到的证据有限，不足以断定这是普遍做法。"
+ },
+ {
+  "category": "8.通用数学规划（MIP / MINLP）",
+  "problem": "混合整数线性规划（MILP）",
+  "id": "30_milp_miplib2017",
+  "name": "MIPLIB 2017",
+  "status": "downloaded",
+  "scope": "MIPLIB 2017 官方完整 Collection 集（1065 个实例，含 Benchmark 集 v2 的 240 个）",
+  "reported_count": "Benchmark 集 240 个；完整 Collection 集 1065 个",
+  "reported_scale": "官网表格：Benchmark 集变量 30–1429098、约束 4–2897380；Collection 集变量 3–38868107、约束 1–19912111",
+  "measured_note": "规模取自官网 Collection 表格（预处理前的原始模型）；整数变量数 = Binaries + Integers。",
+  "page_url": "https://miplib.zib.de/",
+  "download_urls": [
+   "https://miplib.zib.de/downloads/collection.zip",
+   "https://miplib.zib.de/downloads/collection-v1.test",
+   "https://miplib.zib.de/downloads/benchmark.zip",
+   "https://miplib.zib.de/downloads/benchmark-v2.test"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "MIPLIB 2017 – The Benchmark Set",
+    "url": "https://miplib.zib.de/tag_benchmark.html",
+    "evidence": "官方 Benchmark 集共 240 个实例，表格给出变量、约束、非零元数及标签。"
+   },
+   {
+    "title": "MIPLIB 2017 – The Collection Set",
+    "url": "https://miplib.zib.de/tag_collection.html",
+    "evidence": "完整 Collection 集共 1065 个实例。"
+   },
+   {
+    "title": "MIPLIB 2017 Download",
+    "url": "https://miplib.zib.de/download.html",
+    "evidence": "benchmark.zip（v2）317.3 MB；collection.zip 3.5 GB。"
+   },
+   {
+    "title": "MIPLIB 2017: Data-Driven Compilation of the 6th Mixed-Integer Programming Library (MPC, 2021)",
+    "url": "https://doi.org/10.1007/s12532-020-00194-3",
+    "evidence": "官网指定的 MIPLIB 2017 引用文献。"
+   }
+  ],
+  "notes": "Benchmark 集的 240 个实例取自较新的 benchmark.zip（v2），其余 825 个取自 collection.zip，两个压缩包都在 raw/，官方 Benchmark 名单见 raw/benchmark-v2.test。family 按变量类型划分：binary（官方 binary 标签，213）、pure_integer（无连续变量，139）、mixed_integer（713）。实例保持 .mps.gz 压缩格式。raw/ 另存官方实例清单与表格。"
+ },
+ {
+  "category": "8.通用数学规划（MIP / MINLP）",
+  "problem": "二次规划、混合整数二次规划（QP, MIQP）",
+  "id": "31_qp_qplib",
+  "name": "QPLIB",
+  "status": "downloaded",
+  "scope": "QPLIB 全部实例（连续与离散），仅收录 .qplib 格式",
+  "reported_count": "453（319 个离散、134 个连续）",
+  "reported_scale": "未知（统计页仅以图表展示，未给出文字范围）",
+  "measured_note": "按官方 instancedata.csv：变量数 17–1009306，约束数 0–1001000；凸 63 个、非凸 390 个。",
+  "page_url": "https://qplib.zib.de/",
+  "download_urls": [
+   "https://qplib.zib.de/qplib.zip （仅通过分段请求提取其中 qplib/html/qplib/*.qplib）",
+   "https://qplib.zib.de/instancedata.csv"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "QPLIB: A Library of Quadratic Programming Instances",
+    "url": "https://qplib.zib.de/",
+    "evidence": "从 8164 个提交实例中选出 319 个离散和 134 个连续实例；论文见 Mathematical Programming Computation 2018；CC-BY 4.0。"
+   },
+   {
+    "title": "QPLIB Statistics",
+    "url": "https://qplib.zib.de/statistics.html",
+    "evidence": "连续实例 134 个（凸 32），离散实例 319 个（凸 31）。"
+   },
+   {
+    "title": "QPLIB Documentation",
+    "url": "https://qplib.zib.de/doc.html",
+    "evidence": "定义变量数、约束数、二值/一般整数变量数、二次约束数、非零元数及三字母问题类型。"
+   }
+  ],
+  "notes": "规模取自官方 instancedata.csv，变量数和约束数已逐一与 .qplib 文件头核对一致；整数变量数为二值与一般整数变量之和。family 按变量类型（连续/离散）和是否含二次约束划分。官方完整压缩包含 4 种格式（约 779 MB），因带宽受限只提取了 .qplib 文件并校验 CRC；raw/qplib/ 保存这些提取出的文件。相同文件也可从 https://qplib.zib.de/qplib/<名称>.qplib 单独获取。alias 采用 qplib:<小写名称>，用于与 MINLPLib、MIQP 条目去重。"
+ },
+ {
+  "category": "8.通用数学规划（MIP / MINLP）",
+  "problem": "二次规划、混合整数二次规划（QP, MIQP）",
+  "id": "31_qp_miqp",
+  "name": "MIQP 实例",
+  "status": "downloaded",
+  "scope": "原名称未指明具体数据集；此处自行解释为 Hans Mittelmann 发布的 MIQPlib（扩展 MPS 格式）全部 25 个实例",
+  "reported_count": "未知（来源未声明总数，目录中实有 25 个实例文件）",
+  "reported_scale": "未知",
+  "measured_note": "变量数 50–10957，约束数 0–5000，整数变量数 28–10000；纯整数 10 个，混合整数 15 个。",
+  "page_url": "https://plato.asu.edu/sub/testcases.html",
+  "download_urls": [
+   "https://plato.asu.edu/ftp/miqp/ （目录下 25 个 *.mps.gz 及 00README）"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "Decision Tree for Optimization Software: Testcases",
+    "url": "https://plato.asu.edu/sub/testcases.html",
+    "evidence": "“Testcases for MIQP and MIQCP”下仅列 QPLIB 与 MIQPlib（MPS/AMPL）；Maros-Mészáros 列在凸 QP 测试题下。"
+   },
+   {
+    "title": "MIQPlib 00README",
+    "url": "https://plato.asu.edu/ftp/miqp/00README",
+    "evidence": "Mittelmann 等由部分连续测试问题生成的 MIQP 问题，扩展 MPS 格式，2006 年 7 月。"
+   },
+   {
+    "title": "Benchmarks for Optimization Software",
+    "url": "https://plato.asu.edu/bench.html",
+    "evidence": "当前离散二次规划基准均取自 QPLIB；旧地址 /ftp/miqp.html 返回 404。"
+   },
+   {
+    "title": "MINLPLib Documentation",
+    "url": "https://www.minlplib.org/doc.html",
+    "evidence": "probtype 将离散二次问题细分为 MIQP、MBQP、BQP、IQP 等；数据表中 MIQP 仅 5 个、MBQP 47 个。"
+   },
+   {
+    "title": "MIQP-TestSet (Zenodo)",
+    "url": "https://zenodo.org/records/7867206",
+    "evidence": "单篇论文配套的非凸测试集，含连续 BoxQP 及二值/整数二次规划，自定义格式。"
+   }
+  ],
+  "notes": "该选择为本条目的解释。未采用 MINLPLib 子集（与 32_nlp_minlplib 重复）和 Mittelmann 现行基准（取自 QPLIB）。规模由 MPS 文件解析：约束数不含目标行，整数变量数含二值变量，二次项数为 QUADOBJ 段条目数；已用官方 AMPL 版本抽查 5 个实例，结果一致。icvxqp1、ivalues、iair04、imisc07 与 QPLIB_9030、9048、3380、2702 的规模和抽样二次系数一致，已标 alias；iqiu 与 QPLIB_3060 规模相同但部分二次系数不一致；为稳妥起见，划分时也与其放在同一侧。isqp、isqp0、isqp1 仅整数变量选取或界不同，设为同一 group。"
+ },
+ {
+  "category": "8.通用数学规划（MIP / MINLP）",
+  "problem": "非线性、混合整数非线性规划（NLP, MINLP）",
+  "id": "32_nlp_minlplib",
+  "name": "MINLPLIB",
+  "status": "downloaded",
+  "scope": "MINLPLib 当前全部实例（2026-12-22 版本，含连续与混合整数问题），仅收录 GAMS (.gms) 格式",
+  "reported_count": "未知（官网未以文字给出总数，统计图显示约 1600 余个）",
+  "reported_scale": "未知（统计页仅以图表展示）",
+  "measured_note": "instancedata.csv 共 1633 个实例（离散 1058、连续 575）；变量数 1–900023，约束数 0–1016476。",
+  "page_url": "https://www.minlplib.org/",
+  "download_urls": [
+   "https://www.minlplib.org/minlplib_gms.zip",
+   "https://www.minlplib.org/instancedata.csv"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "MINLPLib",
+    "url": "https://www.minlplib.org/",
+    "evidence": "收录 MINLP 与连续 NLP 实例（含原 GLOBALLib）；GAMS 标量格式是所有实例的主格式；CC-BY 4.0；2026-12-22 更新。"
+   },
+   {
+    "title": "MINLPLib Download",
+    "url": "https://www.minlplib.org/download.html",
+    "evidence": "提供多种格式的整包下载及实例属性表 instancedata.csv。"
+   },
+   {
+    "title": "MINLPLib Documentation",
+    "url": "https://www.minlplib.org/doc.html",
+    "evidence": "定义问题类型 probtype、变量数、约束数、非零元数等字段；部分格式并非覆盖全部实例。"
+   }
+  ],
+  "notes": "选 .gms 因其为官方主格式且覆盖全部实例（.nl 仅覆盖 1609 个），但需 GAMS 或相应读取工具。规模取自 instancedata.csv；GAMS 文件头计数通常多 1 个目标变量和 1 个目标方程，官方统计在可消去时不计。整数变量数为二值与一般整数变量之和。family 按是否含离散变量及是否为一般非线性划分。未收录已移除实例和解文件。84 个实例的来源字段注明对应 QPLIB 编号且规模一致，标 alias qplib:<编号>；lakes、steenbrf 源自 CUTE 且固定规模一致，标 alias cutest:<名称>；其余与 CUTEst 同名的实例，以及 3 个注明来自 Biq Mac 的实例，划分时也与对应实例放在同一侧。"
+ },
+ {
+  "category": "8.通用数学规划（MIP / MINLP）",
+  "problem": "非线性、混合整数非线性规划（NLP, MINLP）",
+  "id": "32_nlp_cutest",
+  "name": "CUTEst",
+  "status": "downloaded",
+  "scope": "CUTEst 官方 SIF 测试问题集（ralna/SIF，v2026.12.1）全部问题，每个 SIF 文件计为一个实例",
+  "reported_count": "未知（官方 README 未给出总数）",
+  "reported_scale": "未知（官方仅在 CLASSF.DB 中逐题给出分类，部分题目规模可由用户选择）",
+  "measured_note": "共 1567 个 SIF 问题。979 个变量数固定的问题：变量数 1–192627，约束数 0–570781；另 588 个变量数可变，未填规模。",
+  "page_url": "https://github.com/ralna/SIF",
+  "download_urls": [
+   "https://github.com/ralna/SIF/releases/download/v2026.12.1/sifcollection-2026.12.1.tar.gz"
+  ],
+  "source_type": "官方",
+  "references": [
+   {
+    "title": "ralna/SIF README",
+    "url": "https://github.com/ralna/SIF",
+    "evidence": "CUTEst 官方 SIF 测试集，每个问题一个 .SIF 文件；子目录只是指向常用子集的符号链接。"
+   },
+   {
+    "title": "The CUTEr/st Test Problem Set (mastsif.html)",
+    "url": "https://github.com/ralna/SIF/blob/master/mastsif.html",
+    "evidence": "通过 ralna/SIF 获取；原 Bitbucket 仓库 optrove/sif 已冻结。"
+   },
+   {
+    "title": "The CUTE(st) classification scheme",
+    "url": "https://ralna.github.io/SIFDecode/html/classification/",
+    "evidence": "分类串 XXXr-XX-n-m：前两位为目标与约束类型，n、m 为变量数和约束数，V 表示可由用户选择。"
+   },
+   {
+    "title": "SIFDecode classall",
+    "url": "https://github.com/ralna/SIFDecode/blob/master/man/man1/classall.1",
+    "evidence": "CLASSF.DB 是存放全部 SIF 文件分类结果的数据库。"
+   }
+  ],
+  "notes": "已排除 README、LICENSE、CLASSF.DB、网页及子目录中的符号链接和清单。规模取自 CLASSF.DB；BATCH 的文件内分类（2026 年更新）为 46 个变量，与 CLASSF.DB 的 48 不一致，采用文件内值。变量数为 V 的 588 个问题规模留空；变量数固定而约束数为 V 的 18 个只填变量数。约束数不含界约束和固定变量。family 按分类串前两位划分。SIF 需用 SIFDecode 解码后使用。LAKES、STEENBRF 与 MINLPLib 中同名实例规模一致，标 alias cutest:<名称>。"
+ }
+]

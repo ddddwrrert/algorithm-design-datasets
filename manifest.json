@@ -3531,6 +3531,1880 @@
      "sha256": "01e41a29d14871b45b36cede087ad4d2f5e07919de2ea3c3568c8ebf074b31c7"
     }
    ]
+  },
+  {
+   "id": "bench__index",
+   "dataset": "benchmark_datasets",
+   "files": 25,
+   "bytes": 22703130,
+   "parts": [
+    {
+     "name": "bench__index.tar.zst",
+     "size": 4466362,
+     "sha256": "852d3244b6891b1fdf051d7fc000ddd22a161101ab6d3ec3119dbd4fbcc4a2e5"
+    }
+   ]
+  },
+  {
+   "id": "bench__01_tsp_dimacs",
+   "dataset": "benchmark_datasets/01_tsp_dimacs",
+   "files": 187,
+   "bytes": 1534041566,
+   "parts": [
+    {
+     "name": "bench__01_tsp_dimacs.tar.zst.001",
+     "size": 134217728,
+     "sha256": "1f5dd3e37962b29d6a961517fb1d02ce8d0a8ce8cb9ada41df165fe872da3208"
+    },
+    {
+     "name": "bench__01_tsp_dimacs.tar.zst.002",
+     "size": 134217728,
+     "sha256": "7585663f4b264d5c380d7babbf6cf684e3babbbfbbdc919b5251961d3ef35a39"
+    },
+    {
+     "name": "bench__01_tsp_dimacs.tar.zst.003",
+     "size": 79546061,
+     "sha256": "a47930ff1644e005ed3a95ae7d6e9361aef205732d80e87c9f3391d154081cf5"
+    }
+   ],
+   "copies": 90
+  },
+  {
+   "id": "bench__01_tsp_national",
+   "dataset": "benchmark_datasets/01_tsp_national",
+   "files": 85,
+   "bytes": 25658038,
+   "parts": [
+    {
+     "name": "bench__01_tsp_national.tar.zst",
+     "size": 1861778,
+     "sha256": "3312dfcd7263be5c751f41e8e026fa006ec6b87a7e4482043f4fdbc907aa511a"
+    }
+   ],
+   "copies": 54
+  },
+  {
+   "id": "bench__01_tsp_tsplib",
+   "dataset": "benchmark_datasets/01_tsp_tsplib",
+   "files": 227,
+   "bytes": 21076873,
+   "parts": [
+    {
+     "name": "bench__01_tsp_tsplib.tar.zst",
+     "size": 3855955,
+     "sha256": "56b68e15ac7d2d0b94f3b68d4478a4d1f18e6321c61519d5cd4934dcaccdf404"
+    }
+   ],
+   "copies": 111
+  },
+  {
+   "id": "bench__01_tsp_vlsi",
+   "dataset": "benchmark_datasets/01_tsp_vlsi",
+   "files": 209,
+   "bytes": 92190157,
+   "parts": [
+    {
+     "name": "bench__01_tsp_vlsi.tar.zst",
+     "size": 23481259,
+     "sha256": "469750e5850ac7de6e6c75d995d40b46f57de1f9524c7a7c68e2ebe7d678a85f"
+    }
+   ],
+   "copies": 102
+  },
+  {
+   "id": "bench__02_cvrp_cvrplib",
+   "dataset": "benchmark_datasets/02_cvrp_cvrplib",
+   "files": 20771,
+   "bytes": 117806120,
+   "parts": [
+    {
+     "name": "bench__02_cvrp_cvrplib.tar.zst",
+     "size": 27182607,
+     "sha256": "c822d1bc32d07f77548735d3da06d50ccccf67beeb3863c1c0e7c1e3339a2f28"
+    }
+   ],
+   "copies": 10376
+  },
+  {
+   "id": "bench__02_cvrp_vrplib",
+   "dataset": "benchmark_datasets/02_cvrp_vrplib",
+   "files": 209,
+   "bytes": 1414333,
+   "parts": [
+    {
+     "name": "bench__02_cvrp_vrplib.tar.zst",
+     "size": 248507,
+     "sha256": "2ab05507a77db6aefc4c81cf02bb960e13fd9259f091ee213dbc9c27ed6f1582"
+    }
+   ],
+   "copies": 101
+  },
+  {
+   "id": "bench__03_vrptw_homberger",
+   "dataset": "benchmark_datasets/03_vrptw_homberger",
+   "files": 605,
+   "bytes": 25556321,
+   "parts": [
+    {
+     "name": "bench__03_vrptw_homberger.tar.zst",
+     "size": 1746193,
+     "sha256": "da92c18e2b9d640c6db7edeee209f2351731f844e3a33b774d4cda6c3ca75d3d"
+    }
+   ],
+   "copies": 300
+  },
+  {
+   "id": "bench__03_vrptw_solomon",
+   "dataset": "benchmark_datasets/03_vrptw_solomon",
+   "files": 117,
+   "bytes": 869005,
+   "parts": [
+    {
+     "name": "bench__03_vrptw_solomon.tar.zst",
+     "size": 50320,
+     "sha256": "5d65dd2c1da636d09d0af0727f97a0033781869bf7131c90f4727dda89fce02c"
+    }
+   ],
+   "copies": 56
+  },
+  {
+   "id": "bench__04_darp_cordeau",
+   "dataset": "benchmark_datasets/04_darp_cordeau",
+   "files": 208,
+   "bytes": 928850,
+   "parts": [
+    {
+     "name": "bench__04_darp_cordeau.tar.zst",
+     "size": 78909,
+     "sha256": "c3643d763f87eab2edfa0d0ab2958a409c64551cf235d61f02e5c9fc5f90977d"
+    }
+   ],
+   "copies": 136
+  },
+  {
+   "id": "bench__04_pdptw_lilim",
+   "dataset": "benchmark_datasets/04_pdptw_lilim",
+   "files": 1068,
+   "bytes": 18582437,
+   "parts": [
+    {
+     "name": "bench__04_pdptw_lilim.tar.zst",
+     "size": 1693115,
+     "sha256": "2dad432bb3b7a7c0125b650cf7705e5c88a813d66cda90d5a8cbcac10c506817"
+    }
+   ],
+   "copies": 708
+  },
+  {
+   "id": "bench__05_jsp_jsplib",
+   "dataset": "benchmark_datasets/05_jsp_jsplib",
+   "files": 329,
+   "bytes": 1167424,
+   "parts": [
+    {
+     "name": "bench__05_jsp_jsplib.tar.zst",
+     "size": 352994,
+     "sha256": "f790f04bd9631b7cfd9ca1e353ab9fcb1c269ca334e131e65ca19fe147516243"
+    }
+   ],
+   "copies": 162
+  },
+  {
+   "id": "bench__05_jsp_orlib",
+   "dataset": "benchmark_datasets/05_jsp_orlib",
+   "files": 169,
+   "bytes": 352399,
+   "parts": [
+    {
+     "name": "bench__05_jsp_orlib.tar.zst",
+     "size": 43059,
+     "sha256": "fb0039897e6852714d02946961f7765553fa217cadbb0b91836b87d64cdecc6b"
+    }
+   ],
+   "copies": 82
+  },
+  {
+   "id": "bench__05_jsp_taillard",
+   "dataset": "benchmark_datasets/05_jsp_taillard",
+   "files": 173,
+   "bytes": 1224788,
+   "parts": [
+    {
+     "name": "bench__05_jsp_taillard.tar.zst",
+     "size": 165035,
+     "sha256": "12a55fa06f78dc7ba3368c98505abf620d1a84a9ea05b3f91aa1ed21ee5c3d93"
+    }
+   ],
+   "copies": 80
+  },
+  {
+   "id": "bench__06_fsp_demirkol",
+   "dataset": "benchmark_datasets/06_fsp_demirkol",
+   "files": 412,
+   "bytes": 2393566,
+   "parts": [
+    {
+     "name": "bench__06_fsp_demirkol.tar.zst",
+     "size": 298939,
+     "sha256": "5f894708da2799c55d419f76eeb839ff2042ddf4a41f6ad5496d0a16e6dba358"
+    }
+   ],
+   "copies": 200
+  },
+  {
+   "id": "bench__06_fsp_taillard",
+   "dataset": "benchmark_datasets/06_fsp_taillard",
+   "files": 257,
+   "bytes": 2102476,
+   "parts": [
+    {
+     "name": "bench__06_fsp_taillard.tar.zst",
+     "size": 245790,
+     "sha256": "4d25babf95b055f5c31d4d7ffe45b477547ce9e1278d5fe03b42710449384b91"
+    }
+   ],
+   "copies": 120
+  },
+  {
+   "id": "bench__07_fjsp_barnes",
+   "dataset": "benchmark_datasets/07_fjsp_barnes",
+   "files": 47,
+   "bytes": 403508,
+   "parts": [
+    {
+     "name": "bench__07_fjsp_barnes.tar.zst",
+     "size": 259830,
+     "sha256": "c81611dd8520a094405cc5f4d2447e36c7fea66337badc901d890dd04d109fc8"
+    }
+   ],
+   "copies": 21
+  },
+  {
+   "id": "bench__07_fjsp_brandimarte",
+   "dataset": "benchmark_datasets/07_fjsp_brandimarte",
+   "files": 52,
+   "bytes": 200503,
+   "parts": [
+    {
+     "name": "bench__07_fjsp_brandimarte.tar.zst",
+     "size": 24484,
+     "sha256": "2380db1d187d12475d89b393b4b1ff024070ebab5abcb47f0f08c3eb5f310213"
+    }
+   ],
+   "copies": 30
+  },
+  {
+   "id": "bench__07_fjsp_hurink",
+   "dataset": "benchmark_datasets/07_fjsp_hurink",
+   "files": 401,
+   "bytes": 1691186,
+   "parts": [
+    {
+     "name": "bench__07_fjsp_hurink.tar.zst",
+     "size": 393842,
+     "sha256": "738cbc9bd7d54ad2553bb567e7b0d48a32c9906db576fcf9e004e52e0c553999"
+    }
+   ],
+   "copies": 198
+  },
+  {
+   "id": "bench__08_rcpsp_mmlib",
+   "dataset": "benchmark_datasets/08_rcpsp_mmlib",
+   "files": 8646,
+   "bytes": 114550876,
+   "parts": [
+    {
+     "name": "bench__08_rcpsp_mmlib.tar.zst",
+     "size": 28038653,
+     "sha256": "e580eee7379b57a07221c91b5be4f415812125c528f80b86016269ebfaf9b252"
+    }
+   ],
+   "copies": 4320
+  },
+  {
+   "id": "bench__08_rcpsp_psplib",
+   "dataset": "benchmark_datasets/08_rcpsp_psplib",
+   "files": 4088,
+   "bytes": 34761670,
+   "parts": [
+    {
+     "name": "bench__08_rcpsp_psplib.tar.zst",
+     "size": 4640510,
+     "sha256": "94c49f4d69700c76adbfad41608dba43f4d66c1b717059b290c207735ceb4fe1"
+    }
+   ],
+   "copies": 2040
+  },
+  {
+   "id": "bench__08_rcpsp_rg300",
+   "dataset": "benchmark_datasets/08_rcpsp_rg300",
+   "files": 969,
+   "bytes": 54336089,
+   "parts": [
+    {
+     "name": "bench__08_rcpsp_rg300.tar.zst",
+     "size": 6946826,
+     "sha256": "f833b7bad3486c944ff5487b7ca9485bed42dce85ca06afd04ef258f1768765d"
+    }
+   ],
+   "copies": 480
+  },
+  {
+   "id": "bench__09_roster_inrc2",
+   "dataset": "benchmark_datasets/09_roster_inrc2",
+   "files": 2015,
+   "bytes": 28622107,
+   "parts": [
+    {
+     "name": "bench__09_roster_inrc2.tar.zst",
+     "size": 2704096,
+     "sha256": "c67da5fc35f7b552f0a255f08ff6b6c7ca3602d2d7eb42e27f085f3be20f1ad6"
+    }
+   ],
+   "copies": 1014
+  },
+  {
+   "id": "bench__09_roster_itc2007",
+   "dataset": "benchmark_datasets/09_roster_itc2007",
+   "files": 185,
+   "bytes": 55017508,
+   "parts": [
+    {
+     "name": "bench__09_roster_itc2007.tar.zst",
+     "size": 1177174,
+     "sha256": "7d8e7aefca6ad4f9aa41f869633a35cf0f548e1749f065bce54b08eb8c244363"
+    }
+   ],
+   "copies": 114
+  },
+  {
+   "id": "bench__09_roster_xhstt",
+   "dataset": "benchmark_datasets/09_roster_xhstt",
+   "files": 105,
+   "bytes": 53686526,
+   "parts": [
+    {
+     "name": "bench__09_roster_xhstt.tar.zst",
+     "size": 3053416,
+     "sha256": "edf8db01eaa6028120ce55a7595f3215d8146a067608517135c5762915c49219"
+    }
+   ],
+   "copies": 49
+  },
+  {
+   "id": "bench__10_bpp_bpplib",
+   "dataset": "benchmark_datasets/10_bpp_bpplib",
+   "files": 3210,
+   "bytes": 4113977,
+   "parts": [
+    {
+     "name": "bench__10_bpp_bpplib.tar.zst",
+     "size": 791483,
+     "sha256": "147450397ea9c365c7232aff12189ba1a3a9bcd7cf32e8442422a2461fb4a8dc"
+    }
+   ],
+   "copies": 1598
+  },
+  {
+   "id": "bench__11_pack_bpplib2d3d",
+   "dataset": "benchmark_datasets/11_pack_bpplib2d3d",
+   "files": 6256,
+   "bytes": 20103869,
+   "parts": [
+    {
+     "name": "bench__11_pack_bpplib2d3d.tar.zst",
+     "size": 4562479,
+     "sha256": "db543a5d64136e895b24d4212cec95a4321dc3d54f03bbe970f47080078965ca"
+    }
+   ],
+   "copies": 3086
+  },
+  {
+   "id": "bench__11_pack_orlib",
+   "dataset": "benchmark_datasets/11_pack_orlib",
+   "files": 3844,
+   "bytes": 4605297,
+   "parts": [
+    {
+     "name": "bench__11_pack_orlib.tar.zst",
+     "size": 783836,
+     "sha256": "8fcd338ff983c3ada947e1f149184aafda53486aa6f40ee9d1bc636dce3c4b32"
+    }
+   ],
+   "copies": 1924
+  },
+  {
+   "id": "bench__12_cut_csplib",
+   "dataset": "benchmark_datasets/12_cut_csplib",
+   "files": 85,
+   "bytes": 99510,
+   "parts": [
+    {
+     "name": "bench__12_cut_csplib.tar.zst",
+     "size": 27159,
+     "sha256": "34167946f510b9afc36d24f76ba64150c501d87ae0fd4823c623154d1d74709e"
+    }
+   ],
+   "copies": 35
+  },
+  {
+   "id": "bench__12_cut_orlib",
+   "dataset": "benchmark_datasets/12_cut_orlib",
+   "files": 1401,
+   "bytes": 9562548,
+   "parts": [
+    {
+     "name": "bench__12_cut_orlib.tar.zst",
+     "size": 1763246,
+     "sha256": "6e116ee74e647ab6ac2efdbc6a978079e3a142c2bd278a84c1253975030cce36"
+    }
+   ],
+   "copies": 704
+  },
+  {
+   "id": "bench__13_kp_orlib",
+   "dataset": "benchmark_datasets/13_kp_orlib",
+   "files": 666,
+   "bytes": 15768997,
+   "parts": [
+    {
+     "name": "bench__13_kp_orlib.tar.zst",
+     "size": 4257324,
+     "sha256": "85c3a7729c29254318a74526d41474efe68da4ee18e6a0b13d0519786886ed95"
+    }
+   ],
+   "copies": 325
+  },
+  {
+   "id": "bench__13_kp_pisinger",
+   "dataset": "benchmark_datasets/13_kp_pisinger",
+   "files": 63923,
+   "bytes": 4021680533,
+   "parts": [
+    {
+     "name": "bench__13_kp_pisinger.tar.zst.001",
+     "size": 134217728,
+     "sha256": "ae1a49683c54b10a363d137d8fbf7568f2802e6ae16281a6a5c00ed76bf46e85"
+    },
+    {
+     "name": "bench__13_kp_pisinger.tar.zst.002",
+     "size": 134217728,
+     "sha256": "4272759f168a3e0a28fbaab9284ed1ccdfe3124f2b925fb96b1b0f2d319e472d"
+    },
+    {
+     "name": "bench__13_kp_pisinger.tar.zst.003",
+     "size": 134217728,
+     "sha256": "b486d3a2b337de21192b0e561b87491497349706509cdd7e04ba0686e867ff70"
+    },
+    {
+     "name": "bench__13_kp_pisinger.tar.zst.004",
+     "size": 134217728,
+     "sha256": "923a8a7c87d58b3a17988b26c2386262409792a41f99c54f53e747c3e0176734"
+    },
+    {
+     "name": "bench__13_kp_pisinger.tar.zst.005",
+     "size": 134217728,
+     "sha256": "acbab632b058805307ff29fb35fd247af03a6daee76fa925ef926a2b5b6a7b64"
+    },
+    {
+     "name": "bench__13_kp_pisinger.tar.zst.006",
+     "size": 134217728,
+     "sha256": "9821ac0edcf815a3ce745c8c3337c581c1a42303bbbbc2d28041a56ae17e4490"
+    },
+    {
+     "name": "bench__13_kp_pisinger.tar.zst.007",
+     "size": 134217728,
+     "sha256": "3bac196b2d91292ec38c5d5cb1bde9f2e72ac158318339b0bb911a84fccc7114"
+    },
+    {
+     "name": "bench__13_kp_pisinger.tar.zst.008",
+     "size": 45797708,
+     "sha256": "161f175f2957c5e9a54267b6e9ad39ad20e360af60ee8b6587e431667acd1bd0"
+    }
+   ],
+   "copies": 31800
+  },
+  {
+   "id": "bench__13_kp_sac94",
+   "dataset": "benchmark_datasets/13_kp_sac94",
+   "files": 118,
+   "bytes": 267478,
+   "parts": [
+    {
+     "name": "bench__13_kp_sac94.tar.zst",
+     "size": 41709,
+     "sha256": "a6d3db8f3dea3f1c8ab98a8f7656612c6ecc57fbb9c09aa3cb23e9817bc0e98f"
+    }
+   ],
+   "copies": 55
+  },
+  {
+   "id": "bench__14_nest_esicup",
+   "dataset": "benchmark_datasets/14_nest_esicup",
+   "files": 4297,
+   "bytes": 89237961,
+   "parts": [
+    {
+     "name": "bench__14_nest_esicup.tar.zst",
+     "size": 6469896,
+     "sha256": "bb14d8832e55a0fbb8f16c7e63bf4bef5a4bb2e385c07cf6ccd268c926cddd1a"
+    }
+   ],
+   "copies": 2126
+  },
+  {
+   "id": "bench__15_fl_beasley",
+   "dataset": "benchmark_datasets/15_fl_beasley",
+   "files": 1,
+   "bytes": 2165,
+   "parts": [
+    {
+     "name": "bench__15_fl_beasley.tar.zst",
+     "size": 1296,
+     "sha256": "824750cc19b28ffd00adb5b7677a4258a2615c2000a28b9ebd5b33f3e775e9f7"
+    }
+   ]
+  },
+  {
+   "id": "bench__15_fl_orlib",
+   "dataset": "benchmark_datasets/15_fl_orlib",
+   "files": 143,
+   "bytes": 34845897,
+   "parts": [
+    {
+     "name": "bench__15_fl_orlib.tar.zst",
+     "size": 3905629,
+     "sha256": "4ed3ab5ce2a29f8e78748683c35d2043a77df48c2dee7bb41223196971ce22ab"
+    }
+   ],
+   "copies": 86
+  },
+  {
+   "id": "bench__16_pmed_orlib",
+   "dataset": "benchmark_datasets/16_pmed_orlib",
+   "files": 125,
+   "bytes": 8188961,
+   "parts": [
+    {
+     "name": "bench__16_pmed_orlib.tar.zst",
+     "size": 854661,
+     "sha256": "092acc435268f2958006520d8fa733f59f88e31bc490dfd9953a5f3d3413b659"
+    }
+   ],
+   "copies": 80
+  },
+  {
+   "id": "bench__17_hub_ap",
+   "dataset": "benchmark_datasets/17_hub_ap",
+   "files": 5,
+   "bytes": 572454,
+   "parts": [
+    {
+     "name": "bench__17_hub_ap.tar.zst",
+     "size": 247042,
+     "sha256": "77439d690d45773ea0b176a5059ec15a68dc564be7a51f5b1233e8a48d3b34b3"
+    }
+   ]
+  },
+  {
+   "id": "bench__17_hub_cab",
+   "dataset": "benchmark_datasets/17_hub_cab",
+   "files": 4,
+   "bytes": 37758,
+   "parts": [
+    {
+     "name": "bench__17_hub_cab.tar.zst",
+     "size": 7094,
+     "sha256": "91e88153cae2d2b2ed6e0b55717f4c074f354d32d51154050299e9ba51001286"
+    }
+   ],
+   "copies": 1
+  },
+  {
+   "id": "bench__17_hub_orlib",
+   "dataset": "benchmark_datasets/17_hub_orlib",
+   "files": 12,
+   "bytes": 1853298,
+   "parts": [
+    {
+     "name": "bench__17_hub_orlib.tar.zst",
+     "size": 94839,
+     "sha256": "83a1a8a2abbfd0b78e9a7f26fc0fe5330231d5e6d6ddabf9a64243b66f4421bf"
+    }
+   ],
+   "copies": 3
+  },
+  {
+   "id": "bench__18_mclp_orlib",
+   "dataset": "benchmark_datasets/18_mclp_orlib",
+   "files": 1,
+   "bytes": 1443,
+   "parts": [
+    {
+     "name": "bench__18_mclp_orlib.tar.zst",
+     "size": 995,
+     "sha256": "8232625c338ff8b52fac5edd9605e72c9d7320b5a6707d60eb7743901a1c7bac"
+    }
+   ]
+  },
+  {
+   "id": "bench__19_lap_orlib",
+   "dataset": "benchmark_datasets/19_lap_orlib",
+   "files": 43,
+   "bytes": 35173765,
+   "parts": [
+    {
+     "name": "bench__19_lap_orlib.tar.zst",
+     "size": 3970788,
+     "sha256": "23d31ed9065247a88d88294f84e60d1c1a6752feb67a775d2af1d6a2e8bde000"
+    }
+   ],
+   "copies": 24
+  },
+  {
+   "id": "bench__20_qap_qaplib",
+   "dataset": "benchmark_datasets/20_qap_qaplib",
+   "files": 279,
+   "bytes": 6472178,
+   "parts": [
+    {
+     "name": "bench__20_qap_qaplib.tar.zst",
+     "size": 871920,
+     "sha256": "733f314e7dadd8afc52a3110b53badd2d10acd69459d3fd729208f7edfb9e25d"
+    }
+   ],
+   "copies": 136
+  },
+  {
+   "id": "bench__21_gap_orlib",
+   "dataset": "benchmark_datasets/21_gap_orlib",
+   "files": 190,
+   "bytes": 1105926,
+   "parts": [
+    {
+     "name": "bench__21_gap_orlib.tar.zst",
+     "size": 139989,
+     "sha256": "ae7da2fd55595cbde31d238e5acd640fe3f0220ea23065ae15f17c6ce0d04256"
+    }
+   ],
+   "copies": 84
+  },
+  {
+   "id": "bench__22_mis_bhoslib",
+   "dataset": "benchmark_datasets/22_mis_bhoslib",
+   "files": 99,
+   "bytes": 102721076,
+   "parts": [
+    {
+     "name": "bench__22_mis_bhoslib.tar.zst",
+     "size": 19887248,
+     "sha256": "ea881e616edd9785a784e8e361d494d02decaf0e244693ab4e0b3c8677017f79"
+    }
+   ],
+   "copies": 41
+  },
+  {
+   "id": "bench__22_mis_dimacs",
+   "dataset": "benchmark_datasets/22_mis_dimacs",
+   "files": 275,
+   "bytes": 549473308,
+   "parts": [
+    {
+     "name": "bench__22_mis_dimacs.tar.zst",
+     "size": 32254391,
+     "sha256": "a03c3912b0827b6d0b1b59c55f596fa1837a2eb4603bd2cb6b35733b7c8a7f74"
+    }
+   ],
+   "copies": 103
+  },
+  {
+   "id": "bench__22_mis_frontierco",
+   "dataset": "benchmark_datasets/22_mis_frontierco",
+   "files": 225,
+   "bytes": 426763263,
+   "parts": [
+    {
+     "name": "bench__22_mis_frontierco.tar.zst",
+     "size": 21566843,
+     "sha256": "3410ca368e51bdd6460918369982ff62fb1572f9941fdc162ee21256396f1eaf"
+    }
+   ],
+   "copies": 146
+  },
+  {
+   "id": "bench__23_cut_bigmaq",
+   "dataset": "benchmark_datasets/23_cut_bigmaq",
+   "files": 696,
+   "bytes": 47279294,
+   "parts": [
+    {
+     "name": "bench__23_cut_bigmaq.tar.zst",
+     "size": 12748719,
+     "sha256": "66fbb7cdaef4676f09049d5745343b3f9ca85f3dc43bde18ab5af74e2ffbd33c"
+    }
+   ],
+   "copies": 343
+  },
+  {
+   "id": "bench__23_cut_gset",
+   "dataset": "benchmark_datasets/23_cut_gset",
+   "files": 236,
+   "bytes": 35909067,
+   "parts": [
+    {
+     "name": "bench__23_cut_gset.tar.zst",
+     "size": 3317662,
+     "sha256": "67bc30913eac6ba13dab8cbb6e390317fad7e72a6ba0b45e56b922d56d0f3cff"
+    }
+   ],
+   "copies": 142
+  },
+  {
+   "id": "bench__23_cut_mqlib-01",
+   "dataset": "benchmark_datasets/23_cut_mqlib",
+   "files": 2471,
+   "bytes": 9158289502,
+   "parts": [
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.001",
+     "size": 134217728,
+     "sha256": "1af8f3ff38acb2a06d282c82cb39424ec670cd523c6123b575cda79dd3d4a160"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.002",
+     "size": 134217728,
+     "sha256": "de2c3fe9a14c6ee8d4f12752bb274a10bcd375f0753e9808b46605bfd066f53d"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.003",
+     "size": 134217728,
+     "sha256": "e9e98f9aca83419d7cc14ecd2af9a3592bd42dbca5825913a5e169c0593b5adc"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.004",
+     "size": 134217728,
+     "sha256": "cbf3b618e129645a46c7f04e516fa16c283a5b5dba01e5d2dfc1695894d78d64"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.005",
+     "size": 134217728,
+     "sha256": "01e485b209902332768a03c8d49928285e8094a2831d8ff6970597352e774fde"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.006",
+     "size": 134217728,
+     "sha256": "a44c5860184b6103f3e06f5ee3777886093ac0235b97e1b1af61780428cbf0e5"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.007",
+     "size": 134217728,
+     "sha256": "7cc960173f6f3168cc40e0166fcffc04354ce2e6121b6095267372e78b2f822f"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.008",
+     "size": 134217728,
+     "sha256": "0fa1dbaacb34f06a555f3c3a28dccf1b24dd01889c09ea9039565f72ce96dbc0"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.009",
+     "size": 134217728,
+     "sha256": "5b202fe535ea3957a9a806b752d476670383a8ed1ff0e23e7f65a35f23431941"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.010",
+     "size": 134217728,
+     "sha256": "9c1d3dcbed87a5693f5eddec84d23b3d2ad09db3df3b1c84612b25fc7c05ca04"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.011",
+     "size": 134217728,
+     "sha256": "9883619d1c53380a2b8c029d2d76b2726fcb071dbab6fd482e9b01b4d9384c44"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.012",
+     "size": 134217728,
+     "sha256": "3ebacda993f791196564cc31c947b1ea3fbeebacd8444241fe953c50fc0beef3"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.013",
+     "size": 134217728,
+     "sha256": "f1aa910cb2a8284dd34ca2390a1e28716b041eb8b6acbb510d5ca2b8dd594632"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.014",
+     "size": 134217728,
+     "sha256": "1ec48b5962cfe037772b26fe04d8a11134dc4c076c07ba4c4be7eaca62c10569"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.015",
+     "size": 134217728,
+     "sha256": "1f1f384081972a4ee863f387fe914d756b19fc435cedf6dcc29f4740db0462cb"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.016",
+     "size": 134217728,
+     "sha256": "cb8aad8c047c1634829b76563b02a9d79a90364aaea47ed7cdb06bb95d49e08a"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.017",
+     "size": 134217728,
+     "sha256": "2a3291976fff2513389b2bedee8c1fbc1d707ab84df2b2817f6e774e6ffa4f81"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.018",
+     "size": 134217728,
+     "sha256": "1267584c7cc478e8c3ca22b8573b5d6a178453ce39ba7137926cd99195dd04cf"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.019",
+     "size": 134217728,
+     "sha256": "f1524d9f800f1802655f6cdd100f1e7a867a9da5fe8536147f08fb3ab4a7ad36"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.020",
+     "size": 134217728,
+     "sha256": "cd614eb048f955a6aef9016ba6f4f9b6532c4c35cbfc5d6ec9077986171e3453"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.021",
+     "size": 134217728,
+     "sha256": "03284486d580917dc943b4e9274252bcabe5b3f320169dac0112b39a37759396"
+    },
+    {
+     "name": "bench__23_cut_mqlib-01.tar.zst.022",
+     "size": 39543518,
+     "sha256": "d4d94add82dce3554a51709c12fc0229c696b143e64eff0e9737d870cbe75f51"
+    }
+   ],
+   "copies": 1300
+  },
+  {
+   "id": "bench__23_cut_mqlib-02",
+   "dataset": "benchmark_datasets/23_cut_mqlib",
+   "files": 650,
+   "bytes": 9359060059,
+   "parts": [
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.001",
+     "size": 134217728,
+     "sha256": "02fdb96f596f93fff34b00cfbd3bc1c11b7f00a2626fc6e4d2832dd8f3323d9e"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.002",
+     "size": 134217728,
+     "sha256": "650abfebb9b2f67b8e7f562d835bf443a092955229dc190b0490845d922ed502"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.003",
+     "size": 134217728,
+     "sha256": "118b5cd67b623409b7d682efe463e2964be4b484c8c3dfae361dde1fd24e0933"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.004",
+     "size": 134217728,
+     "sha256": "28719dcd04c7e1c3d2b4602a4b2bef8c54a92ee906a9ba0962d7dd7bab9c6bc9"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.005",
+     "size": 134217728,
+     "sha256": "6d1b639a19ce3f77e1263ee0faaf35455078201199e8b9a4be114354b7f2d13e"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.006",
+     "size": 134217728,
+     "sha256": "93403eb977f38ff31c350dde2d0e077b9f2dc1037c4e3614313e5e19de3d002a"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.007",
+     "size": 134217728,
+     "sha256": "e9f830d5c71b94f7f45a1cdb2dada48980ae5d01c0a6b37662bb090a94774ca0"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.008",
+     "size": 134217728,
+     "sha256": "48242feb9ec668b889385c1ccd3ae03af1bb1a0994b782c00a195ad3f6628122"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.009",
+     "size": 134217728,
+     "sha256": "b71525ff3dc2b204c4d859659cc11e13c4e97b476a45a5830a11a4f34ba742ac"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.010",
+     "size": 134217728,
+     "sha256": "1c31b1540846fa14f86401bae93ef4abcfb0748997e58ebe391f3afedc927bdf"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.011",
+     "size": 134217728,
+     "sha256": "16125bded92bc2c9cb6ba69acb7d6cf273e652a86182926f82b0a8894a4f4fb3"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.012",
+     "size": 134217728,
+     "sha256": "1865d839e164bf0889ff16f98a041287dce1650cc99a4748b314cd5579fdff26"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.013",
+     "size": 134217728,
+     "sha256": "d51780d2425a7b898a4d8bd07ff62a0606178c4d853f04ab04b3d94e6a7daddb"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.014",
+     "size": 134217728,
+     "sha256": "2d1662a697deafbcc9029c60ec047b4094d42a28d6b6b451cc009c3f6bab3d74"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.015",
+     "size": 134217728,
+     "sha256": "0d81b8d2143f0fbc4f693354c63e490c5551e86df5b06c7bdc71c2e9d7dd4be8"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.016",
+     "size": 134217728,
+     "sha256": "2edd26325f4e8866feecab66b89e16890e57eb59718f07550e912535edaeae4d"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.017",
+     "size": 134217728,
+     "sha256": "e6fbba5233a973d0643c343c903e01c7145e71100cb5dc9c06e8317ea508ba13"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.018",
+     "size": 134217728,
+     "sha256": "a9bbab98c40b62bd783eb0c6fe7ab30077fa915dc921ffc164764b3cdec28e91"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.019",
+     "size": 134217728,
+     "sha256": "822ea938fe6d7a74e8c09f78e8afd6583f7b83739fde45d8642ff9d985787bab"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.020",
+     "size": 134217728,
+     "sha256": "0f5b32c230072eaf0d8d60dd4a2f2b14fe5e55cde0c5a5d456c2c9270c5d9bd3"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.021",
+     "size": 134217728,
+     "sha256": "5aa442dc6a6ef10199f3d4c874b44e03b14562c80287a2825f43e6ef2ea3e9eb"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.022",
+     "size": 134217728,
+     "sha256": "c6961498dca570acfdfb3c2ebd4ec8ba1f5eba10a0813717e9d6af696ebc9e0f"
+    },
+    {
+     "name": "bench__23_cut_mqlib-02.tar.zst.023",
+     "size": 73451898,
+     "sha256": "925a35832eb124e0904942736d67a86d8a3580289819968444d1f36a9e056506"
+    }
+   ],
+   "copies": 386
+  },
+  {
+   "id": "bench__23_cut_mqlib-03",
+   "dataset": "benchmark_datasets/23_cut_mqlib",
+   "files": 612,
+   "bytes": 9353981664,
+   "parts": [
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.001",
+     "size": 134217728,
+     "sha256": "4f6a4a06de1465ea35b8251dd6cbe6edc010ffe266659247a40052c223b89904"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.002",
+     "size": 134217728,
+     "sha256": "13b04762ed11bc724eacb1a742e807e782b3c7b709b8ea380eeb3f51f0fe0702"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.003",
+     "size": 134217728,
+     "sha256": "e43d1f92c1d0d1d9b48851f1daace964ca91e476526196b758bf71e4f8644bd0"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.004",
+     "size": 134217728,
+     "sha256": "238e8ee66e1ba7922f324924fa88366396447c70c06e048633fb3fe2bfa0a831"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.005",
+     "size": 134217728,
+     "sha256": "2a5787b1044136817f42c0932bfff35f264b52c6f2a6a6ccbae69125a24cd8d7"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.006",
+     "size": 134217728,
+     "sha256": "db74b8cb0742f2b41fca42cfc97fcfc5ccaa3255b890ed672639d10ab1eb6238"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.007",
+     "size": 134217728,
+     "sha256": "3358a9505ddff0b274a3dd16d495a1bb6f4f010a4c64befca17dd697df806bbc"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.008",
+     "size": 134217728,
+     "sha256": "bea9b885523dcae024e20288b7104a104d721aee44d3ec2ff549093222022e34"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.009",
+     "size": 134217728,
+     "sha256": "39ac7ccec0e542e4b4f0e699966cad731889ee55619110e40882cf6cdc4dda9c"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.010",
+     "size": 134217728,
+     "sha256": "3c760a957b5b950643d8e86831014e06166b16090162063c5c91933741f2c511"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.011",
+     "size": 134217728,
+     "sha256": "2159b6fd674a29e53aee0d1fb7b769aaafefb057f227c3dbc79c6394ef865d54"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.012",
+     "size": 134217728,
+     "sha256": "1f0b4fdeb1c575c88bc2a6e8db56e823afc75103674bd1e285405334acdfbd77"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.013",
+     "size": 134217728,
+     "sha256": "5361a30e1799b38b6d24acd6f4661c9fbe610cb26f83fa7fa1874ec7f6da5902"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.014",
+     "size": 134217728,
+     "sha256": "2eac148163073161e6cbb7d0d0cb0a6631bf80a44947e1c0c68efe2dadfc5da6"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.015",
+     "size": 134217728,
+     "sha256": "cf33f7440b9792030838af95d708610b0d66951275f9932795d7da098c2b3868"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.016",
+     "size": 134217728,
+     "sha256": "f7e6816973ab0de7984ba9d1a72a81754b9c1421da9f2d8c42fa48e7aad1443b"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.017",
+     "size": 134217728,
+     "sha256": "8037fbdcaba2e3b3dce32a2de8693a197f25086a5f10d3314a85b64ddb7e8aa6"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.018",
+     "size": 134217728,
+     "sha256": "ecaff2077ceef2d719f4cbe534bcc763eaeb040188db1df78753989c0dfc5e14"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.019",
+     "size": 134217728,
+     "sha256": "a281a2a60e7b7b5e3bf7d892d8fe4a718722aad468f18d9e517e9452d9b799a9"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.020",
+     "size": 134217728,
+     "sha256": "e38292baeeb580fb311729a47b91e550b842d86c466467166f2e65a3af7c8860"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.021",
+     "size": 134217728,
+     "sha256": "a3860c60b066932f36d9b455239ed30e9f50a87f2da9d01d40c8f7d6f19912a2"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.022",
+     "size": 134217728,
+     "sha256": "082640eb29efebd376aeb9202030f1ce6aa7bca3b091e870f76c4cba82ed6f04"
+    },
+    {
+     "name": "bench__23_cut_mqlib-03.tar.zst.023",
+     "size": 69436280,
+     "sha256": "b4c877adbb2cf0bbf3b8068b426b18123d17c7c10fadc77bfb3cdcb6f7e9b9bb"
+    }
+   ],
+   "copies": 361
+  },
+  {
+   "id": "bench__23_cut_mqlib-04",
+   "dataset": "benchmark_datasets/23_cut_mqlib",
+   "files": 6466,
+   "bytes": 4650894151,
+   "parts": [
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.001",
+     "size": 134217728,
+     "sha256": "7f91aaa46cc05f970c00c5b0ed46ec8e4f29bb8c24d48f189244309d23b3cc9e"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.002",
+     "size": 134217728,
+     "sha256": "975bd3c4503cad4a1db8f1448d6350d986c195a34ae42e3814244b418c7884be"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.003",
+     "size": 134217728,
+     "sha256": "81adaf8a25893aa65e564a63cfbfd334f353bbaf6d871bf249524f5bde001393"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.004",
+     "size": 134217728,
+     "sha256": "6cdedaf33724b628efdecf459cd9fea7872a6777587a71644b9f8a8965e73687"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.005",
+     "size": 134217728,
+     "sha256": "808ea1049d5a3a0df21d6c0db79669f463afb3683b60991879dced85de54586a"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.006",
+     "size": 134217728,
+     "sha256": "ff246a3e9acd1bbf78a2af6dbbbb3f0fa2404bef19b637c636fb0b805b2a42da"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.007",
+     "size": 134217728,
+     "sha256": "854f5b1ce4f755d0985aa3d16f9b93d770f2cfe8029b474101eb2a04ab06f9ea"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.008",
+     "size": 134217728,
+     "sha256": "77db5288058c60a67ce1475065fbb213df0cc6040d6a6d3bbcd743b6caaa70e5"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.009",
+     "size": 134217728,
+     "sha256": "d3706b388c683d013d1ea2e25c50352a48a40fbd4e95e74d45c2f49132c24731"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.010",
+     "size": 134217728,
+     "sha256": "278bd4517bc6777a8931152986db76dcd1f05df231239498e467661f6a9498db"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.011",
+     "size": 134217728,
+     "sha256": "390b040f33ebd44024b700b94414de1eade1b29d9484c39f6e64e04025e794af"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.012",
+     "size": 134217728,
+     "sha256": "8b9ec6a96f7ff51cbdd31452d1eab2b04956b6843057a91e56fc84bf9a13f9b7"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.013",
+     "size": 134217728,
+     "sha256": "73284c162b139c5b610748a3ebbdadebb7c7114b743f3987d82a72ad18b9fe4b"
+    },
+    {
+     "name": "bench__23_cut_mqlib-04.tar.zst.014",
+     "size": 26536247,
+     "sha256": "38b611fdfb5609768d39740472f4ece2889ff03db56a78df9d26e8e9e3debb77"
+    }
+   ],
+   "copies": 1758
+  },
+  {
+   "id": "bench__24_col_color02",
+   "dataset": "benchmark_datasets/24_col_color02",
+   "files": 362,
+   "bytes": 144764326,
+   "parts": [
+    {
+     "name": "bench__24_col_color02.tar.zst",
+     "size": 5885019,
+     "sha256": "9cb466fbd61640821b11445f6133bc6d21d633f410d3469022098e67a42402b7"
+    }
+   ],
+   "copies": 238
+  },
+  {
+   "id": "bench__24_col_dimacs",
+   "dataset": "benchmark_datasets/24_col_dimacs",
+   "files": 282,
+   "bytes": 188353143,
+   "parts": [
+    {
+     "name": "bench__24_col_dimacs.tar.zst",
+     "size": 15999709,
+     "sha256": "b3e8439586b72dc43664fd401dca4c35677e5adf6f5900aef5d4ef2d5a53663d"
+    }
+   ],
+   "copies": 149
+  },
+  {
+   "id": "bench__24_col_itc",
+   "dataset": "benchmark_datasets/24_col_itc",
+   "files": 1,
+   "bytes": 1961,
+   "parts": [
+    {
+     "name": "bench__24_col_itc.tar.zst",
+     "size": 1270,
+     "sha256": "91124b52876f732744dca62ead280843dd0a4ca687b468830a4c8243c0d4d7dd"
+    }
+   ]
+  },
+  {
+   "id": "bench__25_stp_steinlib",
+   "dataset": "benchmark_datasets/25_stp_steinlib",
+   "files": 2804,
+   "bytes": 2608436295,
+   "parts": [
+    {
+     "name": "bench__25_stp_steinlib.tar.zst.001",
+     "size": 134217728,
+     "sha256": "8fbb24e1c3a2f1ac9d639a95f48ed12fb035365cdd371e952c5f59b5013b94a2"
+    },
+    {
+     "name": "bench__25_stp_steinlib.tar.zst.002",
+     "size": 134217728,
+     "sha256": "7a3b3b7207a5a1482746e9d3ba04b71e97227e893c481ac959b7792013d3f7f6"
+    },
+    {
+     "name": "bench__25_stp_steinlib.tar.zst.003",
+     "size": 134217728,
+     "sha256": "08fbeb619e7b1b62fd9619b5ee52965da4a0781820900e6e83ae7a721766b851"
+    },
+    {
+     "name": "bench__25_stp_steinlib.tar.zst.004",
+     "size": 134217728,
+     "sha256": "c8f7d6be2b9f8937927b77b1e5a20ca587bc1eede039834ad49783a0f0fe4364"
+    },
+    {
+     "name": "bench__25_stp_steinlib.tar.zst.005",
+     "size": 134217728,
+     "sha256": "6c35e29684edf3bcb76fd9da0caa6ab540c2e3de795c3168ae22f118f4df554b"
+    },
+    {
+     "name": "bench__25_stp_steinlib.tar.zst.006",
+     "size": 32221455,
+     "sha256": "fc850943fea590288f2e024887ba28394aeef8fdf3c0e4e567333d8e17bbfbf0"
+    }
+   ],
+   "copies": 1377
+  },
+  {
+   "id": "bench__26_net_dimacs-01",
+   "dataset": "benchmark_datasets/26_net_dimacs",
+   "files": 25954,
+   "bytes": 6275201840,
+   "parts": [
+    {
+     "name": "bench__26_net_dimacs-01.tar.zst.001",
+     "size": 134217728,
+     "sha256": "ecba63d0e0bd324bb7c98b94e1034f5f66240217ce19ddcf00cea9355739bf12"
+    },
+    {
+     "name": "bench__26_net_dimacs-01.tar.zst.002",
+     "size": 134217728,
+     "sha256": "b1277ab1a5058a5e5fe971e05457af3c148988b0654a9c883439cee15a827eb6"
+    },
+    {
+     "name": "bench__26_net_dimacs-01.tar.zst.003",
+     "size": 134217728,
+     "sha256": "92d66b3993dff7c7aced06af93a456983316ef052c579b1c31bb2c26e81dfce6"
+    },
+    {
+     "name": "bench__26_net_dimacs-01.tar.zst.004",
+     "size": 134217728,
+     "sha256": "f09e5717217cc5e98e03c24d963bf13be9e2e918d7c999eed17e990619d7fe53"
+    },
+    {
+     "name": "bench__26_net_dimacs-01.tar.zst.005",
+     "size": 98276732,
+     "sha256": "ee77d031d54b1d00d0f3f2a2693968189750b317dcd501e6715b688635068b64"
+    }
+   ],
+   "copies": 12978
+  },
+  {
+   "id": "bench__26_net_dimacs-02",
+   "dataset": "benchmark_datasets/26_net_dimacs",
+   "files": 2591,
+   "bytes": 3547834732,
+   "parts": [
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.001",
+     "size": 134217728,
+     "sha256": "7d1c015ba363ff85a4a9f3f914278fa1cf7aa41533588af3b657e572a7d6be53"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.002",
+     "size": 134217728,
+     "sha256": "eb858d52a76d960cb994cd6744d892fef8b0e0652fd370bedfc2d29ccf5596c9"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.003",
+     "size": 134217728,
+     "sha256": "9bdbc000bbe68cdf16348409d9a4934d305b403a70d25148121a11e2bdc512d9"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.004",
+     "size": 134217728,
+     "sha256": "3f84800e25df7ee438364ccf26cab9dd801bee14a2e9c199f888f6276e081682"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.005",
+     "size": 134217728,
+     "sha256": "db6a023e16eaab29d951f196c56ebafd10c72eaba364aff7fc3a9f0c72558114"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.006",
+     "size": 134217728,
+     "sha256": "8ea87f0ca1d0af1847c6f165eef74a8c2e12a24f14a6b3134480f0c24ce9e959"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.007",
+     "size": 134217728,
+     "sha256": "7f147756880c036792f46c0c4866ba9d26c6b3dacd6b6246678fec7876c7f5c4"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.008",
+     "size": 134217728,
+     "sha256": "46d60f3aeed957a64199dd8848227be428dce2eea14bbb0946d6d0a1dc696f06"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.009",
+     "size": 134217728,
+     "sha256": "555f9d17fd4b50d38c83945761b2db58fbfa281409895cadf16481d62c57dd59"
+    },
+    {
+     "name": "bench__26_net_dimacs-02.tar.zst.010",
+     "size": 11512747,
+     "sha256": "e528b96f56c1ca1b6c1dc4afed02bbb9605e1b4b81dd16395c52fe93f3a59c15"
+    }
+   ],
+   "copies": 1263
+  },
+  {
+   "id": "bench__26_net_miplib",
+   "dataset": "benchmark_datasets/26_net_miplib",
+   "files": 170,
+   "bytes": 188719879,
+   "parts": [
+    {
+     "name": "bench__26_net_miplib.tar.zst",
+     "size": 41776708,
+     "sha256": "bdf4d4e596561eb3a6bb12aae08c5c6649149b8258351dcea23e667f26f7bb5e"
+    }
+   ],
+   "copies": 110
+  },
+  {
+   "id": "bench__26_net_sndlib",
+   "dataset": "benchmark_datasets/26_net_sndlib",
+   "files": 58,
+   "bytes": 42908688,
+   "parts": [
+    {
+     "name": "bench__26_net_sndlib.tar.zst",
+     "size": 2085500,
+     "sha256": "55d9bbbf411049376e2cf30fc9e4ff9c53eaa58f7ee7286810eef57b71ee6c6e"
+    }
+   ],
+   "copies": 26
+  },
+  {
+   "id": "bench__26_net_steinlib",
+   "dataset": "benchmark_datasets/26_net_steinlib",
+   "files": 1,
+   "bytes": 1135,
+   "parts": [
+    {
+     "name": "bench__26_net_steinlib.tar.zst",
+     "size": 783,
+     "sha256": "47292494d71b4f00fd6016b348b0b885ecd6ae643475cb19b6cea53da1b53f82"
+    }
+   ]
+  },
+  {
+   "id": "bench__27_scp_beasley",
+   "dataset": "benchmark_datasets/27_scp_beasley",
+   "files": 1,
+   "bytes": 2168,
+   "parts": [
+    {
+     "name": "bench__27_scp_beasley.tar.zst",
+     "size": 1255,
+     "sha256": "7de59f351a7d42fd69e9c4880b9f4a38da2eed73868aacee93f7f9925e28527e"
+    }
+   ]
+  },
+  {
+   "id": "bench__27_scp_orlib",
+   "dataset": "benchmark_datasets/27_scp_orlib",
+   "files": 267,
+   "bytes": 566131179,
+   "parts": [
+    {
+     "name": "bench__27_scp_orlib.tar.zst",
+     "size": 63842176,
+     "sha256": "ed661c0d1e23deb801f3b36974c3d63327ea03cf4703be167b65ee3d9e7249f3"
+    }
+   ],
+   "copies": 146
+  },
+  {
+   "id": "bench__28_spp_orlib",
+   "dataset": "benchmark_datasets/28_spp_orlib",
+   "files": 187,
+   "bytes": 269775400,
+   "parts": [
+    {
+     "name": "bench__28_spp_orlib.tar.zst",
+     "size": 28462763,
+     "sha256": "8c15200f4e70a290ac8184a42928f933c8b77b26a6443cdf9df7a31afb871afd"
+    }
+   ],
+   "copies": 109
+  },
+  {
+   "id": "bench__29_mc_orlib",
+   "dataset": "benchmark_datasets/29_mc_orlib",
+   "files": 1,
+   "bytes": 1946,
+   "parts": [
+    {
+     "name": "bench__29_mc_orlib.tar.zst",
+     "size": 1246,
+     "sha256": "5ee0615c8fac7617a41f90fc2f56df6764223d1b823a9bd2e1ad881af414dcc7"
+    }
+   ]
+  },
+  {
+   "id": "bench__30_milp_miplib2017-01",
+   "dataset": "benchmark_datasets/30_milp_miplib2017",
+   "files": 1096,
+   "bytes": 6397312450,
+   "parts": [
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.001",
+     "size": 134217728,
+     "sha256": "9dfd90fc5c81d754ff7a89fbb3d1a8ebac829fb3caadd8099ac5ef553f6f00a3"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.002",
+     "size": 134217728,
+     "sha256": "94726f0741b7c320a64f12cb4622ed130b4e8db63e61b6ec851460d0ff7a290b"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.003",
+     "size": 134217728,
+     "sha256": "1314944984887a2da8450e21b2f30b9e1a4f4865f3c1a007af4d43cbc39943d5"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.004",
+     "size": 134217728,
+     "sha256": "c6bd02646018cab362c185c33499ead592423b976bc97398329da2ead0468e05"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.005",
+     "size": 134217728,
+     "sha256": "02312fae2968b9bc733ba4be21d67a2bfc683a34c5a73db5f5842504d987ab92"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.006",
+     "size": 134217728,
+     "sha256": "a86431b949b691cc88ba78c278be4faaf2739112713be04326a45e268281edbc"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.007",
+     "size": 134217728,
+     "sha256": "dc5ac6ea3a8480c5a8a6f2e43a9978ff5fdc7d3fe1ad966647ab016b890c4f67"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.008",
+     "size": 134217728,
+     "sha256": "69e97bc88b45e01e3e162ba5b09a326aa9790b67890f470062f58f3bf272fe4a"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.009",
+     "size": 134217728,
+     "sha256": "5c9a26562da79267be769ed1b478afa59921695cd667c34785cf16715b8ece46"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.010",
+     "size": 134217728,
+     "sha256": "f280f9503e444c0df0fa08efe2f95b906b814a22d2dac62e009a21495a6be7fd"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-01.tar.zst.011",
+     "size": 8709634,
+     "sha256": "7362a170e3694c013364f5c0e2962e9090c86601dabc133b4aabc75ef5f57299"
+    }
+   ],
+   "copies": 548
+  },
+  {
+   "id": "bench__30_milp_miplib2017-02",
+   "dataset": "benchmark_datasets/30_milp_miplib2017",
+   "files": 782,
+   "bytes": 6440284642,
+   "parts": [
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.001",
+     "size": 134217728,
+     "sha256": "135c4a6bdd1006d52830001a879953afd70d409ae0f06ac6c5949f9b1deaf614"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.002",
+     "size": 134217728,
+     "sha256": "9c21c8ae5a461c2d05148d0edb1122e9ad5e7a687007dc84c17cc8a5826fb47d"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.003",
+     "size": 134217728,
+     "sha256": "ed0e64efdba5edb81c9562bc46b44d2d75ff0f3143a532aaf25bcf36ecd8d523"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.004",
+     "size": 134217728,
+     "sha256": "9836cc28cffb274b6e1b0d57f9ab2b0a0f676a645f77cd829dee05e4f8dd3f0e"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.005",
+     "size": 134217728,
+     "sha256": "911df0d711d7fe82baa06da779db4fa40fb5f9c704007b33893fbaf503acd864"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.006",
+     "size": 134217728,
+     "sha256": "bd80e5d080d9fc667903cfac1363ca8e1b18f6f05e7b061a290370c53019f5ba"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.007",
+     "size": 134217728,
+     "sha256": "fbf1efe61ffa6f19530a91904697354c23ed14919a710014acdad4374d0440d4"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.008",
+     "size": 134217728,
+     "sha256": "cd9886f2b90a31f3a812a6c5597de5a920afb04a6c12e9c3f7b6d47dc676e7da"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.009",
+     "size": 134217728,
+     "sha256": "8cc13d1984756049e5ee538f4370015225539a48c6b91bdbc763830dcff154e9"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-02.tar.zst.010",
+     "size": 129033319,
+     "sha256": "d53b05412390ed20fdcabe2a12ac6c60771394a0460f894ddc3a514d1a4e7b2e"
+    }
+   ],
+   "copies": 391
+  },
+  {
+   "id": "bench__30_milp_miplib2017-03",
+   "dataset": "benchmark_datasets/30_milp_miplib2017",
+   "files": 257,
+   "bytes": 3037401074,
+   "parts": [
+    {
+     "name": "bench__30_milp_miplib2017-03.tar.zst.001",
+     "size": 134217728,
+     "sha256": "c3cc39e97777808a8f248719d6ec18c25c2c28f0571cc82d06864e1d160a0385"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-03.tar.zst.002",
+     "size": 134217728,
+     "sha256": "8bf7a63bf785271029ee6182e8c63910a81762cf3dc4c9386cd7159a078b737b"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-03.tar.zst.003",
+     "size": 134217728,
+     "sha256": "a1a099fc49082c0b8028969f10910f3212d578c8ade4bb728a7076598f48d8c5"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-03.tar.zst.004",
+     "size": 134217728,
+     "sha256": "b733ce98ae5a6a2965cde943896ad20f09c9a3e307af904cc03492c2de9ae6f0"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-03.tar.zst.005",
+     "size": 134217728,
+     "sha256": "963f13c1ff2955142395aff3a51efe623a5709ae21ef342c46ca109efb14ec4c"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-03.tar.zst.006",
+     "size": 134217728,
+     "sha256": "9a54826ebc8a216c5e4fe018713e7876a586442415fd50911f57fbb19b95c211"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-03.tar.zst.007",
+     "size": 134217728,
+     "sha256": "b337c4251da7945121e841a04ed9d8a623f0232064c4a249236dda1828825064"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-03.tar.zst.008",
+     "size": 56949876,
+     "sha256": "9031c791ba7d579ed4e1aa0359313f4766fa3d7ff60f445401de5359b8b2ea70"
+    }
+   ],
+   "copies": 126
+  },
+  {
+   "id": "bench__30_milp_miplib2017-04",
+   "dataset": "benchmark_datasets/30_milp_miplib2017",
+   "files": 1,
+   "bytes": 3776190540,
+   "parts": [
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.001",
+     "size": 134217728,
+     "sha256": "d3c16349fb59134234679ec0fc5ca7c762bb19fc3aae6a131ea94438b86d3337"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.002",
+     "size": 134217728,
+     "sha256": "f10fab684c499c5f930f84e3f4e5fc68f94d1ecdfa7ff546161539c9ec314c7e"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.003",
+     "size": 134217728,
+     "sha256": "57f04cf5bb245f95303b071d7e537b5ab8fa93766582345d757568b8cd465dfd"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.004",
+     "size": 134217728,
+     "sha256": "fa905de04320bcca963aa8b1741e09a06d0c9764dd3f49d47e1a0f5ba3c7a172"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.005",
+     "size": 134217728,
+     "sha256": "5d6c26984f5c2bbfb9df2d9e511f4177629412769334ce5abe3032d1d5e91094"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.006",
+     "size": 134217728,
+     "sha256": "0849edcac4707293c25f3d138a9c332b4f7dc598e4971e53eb729ebe6dd64fa3"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.007",
+     "size": 134217728,
+     "sha256": "34a88cc7b7c709c7414fca6b0d30e81b9f71e2404ab849c6475f358ffd6d4e3a"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.008",
+     "size": 134217728,
+     "sha256": "19fce36c32bde1ee305962e2563ea535acd52f5a8bf0ba276acbac0760c3007c"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.009",
+     "size": 134217728,
+     "sha256": "776329f3a8f56bd2e546d921dfc840c0f882191d014f647c3de804a213f1a625"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.010",
+     "size": 134217728,
+     "sha256": "8e3bf812e355507513b2f3f167b6e8070f848aaa48624b540c6ef11433ec8346"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.011",
+     "size": 134217728,
+     "sha256": "8941c8e88dc596ae3cacad0068ba49c08a3e94342c27b279dc5b6d66ee1f9055"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.012",
+     "size": 134217728,
+     "sha256": "1e7b7478b1bc556c408904d7f39f3b4d3d4719069db9e26bf4c938dac380c52f"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.013",
+     "size": 134217728,
+     "sha256": "9b5e4e98e35330b42701a623bb0736c7b9391cac07eb5d6187cc641ba49a04bc"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.014",
+     "size": 134217728,
+     "sha256": "6a94414365b878fad67eca83c4cbb46377a95fa54091c0ea56caf33d64223756"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.015",
+     "size": 134217728,
+     "sha256": "f165e5d79ab7b45d7a9dd4e8b7738bf4064fa7a70a010655b0e8bc07ffc7eaad"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.016",
+     "size": 134217728,
+     "sha256": "fed8db2019a3aa955f3608fc889312b716bf73da6a86f611b334d31d0c79e3f0"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.017",
+     "size": 134217728,
+     "sha256": "9e48f1435e08b9377b322c64dfa39811d7af431b3bae5245766e3bebe5e65dba"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.018",
+     "size": 134217728,
+     "sha256": "fd8780a1601fd96e8eb54c3d5e3815ffcf8476e4cd3e0aa3540a912912d30317"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.019",
+     "size": 134217728,
+     "sha256": "d8e448c8b072d352a5c5a76fb99ba36338ef8cebc3d620b58886a2f1ef4d3b42"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.020",
+     "size": 134217728,
+     "sha256": "fff347c4e0afd6e326146aa0468dc047c24441484363d93515fd037f79d09ee0"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.021",
+     "size": 134217728,
+     "sha256": "893fa4f370c16e3613b2d89634d302ffaa4cb155c8f25b1ae0be19270e962268"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.022",
+     "size": 134217728,
+     "sha256": "d3435af7a9e3cd5dfe71b4a737814291bf01112318f45c92893eb5f6e0bdd9d4"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.023",
+     "size": 134217728,
+     "sha256": "b57d18cce3eefcb56c863b9b49b1129b23644e360acc51897568ffff952a3613"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.024",
+     "size": 134217728,
+     "sha256": "e0a38d9a7f54a29a1a7fb2f6b3e86afc3e387fb87f8ec2b86f3812c3e269210a"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.025",
+     "size": 134217728,
+     "sha256": "ab6ad7d7e8acaaaf56cac2735b201dc085d7e933f64638515b52c1168c899a66"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.026",
+     "size": 134217728,
+     "sha256": "f762fd1843d34cc9c569bdc5ae60a3240bdf068c50c83e65eac23f0a22b84640"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.027",
+     "size": 134217728,
+     "sha256": "2b181227664d0f6967790e323219df080136023e2812e75ca33cea9607cbfe0e"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.028",
+     "size": 134217728,
+     "sha256": "383a215d505338c08940e76e2313d76f8c170402a05e9b32ad3a0633b5ab3d4a"
+    },
+    {
+     "name": "bench__30_milp_miplib2017-04.tar.zst.029",
+     "size": 17247634,
+     "sha256": "299503e73d0e781b69e73ee678003ddb8c52a95f0be326dd76b065f8aedfff09"
+    }
+   ]
+  },
+  {
+   "id": "bench__30_milp_miplib2017-05",
+   "dataset": "benchmark_datasets/30_milp_miplib2017",
+   "files": 7,
+   "bytes": 1664749,
+   "parts": [
+    {
+     "name": "bench__30_milp_miplib2017-05.tar.zst",
+     "size": 76911,
+     "sha256": "ad96a22816e0618a72d76ca56e3a289960ce118898f9633733608045966a8148"
+    }
+   ]
+  },
+  {
+   "id": "bench__31_qp_miqp",
+   "dataset": "benchmark_datasets/31_qp_miqp",
+   "files": 80,
+   "bytes": 18746323,
+   "parts": [
+    {
+     "name": "bench__31_qp_miqp.tar.zst",
+     "size": 5588000,
+     "sha256": "2d3973ad9438e033acf2883d9ef21c201c7631703d3c2c8df5725df4eee5a62a"
+    }
+   ],
+   "copies": 50
+  },
+  {
+   "id": "bench__31_qp_qplib",
+   "dataset": "benchmark_datasets/31_qp_qplib",
+   "files": 1364,
+   "bytes": 2908917825,
+   "parts": [
+    {
+     "name": "bench__31_qp_qplib.tar.zst",
+     "size": 113779624,
+     "sha256": "0eba8722740a4e1804e45059c127bc258cee2b133088388a8755881cfdbdd76b"
+    }
+   ],
+   "copies": 906
+  },
+  {
+   "id": "bench__32_nlp_cutest-01",
+   "dataset": "benchmark_datasets/32_nlp_cutest",
+   "files": 2032,
+   "bytes": 6221871160,
+   "parts": [
+    {
+     "name": "bench__32_nlp_cutest-01.tar.zst.001",
+     "size": 134217728,
+     "sha256": "fdc71b1cf64698a05dfc743b151e2075a8c187f7bd6c120c8e4613a57b8e2bb9"
+    },
+    {
+     "name": "bench__32_nlp_cutest-01.tar.zst.002",
+     "size": 116795174,
+     "sha256": "dee80307fad4f5850c6f39a288a52f184a10ceb906d95bc2661c10e779a822c2"
+    }
+   ],
+   "copies": 1016
+  },
+  {
+   "id": "bench__32_nlp_cutest-02",
+   "dataset": "benchmark_datasets/32_nlp_cutest",
+   "files": 1107,
+   "bytes": 1288938029,
+   "parts": [
+    {
+     "name": "bench__32_nlp_cutest-02.tar.zst.001",
+     "size": 134217728,
+     "sha256": "999159e375c2003e61ae471400e772f668cfbfd4556c619ed8135d44a7ba2923"
+    },
+    {
+     "name": "bench__32_nlp_cutest-02.tar.zst.002",
+     "size": 134217728,
+     "sha256": "5654c7825209f3d972b6aa092df005a13b4cb8dc1e367f395d0936158c8e245d"
+    },
+    {
+     "name": "bench__32_nlp_cutest-02.tar.zst.003",
+     "size": 80682374,
+     "sha256": "8d4535fa6bb446c189b723b6d27a2295961e962cf10e9ae8928a49f887d3dee9"
+    }
+   ],
+   "copies": 551
+  },
+  {
+   "id": "bench__32_nlp_minlplib",
+   "dataset": "benchmark_datasets/32_nlp_minlplib",
+   "files": 3272,
+   "bytes": 2075675559,
+   "parts": [
+    {
+     "name": "bench__32_nlp_minlplib.tar.zst.001",
+     "size": 134217728,
+     "sha256": "2f1acbaae1c41a17c1afde905a63222031fd3241081044fe19dc1108ac5cc804"
+    },
+    {
+     "name": "bench__32_nlp_minlplib.tar.zst.002",
+     "size": 134217728,
+     "sha256": "95acab4481a9672e54b7ec28ac82a9309617ff082a74522491ea1da32f0501de"
+    },
+    {
+     "name": "bench__32_nlp_minlplib.tar.zst.003",
+     "size": 9074900,
+     "sha256": "69b9de88aa2178c0bde76445989f0fb26902f4d78a728332f922bf0411a68ee0"
+    }
+   ],
+   "copies": 1636
   }
  ]
 }
