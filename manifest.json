@@ -3541,7 +3541,8 @@
     {
      "name": "bench__index.tar.zst",
      "size": 4466362,
-     "sha256": "852d3244b6891b1fdf051d7fc000ddd22a161101ab6d3ec3119dbd4fbcc4a2e5"
+     "sha256": "852d3244b6891b1fdf051d7fc000ddd22a161101ab6d3ec3119dbd4fbcc4a2e5",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__index.tar.zst"
     }
    ]
   },
@@ -3578,7 +3579,8 @@
     {
      "name": "bench__01_tsp_national.tar.zst",
      "size": 1861778,
-     "sha256": "3312dfcd7263be5c751f41e8e026fa006ec6b87a7e4482043f4fdbc907aa511a"
+     "sha256": "3312dfcd7263be5c751f41e8e026fa006ec6b87a7e4482043f4fdbc907aa511a",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__01_tsp_national.tar.zst"
     }
    ],
    "copies": 54
@@ -3592,7 +3594,8 @@
     {
      "name": "bench__01_tsp_tsplib.tar.zst",
      "size": 3855955,
-     "sha256": "56b68e15ac7d2d0b94f3b68d4478a4d1f18e6321c61519d5cd4934dcaccdf404"
+     "sha256": "56b68e15ac7d2d0b94f3b68d4478a4d1f18e6321c61519d5cd4934dcaccdf404",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__01_tsp_tsplib.tar.zst"
     }
    ],
    "copies": 111
@@ -3606,7 +3609,8 @@
     {
      "name": "bench__01_tsp_vlsi.tar.zst",
      "size": 23481259,
-     "sha256": "469750e5850ac7de6e6c75d995d40b46f57de1f9524c7a7c68e2ebe7d678a85f"
+     "sha256": "469750e5850ac7de6e6c75d995d40b46f57de1f9524c7a7c68e2ebe7d678a85f",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__01_tsp_vlsi.tar.zst"
     }
    ],
    "copies": 102
@@ -3620,7 +3624,8 @@
     {
      "name": "bench__02_cvrp_cvrplib.tar.zst",
      "size": 27182607,
-     "sha256": "c822d1bc32d07f77548735d3da06d50ccccf67beeb3863c1c0e7c1e3339a2f28"
+     "sha256": "c822d1bc32d07f77548735d3da06d50ccccf67beeb3863c1c0e7c1e3339a2f28",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__02_cvrp_cvrplib.tar.zst"
     }
    ],
    "copies": 10376
@@ -3634,7 +3639,8 @@
     {
      "name": "bench__02_cvrp_vrplib.tar.zst",
      "size": 248507,
-     "sha256": "2ab05507a77db6aefc4c81cf02bb960e13fd9259f091ee213dbc9c27ed6f1582"
+     "sha256": "2ab05507a77db6aefc4c81cf02bb960e13fd9259f091ee213dbc9c27ed6f1582",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__02_cvrp_vrplib.tar.zst"
     }
    ],
    "copies": 101
@@ -3648,7 +3654,8 @@
     {
      "name": "bench__03_vrptw_homberger.tar.zst",
      "size": 1746193,
-     "sha256": "da92c18e2b9d640c6db7edeee209f2351731f844e3a33b774d4cda6c3ca75d3d"
+     "sha256": "da92c18e2b9d640c6db7edeee209f2351731f844e3a33b774d4cda6c3ca75d3d",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__03_vrptw_homberger.tar.zst"
     }
    ],
    "copies": 300
@@ -3662,7 +3669,8 @@
     {
      "name": "bench__03_vrptw_solomon.tar.zst",
      "size": 50320,
-     "sha256": "5d65dd2c1da636d09d0af0727f97a0033781869bf7131c90f4727dda89fce02c"
+     "sha256": "5d65dd2c1da636d09d0af0727f97a0033781869bf7131c90f4727dda89fce02c",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__03_vrptw_solomon.tar.zst"
     }
    ],
    "copies": 56
@@ -3676,7 +3684,8 @@
     {
      "name": "bench__04_darp_cordeau.tar.zst",
      "size": 78909,
-     "sha256": "c3643d763f87eab2edfa0d0ab2958a409c64551cf235d61f02e5c9fc5f90977d"
+     "sha256": "c3643d763f87eab2edfa0d0ab2958a409c64551cf235d61f02e5c9fc5f90977d",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__04_darp_cordeau.tar.zst"
     }
    ],
    "copies": 136
@@ -3690,7 +3699,8 @@
     {
      "name": "bench__04_pdptw_lilim.tar.zst",
      "size": 1693115,
-     "sha256": "2dad432bb3b7a7c0125b650cf7705e5c88a813d66cda90d5a8cbcac10c506817"
+     "sha256": "2dad432bb3b7a7c0125b650cf7705e5c88a813d66cda90d5a8cbcac10c506817",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__04_pdptw_lilim.tar.zst"
     }
    ],
    "copies": 708
@@ -3704,7 +3714,8 @@
     {
      "name": "bench__05_jsp_jsplib.tar.zst",
      "size": 352994,
-     "sha256": "f790f04bd9631b7cfd9ca1e353ab9fcb1c269ca334e131e65ca19fe147516243"
+     "sha256": "f790f04bd9631b7cfd9ca1e353ab9fcb1c269ca334e131e65ca19fe147516243",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__05_jsp_jsplib.tar.zst"
     }
    ],
    "copies": 162
@@ -3718,7 +3729,8 @@
     {
      "name": "bench__05_jsp_orlib.tar.zst",
      "size": 43059,
-     "sha256": "fb0039897e6852714d02946961f7765553fa217cadbb0b91836b87d64cdecc6b"
+     "sha256": "fb0039897e6852714d02946961f7765553fa217cadbb0b91836b87d64cdecc6b",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__05_jsp_orlib.tar.zst"
     }
    ],
    "copies": 82
@@ -3732,7 +3744,8 @@
     {
      "name": "bench__05_jsp_taillard.tar.zst",
      "size": 165035,
-     "sha256": "12a55fa06f78dc7ba3368c98505abf620d1a84a9ea05b3f91aa1ed21ee5c3d93"
+     "sha256": "12a55fa06f78dc7ba3368c98505abf620d1a84a9ea05b3f91aa1ed21ee5c3d93",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__05_jsp_taillard.tar.zst"
     }
    ],
    "copies": 80
@@ -3746,7 +3759,8 @@
     {
      "name": "bench__06_fsp_demirkol.tar.zst",
      "size": 298939,
-     "sha256": "5f894708da2799c55d419f76eeb839ff2042ddf4a41f6ad5496d0a16e6dba358"
+     "sha256": "5f894708da2799c55d419f76eeb839ff2042ddf4a41f6ad5496d0a16e6dba358",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__06_fsp_demirkol.tar.zst"
     }
    ],
    "copies": 200
@@ -3760,7 +3774,8 @@
     {
      "name": "bench__06_fsp_taillard.tar.zst",
      "size": 245790,
-     "sha256": "4d25babf95b055f5c31d4d7ffe45b477547ce9e1278d5fe03b42710449384b91"
+     "sha256": "4d25babf95b055f5c31d4d7ffe45b477547ce9e1278d5fe03b42710449384b91",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__06_fsp_taillard.tar.zst"
     }
    ],
    "copies": 120
@@ -3774,7 +3789,8 @@
     {
      "name": "bench__07_fjsp_barnes.tar.zst",
      "size": 259830,
-     "sha256": "c81611dd8520a094405cc5f4d2447e36c7fea66337badc901d890dd04d109fc8"
+     "sha256": "c81611dd8520a094405cc5f4d2447e36c7fea66337badc901d890dd04d109fc8",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__07_fjsp_barnes.tar.zst"
     }
    ],
    "copies": 21
@@ -3788,7 +3804,8 @@
     {
      "name": "bench__07_fjsp_brandimarte.tar.zst",
      "size": 24484,
-     "sha256": "2380db1d187d12475d89b393b4b1ff024070ebab5abcb47f0f08c3eb5f310213"
+     "sha256": "2380db1d187d12475d89b393b4b1ff024070ebab5abcb47f0f08c3eb5f310213",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__07_fjsp_brandimarte.tar.zst"
     }
    ],
    "copies": 30
@@ -3802,7 +3819,8 @@
     {
      "name": "bench__07_fjsp_hurink.tar.zst",
      "size": 393842,
-     "sha256": "738cbc9bd7d54ad2553bb567e7b0d48a32c9906db576fcf9e004e52e0c553999"
+     "sha256": "738cbc9bd7d54ad2553bb567e7b0d48a32c9906db576fcf9e004e52e0c553999",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__07_fjsp_hurink.tar.zst"
     }
    ],
    "copies": 198
@@ -3844,7 +3862,8 @@
     {
      "name": "bench__08_rcpsp_rg300.tar.zst",
      "size": 6946826,
-     "sha256": "f833b7bad3486c944ff5487b7ca9485bed42dce85ca06afd04ef258f1768765d"
+     "sha256": "f833b7bad3486c944ff5487b7ca9485bed42dce85ca06afd04ef258f1768765d",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__08_rcpsp_rg300.tar.zst"
     }
    ],
    "copies": 480
@@ -3858,7 +3877,8 @@
     {
      "name": "bench__09_roster_inrc2.tar.zst",
      "size": 2704096,
-     "sha256": "c67da5fc35f7b552f0a255f08ff6b6c7ca3602d2d7eb42e27f085f3be20f1ad6"
+     "sha256": "c67da5fc35f7b552f0a255f08ff6b6c7ca3602d2d7eb42e27f085f3be20f1ad6",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__09_roster_inrc2.tar.zst"
     }
    ],
    "copies": 1014
@@ -3872,7 +3892,8 @@
     {
      "name": "bench__09_roster_itc2007.tar.zst",
      "size": 1177174,
-     "sha256": "7d8e7aefca6ad4f9aa41f869633a35cf0f548e1749f065bce54b08eb8c244363"
+     "sha256": "7d8e7aefca6ad4f9aa41f869633a35cf0f548e1749f065bce54b08eb8c244363",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__09_roster_itc2007.tar.zst"
     }
    ],
    "copies": 114
@@ -3886,7 +3907,8 @@
     {
      "name": "bench__09_roster_xhstt.tar.zst",
      "size": 3053416,
-     "sha256": "edf8db01eaa6028120ce55a7595f3215d8146a067608517135c5762915c49219"
+     "sha256": "edf8db01eaa6028120ce55a7595f3215d8146a067608517135c5762915c49219",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__09_roster_xhstt.tar.zst"
     }
    ],
    "copies": 49
@@ -3900,7 +3922,8 @@
     {
      "name": "bench__10_bpp_bpplib.tar.zst",
      "size": 791483,
-     "sha256": "147450397ea9c365c7232aff12189ba1a3a9bcd7cf32e8442422a2461fb4a8dc"
+     "sha256": "147450397ea9c365c7232aff12189ba1a3a9bcd7cf32e8442422a2461fb4a8dc",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__10_bpp_bpplib.tar.zst"
     }
    ],
    "copies": 1598
@@ -3914,7 +3937,8 @@
     {
      "name": "bench__11_pack_bpplib2d3d.tar.zst",
      "size": 4562479,
-     "sha256": "db543a5d64136e895b24d4212cec95a4321dc3d54f03bbe970f47080078965ca"
+     "sha256": "db543a5d64136e895b24d4212cec95a4321dc3d54f03bbe970f47080078965ca",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__11_pack_bpplib2d3d.tar.zst"
     }
    ],
    "copies": 3086
@@ -3928,7 +3952,8 @@
     {
      "name": "bench__11_pack_orlib.tar.zst",
      "size": 783836,
-     "sha256": "8fcd338ff983c3ada947e1f149184aafda53486aa6f40ee9d1bc636dce3c4b32"
+     "sha256": "8fcd338ff983c3ada947e1f149184aafda53486aa6f40ee9d1bc636dce3c4b32",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__11_pack_orlib.tar.zst"
     }
    ],
    "copies": 1924
@@ -3956,7 +3981,8 @@
     {
      "name": "bench__12_cut_orlib.tar.zst",
      "size": 1763246,
-     "sha256": "6e116ee74e647ab6ac2efdbc6a978079e3a142c2bd278a84c1253975030cce36"
+     "sha256": "6e116ee74e647ab6ac2efdbc6a978079e3a142c2bd278a84c1253975030cce36",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__12_cut_orlib.tar.zst"
     }
    ],
    "copies": 704
@@ -3970,7 +3996,8 @@
     {
      "name": "bench__13_kp_orlib.tar.zst",
      "size": 4257324,
-     "sha256": "85c3a7729c29254318a74526d41474efe68da4ee18e6a0b13d0519786886ed95"
+     "sha256": "85c3a7729c29254318a74526d41474efe68da4ee18e6a0b13d0519786886ed95",
+     "url": "https://github.com/ddddwrrert/algorithm-design-datasets/releases/download/v2026.12.30/bench__13_kp_orlib.tar.zst"
     }
    ],
    "copies": 325

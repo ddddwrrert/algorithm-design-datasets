@@ -66,7 +66,7 @@ def fetch(base, part, cache):
     if os.path.exists(dst) and os.path.getsize(dst) == part['size'] and sha256(dst) == part['sha256']:
         return dst
     tmp = dst + '.part'
-    url = base.rstrip('/') + '/' + part['name']
+    url = part.get('url') or (base.rstrip('/') + '/' + part['name'])
     for i in range(10):
         try:
             off = os.path.getsize(tmp) if os.path.exists(tmp) else 0
