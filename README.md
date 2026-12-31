@@ -4,6 +4,7 @@
 
 - `benchmark_datasets`：66 个经典组合优化与数学规划实例库条目，其中 60 个已下载实例数据，并附开发集/测试集划分。
 - `benchmark_datasets_reduced`：从完整基准中抽出的缩减子集。
+- `benchmark_datasets_devtest`：最新缩减子集，开发集:测试集约 1:3 或 1:4，开发集数量尽量为 40–60。
 - `datasets` 与 `aad_datasets`：原有 96 个算法自动设计、算法工程与运筹智能体基准。
 
 数据以压缩包形式存放在 [Release v2026.12.30](https://github.com/ddddwrrert/algorithm-design-datasets/releases/tag/v2026.12.30)。`git clone` 只会取回清单和还原脚本，运行 `restore.py` 才会下载数据。
@@ -21,6 +22,18 @@ python restore.py --out ./data 01_tsp_tsplib
 
 还原后的结构为 `data/benchmark_datasets_reduced/...`。入选规则和清单在该目录的 `README.txt`、`selected_instances.csv` 与 `selected_instances_classic.csv` 中。
 
+## benchmark_datasets_devtest
+
+最新缩减子集，整理于 2026-12-31。开发集:测试集约 1:3 或 1:4，开发集数量尽量为 40–60。共 55 个数据集目录，外加索引文件。还原后 10.79 GiB，下载量 3604.8 MiB。
+
+压缩包在 [Release v2026.12.31-devtest](https://github.com/ddddwrrert/algorithm-design-datasets/releases/tag/v2026.12.31-devtest)。
+
+```bash
+python restore.py --out ./data benchmark_datasets_devtest
+```
+
+还原后的结构为 `data/benchmark_datasets_devtest/...`。入选规则和清单在该目录的 `README.txt`、`selected_instances.csv` 与 `selected_instances_classic.csv` 中。此前发布的 `benchmark_datasets_reduced` 仍保留在 [Release v2026.12.31-reduced](https://github.com/ddddwrrert/algorithm-design-datasets/releases/tag/v2026.12.31-reduced)。
+
 ## 下载与还原
 
 需要 Python 3.8 及以上版本。
@@ -34,11 +47,12 @@ python restore.py --list                               # 查看可下载的内�
 python restore.py --out ./data 01_tsp_tsplib HeuriGym  # 只下载指定数据集
 python restore.py --out ./data benchmark_datasets      # 下载整个目录
 python restore.py --out ./data benchmark_datasets_reduced
+python restore.py --out ./data benchmark_datasets_devtest
 python restore.py --out ./data aad_datasets
 python restore.py --out ./data                         # 下载全部
 ```
 
-脚本会校验每个分卷的 SHA-256，中断后重新运行即可续传。还原后的结构为 `data/benchmark_datasets/...`、`data/benchmark_datasets_reduced/...`、`data/datasets/...` 和 `data/aad_datasets/...`。
+脚本会校验每个分卷的 SHA-256，中断后重新运行即可续传。还原后的结构为 `data/benchmark_datasets/...`、`data/benchmark_datasets_reduced/...`、`data/benchmark_datasets_devtest/...`、`data/datasets/...` 和 `data/aad_datasets/...`。
 
 `benchmark_datasets` 的压缩包（`bench__*`）里，内容相同的文件只存一份，其余副本记录在包内的 `_restore_copies.json`，由 `restore.py` 还原成独立文件。请用 `restore.py` 解压这部分，例如 `bench__01_tsp_dimacs`。只下载单个数据集时，如需总划分表，再加上 `bench__index`。
 
